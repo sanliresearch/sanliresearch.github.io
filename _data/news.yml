@@ -1,20 +1,27 @@
 # News items shown on the home page sidebar.
 # The 3 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
-- date: 6 February, 1986
-  headline: "Appointed to the Rogers Commission investigating the Space Shuttle Challenger disaster"
 
-- date: 1 January, 1980
-  headline: "National Medal of Science awarded by President Carter"
+- date: August, 2026
+  headline: "Our paper on smartphone-powered aptamer tests for point-of-care procalcitonin quantification is accepted in <em>npj Digital Medicine</em>."
 
-- date: 21 October, 1965
-  headline: "Awarded the Nobel Prize in Physics for contributions to quantum electrodynamics"
+- date: July, 2026
+  headline: "New paper on electrochemical lateral flow assays with ELISA-level performance for plant disease detection published in <em>PNAS</em>."
 
-- date: 1 September, 1961
-  headline: "The Feynman Lectures on Physics begins publication"
+- date: July, 2026
+  headline: "Review on 2D material exfoliation techniques published in <em>Chemical Engineering Journal</em> and degradable bioelectronic patches in <em>Advanced Functional Materials</em>."
 
-- date: 1 June, 1959
-  headline: "Delivered 'There's Plenty of Room at the Bottom' talk at Caltech APS meeting"
+- date: April, 2026
+  headline: "Joined the School of Engineering and Materials Science at Queen Mary University of London as Visiting Postdoctoral Research Associate."
 
-- date: 1 January, 1951
-  headline: "Joined the faculty at California Institute of Technology"
+- date: February, 2026
+  headline: "Awarded the title of Associate Professor (Doçent) in Biomedical Engineering by the Council of Higher Education (YÖK), Türkiye."
+
+- date: February, 2026
+  headline: "Perspective on next-generation biosensing for in situ monitoring published in <em>Nature Sensors</em>, and review on wearable body-fluid sensing in <em>Device</em>."
+
+- date: August, 2025
+  headline: "Perspective on autonomous devices for drug delivery published in <em>Nature Biomedical Engineering</em>."
+
+- date: April, 2025
+  headline: "Paper on wearable facemask-attached printed sensor arrays for breath monitoring published in <em>PNAS Nexus</em>."
