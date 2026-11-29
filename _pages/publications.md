@@ -9,10 +9,6 @@ permalink: /publications/
 <input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
 
 <div class="section-card" id="pubList">
-<h2>Preprints</h2>
-
-{% bibliography --query @unpublished %}
-
 <h2>Refereed Journal Articles</h2>
 
 {% bibliography --query @article %}
@@ -21,15 +17,15 @@ permalink: /publications/
 
 {% bibliography --query @inproceedings %}
 
-<h2>Books & Book Chapters</h2>
+<h2>Book Chapters</h2>
 
-{% bibliography --query @book,@incollection %}
+{% bibliography --query @incollection %}
 
 <h2>Theses</h2>
 
-{% bibliography --query @phdthesis,@mastersthesis %}
+{% bibliography --query @phdthesis %}
 
 <h2>Patents & Other Publications</h2>
 
-{% bibliography --query @misc,@techreport %}
+{% bibliography --query @misc %}
 </div>
