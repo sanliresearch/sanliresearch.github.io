@@ -4,8 +4,13 @@
 
 # EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "(2018) Ph.D. in Electrical Engineering and Information Technology, Technische Universität Chemnitz, Germany"
+    - "(2012) M.Eng. in Analytical Instruments, Measurement and Sensor Technology, Coburg University of Applied Sciences and Arts, Germany"
+    - "(2011) M.Eng. in Measuring, Testing Technologies and Instruments (Joint Master Program), University of Shanghai for Science and Technology, China"
+    - "(2009) B.Sc. in Electrical and Electronics Engineering, Dumlupınar University, Türkiye"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "(2018) Ph.D. Electrical Eng., TU Chemnitz"
+    - "(2012) M.Eng. Sensor Tech., Coburg Univ."
+    - "(2011) M.Eng. Instrumentation, USST Shanghai"
+    - "(2009) B.Sc. Electrical Eng., Dumlupınar Univ."
+
