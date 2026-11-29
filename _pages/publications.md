@@ -20,4 +20,16 @@ permalink: /publications/
 <h2>Refereed Conference Proceedings</h2>
 
 {% bibliography --query @inproceedings %}
+
+<h2>Books & Book Chapters</h2>
+
+{% bibliography --query @book,@incollection %}
+
+<h2>Theses</h2>
+
+{% bibliography --query @phdthesis,@mastersthesis %}
+
+<h2>Patents & Other Publications</h2>
+
+{% bibliography --query @misc,@techreport %}
 </div>
