@@ -3,11 +3,15 @@
 # Recommended logo size: max-height 80px
 
 # EXAMPLE -- replace or delete
-- image: NSF.png
-  url: https://www.nsf.gov/
-- image: doe_logo.png
-  url: https://www.energy.gov/
-- image: onr_logo.png
-  url: https://www.onr.navy.mil/
-- image: NIH-logo.png
-  url: https://www.nih.gov/
+- image: ukri_logo.png
+  url: https://ukri.org
+- image: innovate_uk_logo.png
+  url: https://ukri.orgcouncils/innovate-uk/
+- image: tubitak_logo.png
+  url: https://tubitak.gov.tr
+- image: daad_logo.png
+  url: https://daad.de
+- image: eu_esf_logo.png
+  url: https://europa.eu
+- image: devcom_logo.png
+  url: https://army.mil
