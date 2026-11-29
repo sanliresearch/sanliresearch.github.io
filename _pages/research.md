@@ -9,50 +9,50 @@ permalink: /research/
 <div class="research-grid">
 
 <div class="research-card">
-<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<!-- <img src="{{ '/images/research/bioelectronics.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Flexible Bioelectronics"> -->
 <div class="research-body">
-<h2 class="research-title">Quantum Electrodynamics</h2>
-<p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
+<h2 class="research-title">Flexible Bioelectronics &amp; Wearable Sensors</h2>
+<p class="research-desc">Design and fabrication of skin-conformal, stretchable, and degradable bioelectronic patches and wearable sensor arrays. Our work enables continuous, non-invasive monitoring of electrophysiological signals, respiration, breath biomarkers, and human motion for healthcare and gesture-controlled robotics.</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/superfluidity.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Superfluid helium">
+<!-- <img src="{{ '/images/research/nanocomposites.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Functional Polymers and Nanocomposites"> -->
 <div class="research-body">
-<h2 class="research-title">Superfluidity</h2>
-<p class="research-desc">Quantum mechanical explanation of the behavior of liquid helium near absolute zero. Using path integral methods, we developed a microscopic theory of the lambda transition and explained the energy spectrum of excitations in superfluid helium, including the roton minimum.</p>
+<h2 class="research-title">Functional Polymers &amp; Nanocomposites</h2>
+<p class="research-desc">Engineering sustainable, self-healing, and recyclable polymer nanocomposites reinforced with carbon nanotubes (CNTs), MXenes, and 2D nanomaterials. We investigate structure–property relationships using electrochemical impedance spectroscopy (EIS) and electromechanical modeling to tailor electrical and mechanical performance.</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/partons.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Parton model">
+<!-- <img src="{{ '/images/research/electrospinning.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Electrospun Nanofibers"> -->
 <div class="research-body">
-<h2 class="research-title">Parton Model</h2>
-<p class="research-desc">A model describing the internal structure of hadrons in terms of point-like constituents called partons. This framework proved essential for interpreting deep inelastic scattering experiments at SLAC and laid the groundwork for quantum chromodynamics (QCD).</p>
+<h2 class="research-title">Electrospun Nanofibrous Sensing Platforms</h2>
+<p class="research-desc">Development of porous, ultra-sensitive piezoresistive strain and pressure sensors based on electrospun polymer nanofibers. Applications span soft-sensing rehabilitation platforms for pediatric cerebral palsy therapy, wearable tactile interfaces, and structural health monitoring.</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/quantum-computing.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Quantum circuit">
+<!-- <img src="{{ '/images/research/diagnostics.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Point-of-Care Diagnostics"> -->
 <div class="research-body">
-<h2 class="research-title">Quantum Computing</h2>
-<p class="research-desc">Pioneering proposals for using quantum mechanical systems to perform computation. We demonstrated that classical computers cannot efficiently simulate quantum physics, motivating the development of quantum computers that exploit superposition and entanglement.</p>
+<h2 class="research-title">Point-of-Care Digital &amp; Electrochemical Diagnostics</h2>
+<p class="research-desc">Integration of electrochemical lateral flow assays (eLFA), aptamer-based biosensors, and battery-free near-field communication (NFC) electronics for rapid, quantitative diagnostics. Our platforms bring ELISA-level sensitivity to resource-limited settings for clinical infection monitoring and agricultural pathogen detection.</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/nanotechnology.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Atomic manipulation">
+<!-- <img src="{{ '/images/research/drug-delivery.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Autonomous Drug Delivery"> -->
 <div class="research-body">
-<h2 class="research-title">Nanotechnology</h2>
-<p class="research-desc">Exploration of the physical possibilities of manipulating matter at the atomic scale. The talk "There's Plenty of Room at the Bottom" envisioned machines that could arrange atoms one by one, anticipating modern nanotechnology and molecular manufacturing.</p>
+<h2 class="research-title">Autonomous &amp; Implantable Drug Delivery</h2>
+<p class="research-desc">Development of closed-loop, battery-free, and implantable soft-actuated drug delivery systems. By coupling real-time biosensing with programmable therapeutic release, we aim to achieve personalized, on-demand treatment of chronic and acute medical conditions.</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/weak-interactions.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Weak interaction diagram">
+<!-- <img src="{{ '/images/research/shm.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Structural Health Monitoring"> -->
 <div class="research-body">
-<h2 class="research-title">Weak Interactions</h2>
-<p class="research-desc">Development of the V-A theory of the weak interaction with Murray Gell-Mann. This theory correctly predicted the structure of weak decays and was later incorporated into the electroweak unification by Weinberg, Salam, and Glashow.</p>
+<h2 class="research-title">Smart Instrumentation &amp; Structural Health Monitoring</h2>
+<p class="research-desc">Real-time detection of mechanical stress, loosening torque in bolted joints, and micro-cracks in engineering structures using embedded nanocomposite sensing layers, electrical impedance tomography (EIT), and adaptive signal processing algorithms.</p>
 </div>
 </div>
 
