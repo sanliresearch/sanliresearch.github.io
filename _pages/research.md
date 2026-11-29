@@ -8,7 +8,7 @@ permalink: /research/
 
 <div class="research-grid">
 
-<div class="research-card">
+<div class="research-card" id="bioelectronics">
 <!-- <img src="{{ '/images/research/bioelectronics.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Flexible Bioelectronics"> -->
 <div class="research-body">
 <h2 class="research-title">Flexible Bioelectronics &amp; Wearable Sensors</h2>
@@ -16,7 +16,7 @@ permalink: /research/
 </div>
 </div>
 
-<div class="research-card">
+<div class="research-card" id="polymers">
 <!-- <img src="{{ '/images/research/nanocomposites.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Functional Polymers and Nanocomposites"> -->
 <div class="research-body">
 <h2 class="research-title">Functional Polymers &amp; Nanocomposites</h2>
@@ -24,7 +24,7 @@ permalink: /research/
 </div>
 </div>
 
-<div class="research-card">
+<div class="research-card" id="nanotech">
 <!-- <img src="{{ '/images/research/electrospinning.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Electrospun Nanofibers"> -->
 <div class="research-body">
 <h2 class="research-title">Electrospun Nanofibrous Sensing Platforms</h2>
@@ -32,7 +32,7 @@ permalink: /research/
 </div>
 </div>
 
-<div class="research-card">
+<div class="research-card" id="diagnostics">
 <!-- <img src="{{ '/images/research/diagnostics.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Point-of-Care Diagnostics"> -->
 <div class="research-body">
 <h2 class="research-title">Point-of-Care Digital &amp; Electrochemical Diagnostics</h2>
@@ -40,15 +40,15 @@ permalink: /research/
 </div>
 </div>
 
-<div class="research-card">
-<!-- <img src="{{ '/images/research/drug-delivery.png' | relative_url }}" class="research-thumb" width="400" height="500" alt="Autonomous Drug Delivery"> -->
+<div class="research-card" id="drug-delivery">
+<!-- <img src="{{ '/images/research/drug-delivery.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Autonomous Drug Delivery"> -->
 <div class="research-body">
 <h2 class="research-title">Autonomous &amp; Implantable Drug Delivery</h2>
 <p class="research-desc">Development of closed-loop, battery-free, and implantable soft-actuated drug delivery systems. By coupling real-time biosensing with programmable therapeutic release, we aim to achieve personalized, on-demand treatment of chronic and acute medical conditions.</p>
 </div>
 </div>
 
-<div class="research-card">
+<div class="research-card" id="sensors">
 <!-- <img src="{{ '/images/research/shm.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Structural Health Monitoring"> -->
 <div class="research-body">
 <h2 class="research-title">Smart Instrumentation &amp; Structural Health Monitoring</h2>
