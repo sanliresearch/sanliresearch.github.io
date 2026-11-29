@@ -1,5 +1,5 @@
 ---
-title: "Teaching"
+title: "Sponsors"
 layout: page
 permalink: /teaching/
 ---
