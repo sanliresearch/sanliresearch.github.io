@@ -5,28 +5,24 @@ permalink: /
 ---
 
 <h1 class="home-hero">Sanli Research Group</h1>
-<p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
+<p class="home-hero-sub">Led by {{ site.name }} &middot; {{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Functional Polymers </a>
+<a href="{{ '/research' | relative_url }}" class="chip">Functional Polymers</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Flexible Bioelectronics</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Sensors and Actuators</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Point-of-Care Diagnostics</a>
 </div>
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+At the **Sanli Research Group**, we design and engineer next-generation functional polymers, nanocomposites, and flexible bioelectronic devices at the intersection of materials science, nanotechnology, and biomedical engineering. Our research focuses on translating sustainable, skin-conformal, and biodegradable materials into multifunctional physical and electrochemical sensors, autonomous drug delivery systems, and point-of-care digital diagnostics. By bridging fundamental electromechanical and impedance characterization with scalable fabrication techniques such as electrospinning and printed electronics, we aim to create practical, accessible healthcare and environmental monitoring technologies.
 
-<div class="callout callout-success" markdown="0">
-<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.</p>
-</div>
-
+<!-- İleride laboratuvar veya araştırma görseli eklemek isterseniz aşağıdaki bloğun başındaki ve sonundaki yorum işaretlerini kaldırıp görsel adını değiştirebilirsiniz:
 <div class="banner-frame" markdown="0">
-<img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-<div class="banner-caption">Examples of Feynman diagrams. Feynman R., <em>The theory of positrons. Phys. Rev.</em> (1949)</div>
+<img src="{{ '/images/banner.webp' | relative_url }}" alt="Sanli Research Group Research Overview" width="1400" height="449" loading="lazy">
+<div class="banner-caption">Overview of flexible bioelectronics and nanocomposite sensing platforms developed in our group.</div>
 </div>
+-->
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
 {% if selected contains "pub-entry" %}
