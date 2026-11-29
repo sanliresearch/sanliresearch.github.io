@@ -41,7 +41,7 @@ permalink: /research/
 </div>
 
 <div class="research-card">
-!-- <img src="{{ '/images/research/drug-delivery.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Autonomous Drug Delivery"> -->
+!-- <img src="{{ '/images/research/drug-delivery.png' | relative_url }}" class="research-thumb" width="400" height="500" alt="Autonomous Drug Delivery"> -->
 <div class="research-body">
 <h2 class="research-title">Autonomous &amp; Implantable Drug Delivery</h2>
 <p class="research-desc">Development of closed-loop, battery-free, and implantable soft-actuated drug delivery systems. By coupling real-time biosensing with programmable therapeutic release, we aim to achieve personalized, on-demand treatment of chronic and acute medical conditions.</p>
