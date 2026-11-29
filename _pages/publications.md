@@ -21,7 +21,11 @@ permalink: /publications/
 
 {% bibliography --query @incollection %}
 
-<h2>Theses, Patents & Other Publications</h2>
+<h2>Theses</h2>
+
+{% bibliography --query @phdthesis %}
+
+<h2>Patents & Other Publications</h2>
 
 {% bibliography --query @misc %}
 </div>
