@@ -17,6 +17,7 @@ permalink: /
 </div>
 
 
+
 At the **Sanli Research Group**, we design and engineer next-generation functional polymers, nanocomposites, and flexible bioelectronic devices at the intersection of materials science, nanotechnology, and biomedical engineering. Our research focuses on translating sustainable, skin-conformal, and biodegradable materials into multifunctional physical and electrochemical sensors, autonomous drug delivery systems, and point-of-care digital diagnostics. By bridging fundamental electromechanical and impedance characterization with scalable fabrication techniques such as electrospinning and printed electronics, we aim to create practical, accessible healthcare and environmental monitoring technologies.
 
 <!-- İleride laboratuvar veya araştırma görseli eklemek isterseniz aşağıdaki bloğun başındaki ve sonundaki yorum işaretlerini kaldırıp görsel adını değiştirebilirsiniz:
