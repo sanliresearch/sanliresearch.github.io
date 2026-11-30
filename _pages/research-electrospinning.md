@@ -1,26 +1,26 @@
 ---
-title: "Flexible Bioelectronics & Wearable Sensors"
+title: "Electrospun Nanofibrous Sensing Platforms"
 layout: page
-permalink: /research/bioelectronics/
+permalink: /research/electrospinning/
 ---
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Flexible Bioelectronics &amp; Wearable Sensors
+# Electrospun Nanofibrous Sensing Platforms
 
 <div class="section-card">
 <h3>Overview</h3>
-<p>We design and fabricate skin-conformal, stretchable, and biodegradable bioelectronic patches and wearable sensor arrays for continuous, non-invasive health monitoring. By combining soft polymer matrices with conductive nanomaterials, our devices seamlessly interface with human skin and textiles to capture physiological signals, respiration, and volatile breath biomarkers in real time.</p>
+<p>Electrospinning enables the fabrication of porous, breathable, and highly stretchable nanofibrous networks with tunable electromechanical sensitivity. We develop carbon nanotube- and nanomaterial-decorated thermoplastic polyurethane (TPU) nanofiber mats that serve as ultra-sensitive piezoresistive strain and pressure sensors for wearable healthcare and rehabilitation.</p>
 
 <h3>Key Research Directions</h3>
 <ul>
-<li>Degradable, skin-conformal nanocomposite bioelectronic patches for high-fidelity electrophysiology (ECG, EMG) and gesture-controlled robotics</li>
-<li>Wearable face-mask and breath-activated sensor arrays for non-invasive monitoring of respiratory gases and clinical biomarkers</li>
-<li>Next-generation in situ biosensing platforms bridging wearable technology and clinical translation</li>
+<li>Soft-sensing rehabilitation platforms (e.g., <em>SqueezAble</em>) integrated with interactive gamification for pediatric cerebral palsy upper-limb therapy</li>
+<li>Tailoring electrospinning parameters and surfactant treatments to optimize gauge factor, stretchability, and cyclic durability</li>
+<li>Biocompatible electrospun scaffolds for tissue engineering and human body motion monitoring</li>
 </ul>
 </div>
 
 <h2>Selected &amp; Related Publications</h2>
 <div class="section-card">
-{% bibliography --query @*[topic~=bioelectronics] %}
+{% bibliography --query @*[topic~=electrospinning] %}
 </div>
