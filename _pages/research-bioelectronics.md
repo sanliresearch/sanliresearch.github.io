@@ -10,17 +10,17 @@ permalink: /research/bioelectronics/
 
 <div class="section-card">
 <h3>Overview</h3>
-<p>Design and fabrication of skin-conformal, stretchable, and degradable bioelectronic patches and wearable sensor arrays. Our work enables continuous, non-invasive monitoring of electrophysiological signals, respiration, breath biomarkers, and human motion for healthcare and gesture-controlled robotics.</p>
+<p>We design and fabricate skin-conformal, stretchable, and biodegradable bioelectronic patches and wearable sensor arrays for continuous, non-invasive health monitoring. By combining soft polymer matrices with conductive nanomaterials, our devices seamlessly interface with human skin and textiles to capture physiological signals, respiration, and volatile breath biomarkers in real time.</p>
 
 <h3>Key Research Directions</h3>
 <ul>
-<li>Biodegradable and skin-conformal nanocomposite patches for high-fidelity electrophysiology (ECG, EMG, EEG)</li>
-<li>Wearable face-mask and breath-activated sensor arrays for non-invasive biomarker monitoring</li>
-<li>Gesture-controlled human-machine interfaces and soft wearable electronics</li>
+<li>Degradable, skin-conformal nanocomposite bioelectronic patches for high-fidelity electrophysiology (ECG, EMG) and gesture-controlled robotics</li>
+<li>Wearable face-mask and breath-activated sensor arrays for non-invasive monitoring of respiratory gases and clinical biomarkers</li>
+<li>Next-generation in situ biosensing platforms bridging wearable technology and clinical translation</li>
 </ul>
 </div>
 
-<h2>Related Publications</h2>
+<h2>Selected &amp; Related Publications</h2>
 <div class="section-card">
-{% bibliography --query @*[topic=bioelectronics] %}
+{% bibliography --query @*[topic~=bioelectronics] %}
 </div>
