@@ -8,13 +8,14 @@ permalink: /
 <p class="home-hero-sub">Led by {{ site.name }} &middot; {{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research#bioelectronics' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
-<a href="{{ '/research#polymers' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites</a>
-<a href="{{ '/research#nanotech' | relative_url }}" class="chip">Electrospun Nanofibrous Sensing Platforms</a>
-<a href="{{ '/research#diagnostics' | relative_url }}" class="chip">Point-of-Care Digital &amp; Electrochemical Diagnostics</a>
-<a href="{{ '/research#drug-delivery' | relative_url }}" class="chip">Autonomous &amp; Implantable Drug Delivery</a>
-<a href="{{ '/research#sensors' | relative_url }}" class="chip">Smart Instrumentation &amp; Structural Health Monitoring</a>
+<a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
+<a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites</a>
+<a href="{{ '/research/electrospinning/' | relative_url }}" class="chip">Electrospun Nanofibrous Sensing Platforms</a>
+<a href="{{ '/research/diagnostics/' | relative_url }}" class="chip">Point-of-Care Digital &amp; Electrochemical Diagnostics</a>
+<a href="{{ '/research/drug-delivery/' | relative_url }}" class="chip">Autonomous &amp; Implantable Drug Delivery</a>
+<a href="{{ '/research/instrumentation/' | relative_url }}" class="chip">Smart Instrumentation &amp; Structural Health Monitoring</a>
 </div>
+
 
 At the **Sanli Research Group**, we design and engineer next-generation functional polymers, nanocomposites, and flexible bioelectronic devices at the intersection of materials science, nanotechnology, and biomedical engineering. Our research focuses on translating sustainable, skin-conformal, and biodegradable materials into multifunctional physical and electrochemical sensors, autonomous drug delivery systems, and point-of-care digital diagnostics. By bridging fundamental electromechanical and impedance characterization with scalable fabrication techniques such as electrospinning and printed electronics, we aim to create practical, accessible healthcare and environmental monitoring technologies.
 
