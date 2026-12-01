@@ -8,9 +8,9 @@ permalink: /
 <p class="home-hero-sub">Led by {{ site.name }} &middot; {{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
-<a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites</a>
-<a href="{{ '/research/diagnostics/' | relative_url }}" class="chip">Point-of-Care Digital &amp; Electrochemical Diagnostics</a>
+<a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics </a>
+<a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers</a>
+<a href="{{ '/research/diagnostics/' | relative_url }}" class="chip">Point-of-Care Digital Diagnostics</a>
 <a href="{{ '/research/smart-systems/' | relative_url }}" class="chip">Autonomous Drug Delivery &amp; Smart Instrumentation</a>
 </div>
 
