@@ -1,6 +1,4 @@
 ---
----
-
 
 // Fonts (self-hosted)
 @import "base/fonts";
@@ -213,4 +211,39 @@ header .nav-link.active, nav .nav-link.active {
   color: var(--brand-blue) !important;
   border-bottom-color: var(--brand-blue) !important;
 }
+
+/* Üst Menü Bağlantıları — Modern Tipografi ve Renk Eşitleme */
+.navbar .navbar-nav .nav-item .nav-link {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 0.96rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em !important;
+  color: #374151 !important;
+  padding: 0.5rem 0.85rem !important;
+  transition: color 0.15s ease !important;
+}
+
+.navbar .navbar-nav .nav-item .nav-link:hover {
+  color: #1456f1 !important;
+}
+
+.navbar .navbar-nav .nav-item .nav-link.active {
+  color: #1456f1 !important;
+  border-bottom: 2px solid #1456f1 !important;
+}
+
+.navbar .navbar-nav .nav-item .nav-link.active::after {
+  background-color: #1456f1 !important;
+}
+
+[data-bs-theme="dark"] .navbar .navbar-nav .nav-item .nav-link {
+  color: #e2e8f0 !important;
+}
+
+[data-bs-theme="dark"] .navbar .navbar-nav .nav-item .nav-link:hover,
+[data-bs-theme="dark"] .navbar .navbar-nav .nav-item .nav-link.active {
+  color: #60a5fa !important;
+  border-bottom-color: #60a5fa !important;
+}
+
 
