@@ -4,7 +4,7 @@ layout: page
 permalink: /team/
 ---
 
-# Team
+# Meet the Team
 
 <div class="research-detail-card" markdown="0">
 <p style="margin-bottom: 0;"><strong>We are actively looking for new team members!</strong> Motivated Ph.D. candidates, M.Sc. students, and visiting researchers interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics are welcome to get in touch.</p>
@@ -38,7 +38,7 @@ permalink: /team/
 </div>
 
 {% if site.data.team_members.size > 0 %}
-<h2>Current Students and Postdocs</h2>
+<h2>Researchers</h2>
 
 <div class="team-grid">
 {% for member in site.data.team_members %}
