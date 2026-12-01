@@ -10,6 +10,7 @@ permalink: /
       <p class="modern-hero-lead">
     Engineering <strong>next-generation bioelectronics &amp; smart sensing</strong> by combining functional polymers, nanomaterials, and flexible electronics for <strong>wearable healthcare</strong> and <strong>point-of-care diagnostics.</strong>
   </p>
+   </p>
   <div class="chip-container">
     <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
     <a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites</a>
