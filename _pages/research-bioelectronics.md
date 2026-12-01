@@ -6,7 +6,7 @@ permalink: /research/bioelectronics/
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Flexible Bioelectronics &amp; Wearable Sensors
+# Flexible Bioelectronics
 
 <div class="section-card">
 <h3>Overview</h3>
