@@ -4,12 +4,6 @@ layout: homelay
 permalink: /
 ---
 
----
-title: "Home"
-layout: homelay
-permalink: /
----
-
 <div class="modern-hero" markdown="0">
   <h1 class="modern-hero-title">Next-generation bioelectronics &amp; smart sensing.</h1>
   <p class="modern-hero-lead">
