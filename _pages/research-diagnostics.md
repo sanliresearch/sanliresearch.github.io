@@ -8,19 +8,18 @@ permalink: /research/diagnostics/
 
 # Point-of-Care Digital Diagnostics
 
-<div class="section-card">
-<h3>Overview</h3>
-<p>We develop portable, battery-free, and smartphone-connected diagnostic platforms that bring laboratory-grade analytical sensitivity to the point of care. By integrating electrochemical lateral flow assays (eLFA), aptamer-based molecular recognition, and near-field communication (NFC) electronics, our technologies enable rapid quantitative testing in clinical and resource-limited field settings.</p>
+<div class="research-detail-card">
+<p>We create <strong>portable, battery-free, and smartphone-connected diagnostic platforms</strong> combining electrochemical lateral flow assays (eLFA), aptamer biosensors, and NFC electronics.</p>
 
-<h3>Key Research Directions</h3>
+<h3>Key Focus Areas</h3>
 <ul>
-<li>Electrochemical lateral flow assays (eLFA) with ELISA-level performance for in-field surveillance of agricultural plant viruses (<em>ELLA</em>)</li>
-<li>Smartphone-powered, battery-free aptamer biosensors for quantitative detection of clinical infection biomarkers such as procalcitonin</li>
-<li>Low-cost, paper-based electrochemical and gas sensors for decentralized healthcare diagnostics</li>
+<li><strong>Electrochemical lateral flow assays (eLFA)</strong> with ELISA-level sensitivity for in-field pathogen detection</li>
+<li><strong>Battery-free NFC aptamer biosensors</strong> for rapid quantification of clinical infection biomarkers</li>
+<li><strong>Low-cost paper-based sensors</strong> for decentralized healthcare in resource-limited settings</li>
 </ul>
 </div>
 
-<h2>Selected &amp; Related Publications</h2>
+<h2>Related Publications</h2>
 <div class="section-card">
 {% bibliography --query @*[topic~=diagnostics] %}
 </div>
