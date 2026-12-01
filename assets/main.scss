@@ -417,5 +417,31 @@ main strong, main b {
 .research-detail-card li {
   margin-bottom: 0.55rem !important;
 }
+/* About Profil Kartı İkon ve Fotoğraf Vurgusu */
+.pi-photo {
+  border-radius: 14px !important;
+  border: 2px solid rgba(20, 86, 241, 0.15) !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08) !important;
+}
+
+.pi-links .icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(20, 86, 241, 0.15);
+  color: #14151a !important;
+  transition: all 0.2s ease;
+}
+
+.pi-links .icon-link:hover {
+  background-color: #1456f1 !important;
+  border-color: #1456f1 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
 
 
