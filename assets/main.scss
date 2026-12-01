@@ -196,3 +196,21 @@ main strong, main b {
   border-color: var(--brand-blue) !important;
   color: #ffffff !important;
 }
+
+/* Üst Menü (Header / Navbar) Modern Tipografi */
+header, header *, nav, nav * {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.025em !important;
+}
+
+header .nav-link, nav .nav-link {
+  font-family: var(--font-body) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+}
+
+header .nav-link.active, nav .nav-link.active {
+  color: var(--brand-blue) !important;
+  border-bottom-color: var(--brand-blue) !important;
+}
+
