@@ -370,3 +370,52 @@ main strong, main b {
   border-bottom-color: rgba(255, 255, 255, 0.08) !important;
 }
 
+/* Araştırma Alt Sayfaları — Modern Mavi Degrade Kart & Taşma Düzeltmesi */
+.research-detail-card {
+  border-radius: 16px !important;
+  padding: 2rem 2.25rem !important;
+  margin-bottom: 1.75rem !important;
+  background: linear-gradient(120deg, rgba(246, 248, 252, 0.96) 45%, rgba(235, 241, 255, 0.88) 100%) !important;
+  border: 1px solid rgba(20, 86, 241, 0.14) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03) !important;
+  overflow-wrap: break-word !important;
+  word-wrap: break-word !important;
+}
+
+[data-bs-theme="dark"] .research-detail-card {
+  background: linear-gradient(120deg, rgba(22, 26, 35, 0.96) 50%, rgba(20, 40, 85, 0.88) 100%) !important;
+  border-color: rgba(96, 165, 250, 0.2) !important;
+}
+
+.research-detail-card p,
+.research-detail-card li {
+  font-size: 1.05rem !important;
+  line-height: 1.6 !important;
+  color: #4b5563 !important;
+  max-width: 100% !important;
+}
+
+[data-bs-theme="dark"] .research-detail-card p,
+[data-bs-theme="dark"] .research-detail-card li {
+  color: #cbd5e1 !important;
+}
+
+.research-detail-card strong {
+  color: #1456f1 !important;
+  font-weight: 600 !important;
+}
+
+[data-bs-theme="dark"] .research-detail-card strong {
+  color: #60a5fa !important;
+}
+
+.research-detail-card ul {
+  margin: 0.75rem 0 0 0 !important;
+  padding-left: 1.25rem !important;
+}
+
+.research-detail-card li {
+  margin-bottom: 0.55rem !important;
+}
+
+
