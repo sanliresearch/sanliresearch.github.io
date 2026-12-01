@@ -1,27 +1,26 @@
 ---
-title: "Flexible Bioelectronics"
+title: "Autonomous Drug Delivery & Smart Instrumentation"
 layout: page
-permalink: /research/bioelectronics/
+permalink: /research/smart-systems/
 ---
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Flexible Bioelectronics
+# Autonomous Drug Delivery &amp; Smart Instrumentation
 
 <div class="section-card">
 <h3>Overview</h3>
-<p>We design and fabricate skin-conformal, stretchable, and electrospun wearable sensors and biodegradable bioelectronic patches for continuous, non-invasive health monitoring. By combining soft polymer matrices with conductive nanomaterials, our devices seamlessly interface with human skin and textiles to capture electrophysiological signals, respiration, volatile breath biomarkers, and human motion in real time.</p>
+<p>We develop closed-loop, battery-free therapeutic devices alongside intelligent instrumentation and embedded sensing systems for structural health monitoring (SHM). By uniting soft actuation, wireless electronics, and adaptive signal processing, our platforms enable both autonomous on-demand drug delivery and real-time mechanical integrity monitoring.</p>
 
 <h3>Key Research Directions</h3>
 <ul>
-<li>Degradable, skin-conformal nanocomposite bioelectronic patches for high-fidelity electrophysiology (ECG, EMG) and gesture-controlled robotics</li>
-<li>Soft-sensing electrospun rehabilitation platforms (e.g., <em>SqueezAble</em>) integrated with interactive gamification for pediatric cerebral palsy therapy and human motion monitoring</li>
-<li>Wearable face-mask and breath-activated sensor arrays for non-invasive monitoring of respiratory gases and clinical biomarkers</li>
-<li>Next-generation in situ biosensing platforms bridging wearable technology and clinical translation</li>
+<li>Battery-free, implantable soft-actuated drug delivery systems and closed-loop bioelectronic therapeutics</li>
+<li>Real-time detection of loosening torque in bolted joints and micro-cracks using embedded piezoresistive nanocomposite layers</li>
+<li>Error compensation circuits, electrical impedance tomography (EIT), and adaptive signal processing for precision sensors</li>
 </ul>
 </div>
 
 <h2>Selected &amp; Related Publications</h2>
 <div class="section-card">
-{% bibliography --query @*[topic~=bioelectronics] %}
+{% bibliography --query @*[topic~=smart-systems] %}
 </div>
