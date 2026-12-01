@@ -50,7 +50,7 @@ permalink: /teaching/
         <td>Turkish-German University, Türkiye</td>
         <td>German</td>
         <td>2018–2022</td>
-        <td>~65 / term</td>
+        <td>~95 / term</td>
       </tr>
       <tr>
         <td><strong>Industrial Automation &amp; Applied Control Technology</strong></td>
