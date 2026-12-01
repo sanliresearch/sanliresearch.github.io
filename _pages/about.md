@@ -1,10 +1,12 @@
 ---
-title: "About"
+title: "Abdulkadir Sanli"
 layout: page
 permalink: /about/
 ---
 
-# About
+<p><a href="{{ '/team/' | relative_url }}">&larr; Back to Team</a></p>
+
+# Abdulkadir Sanli
 
 <div class="research-detail-card">
 <div class="pi-card">
