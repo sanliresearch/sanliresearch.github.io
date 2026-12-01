@@ -210,16 +210,67 @@ main strong, main b {
   font-weight: 600 !important;
 }
 
-/* Mavi Vurgulu Etiketler (Chips) */
-.chip-container .chip {
-  font-family: var(--font-body) !important;
-  font-weight: 600 !important;
-  border-radius: 999px !important;
-  transition: all 0.2s ease;
+/* Mavi Vurgulu Modern Araştırma Rozetleri (2x2 Grid) */
+.modern-hero .chip-container {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 0.75rem !important;
+  margin-top: 0.5rem !important;
 }
 
-.chip-container .chip:hover {
-  background-color: var(--brand-blue) !important;
-  border-color: var(--brand-blue) !important;
+@media (max-width: 640px) {
+  .modern-hero .chip-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.modern-hero .chip-container .chip {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 0.65rem !important;
+  font-family: var(--font-body) !important;
+  font-size: 0.92rem !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  color: #14151a !important;
+  background-color: rgba(255, 255, 255, 0.88) !important;
+  backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(20, 86, 241, 0.16) !important;
+  border-radius: 12px !important;
+  padding: 0.72rem 1rem !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03) !important;
+  text-decoration: none !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.modern-hero .chip-container .chip .chip-arrow {
+  color: #1456f1 !important;
+  font-weight: 700 !important;
+  transition: transform 0.2s ease !important;
+}
+
+.modern-hero .chip-container .chip:hover {
+  background-color: #1456f1 !important;
+  border-color: #1456f1 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(20, 86, 241, 0.22) !important;
+}
+
+.modern-hero .chip-container .chip:hover .chip-arrow {
+  color: #ffffff !important;
+  transform: translateX(3px) !important;
+}
+
+[data-bs-theme="dark"] .modern-hero .chip-container .chip {
+  background-color: rgba(30, 36, 50, 0.85) !important;
+  border-color: rgba(96, 165, 250, 0.22) !important;
+  color: #f4f6fb !important;
+}
+
+[data-bs-theme="dark"] .modern-hero .chip-container .chip:hover {
+  background-color: #1456f1 !important;
   color: #ffffff !important;
 }
+
