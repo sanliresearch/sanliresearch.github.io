@@ -52,23 +52,95 @@
 @import "utilities/animations";
 @import "utilities/print";
 
-/* === Modern Limatica-Inspired Typography & Hero Style === */
+/* === Global Modern Typography & Card Style === */
 :root {
   --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --brand-blue: #1456f1;
 }
 
-body {
-  font-family: var(--font-body);
-  letter-spacing: -0.01em;
+body, p, li, input, button, .navbar, .footer, .pub-entry, .news-item {
+  font-family: var(--font-body) !important;
+  letter-spacing: -0.012em;
 }
 
-h1, h2, h3, h4, .home-hero, .research-title, .pi-name {
+/* Tüm Sayfa ve Kart Başlıkları */
+h1, h2, h3, h4, h5, h6,
+.home-hero, .modern-hero-title, .research-title, .pi-name, .navbar-brand {
   font-family: var(--font-heading) !important;
   font-weight: 800 !important;
   letter-spacing: -0.035em !important;
-  line-height: 1.08 !important;
+  line-height: 1.12 !important;
+  color: #14151a;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] .research-title,
+[data-bs-theme="dark"] .pi-name,
+[data-bs-theme="dark"] .navbar-brand {
+  color: #f4f6fb;
+}
+
+/* İç Sayfa Ana Başlıkları (About, Research, Publications vb.) */
+main h1, .page-content h1 {
+  font-size: clamp(2rem, 3.6vw, 2.85rem) !important;
+  margin-bottom: 1.5rem !important;
+}
+
+main h1::after, .modern-hero-title::after {
+  display: none !important;
+}
+
+/* Paragraf ve Liste Okunabilirliği */
+main p, main li {
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: #374151;
+}
+
+[data-bs-theme="dark"] main p,
+[data-bs-theme="dark"] main li {
+  color: #cbd5e1;
+}
+
+main strong, main b {
+  color: #14151a;
+  font-weight: 600;
+}
+
+[data-bs-theme="dark"] main strong,
+[data-bs-theme="dark"] main b {
+  color: #ffffff;
+}
+
+/* Üst Menü Bağlantıları */
+.nav-link {
+  font-weight: 500 !important;
+  letter-spacing: -0.01em;
+}
+
+/* Tüm Kartlar (.section-card ve .research-card) */
+.section-card, .research-card {
+  border-radius: 16px !important;
+  border: 1px solid rgba(20, 86, 241, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(20, 86, 241, 0.08) !important;
+}
+
+.research-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.research-title a:hover {
+  color: var(--brand-blue);
 }
 
 /* Ana Sayfa Geniş Modern Hero Alanı */
@@ -90,13 +162,8 @@ h1, h2, h3, h4, .home-hero, .research-title, .pi-name {
 
 .modern-hero-title {
   font-size: clamp(2.2rem, 4.2vw, 3.35rem) !important;
-  color: #14151a;
   margin: 0 0 1.1rem 0;
   max-width: 18ch;
-}
-
-[data-bs-theme="dark"] .modern-hero-title {
-  color: #f4f6fb;
 }
 
 .modern-hero-lead {
@@ -112,21 +179,20 @@ h1, h2, h3, h4, .home-hero, .research-title, .pi-name {
 }
 
 .modern-hero-lead strong {
-  color: var(--brand-blue);
-  font-weight: 600;
+  color: var(--brand-blue) !important;
+  font-weight: 600 !important;
 }
 
 /* Mavi Vurgulu Etiketler (Chips) */
 .chip-container .chip {
-  font-family: var(--font-body);
-  font-weight: 600;
-  border-radius: 999px;
+  font-family: var(--font-body) !important;
+  font-weight: 600 !important;
+  border-radius: 999px !important;
   transition: all 0.2s ease;
 }
 
 .chip-container .chip:hover {
-  background-color: var(--brand-blue);
-  border-color: var(--brand-blue);
-  color: #ffffff;
+  background-color: var(--brand-blue) !important;
+  border-color: var(--brand-blue) !important;
+  color: #ffffff !important;
 }
-
