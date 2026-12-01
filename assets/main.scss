@@ -334,4 +334,39 @@ main strong, main b {
     grid-template-columns: 1fr;
   }
 }
+/* Modern Tablo Stili (Teaching vb.) */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.modern-table thead th {
+  font-family: var(--font-heading) !important;
+  font-weight: 700 !important;
+  font-size: 0.85rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em !important;
+  color: #1456f1 !important;
+  border-bottom: 2px solid rgba(20, 86, 241, 0.2) !important;
+  padding: 0.85rem 1rem !important;
+  white-space: nowrap;
+}
+
+.modern-table tbody td {
+  padding: 0.85rem 1rem !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07) !important;
+  color: #374151 !important;
+  vertical-align: top;
+}
+
+.modern-table tbody tr:hover {
+  background-color: rgba(20, 86, 241, 0.03) !important;
+}
+
+[data-bs-theme="dark"] .modern-table tbody td {
+  color: #cbd5e1 !important;
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
 
