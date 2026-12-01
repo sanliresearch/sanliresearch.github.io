@@ -12,8 +12,8 @@ permalink: /
   </p>
    </p>
   <div class="chip-container">
-    <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors <span class="chip-arrow">&rarr;</span></a>
-    <a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites <span class="chip-arrow">&rarr;</span></a>
+    <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics <span class="chip-arrow">&rarr;</span></a>
+    <a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers <span class="chip-arrow">&rarr;</span></a>
     <a href="{{ '/research/diagnostics/' | relative_url }}" class="chip">Point-of-Care Digital Diagnostics <span class="chip-arrow">&rarr;</span></a>
     <a href="{{ '/research/smart-systems/' | relative_url }}" class="chip">Autonomous Drug Delivery &amp; Smart Instrumentation <span class="chip-arrow">&rarr;</span></a>
   </div>
