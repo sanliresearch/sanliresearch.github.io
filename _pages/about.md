@@ -4,7 +4,7 @@ layout: page
 permalink: /about/
 ---
 
-<p><a href="{{ '/team/' | relative_url }}">&larr; Back to Team</a></p>
+<p><a href="{{ '/people/' | relative_url }}">&larr; Back to People</a></p>
 
 # Abdulkadir Sanli
 
