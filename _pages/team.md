@@ -77,4 +77,4 @@ permalink: /team/
 
 ## Administrative Support
 
-<a href="mailto:exampleemail@gmail.com">Example staff</a> is helping us (and other groups) with administration.
+<a href="mailto:study@lsbu.ac.uk">Admin staff</a> is helping us with administration.
