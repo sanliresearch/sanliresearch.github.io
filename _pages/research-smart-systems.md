@@ -1,12 +1,12 @@
 ---
-title: "Autonomous Drug Delivery & Smart Instrumentation"
+title: "Autonomous Drug Delivery"
 layout: page
 permalink: /research/smart-systems/
 ---
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Autonomous Drug Delivery &amp; Smart Instrumentation
+# Autonomous Drug Delivery
 
 <div class="section-card">
 <h3>Overview</h3>
