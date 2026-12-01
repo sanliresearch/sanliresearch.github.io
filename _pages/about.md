@@ -62,6 +62,7 @@ permalink: /about/
   <span class="chip"><strong>English</strong> &middot; Fluent</span>
   <span class="chip"><strong>German</strong> &middot; Fluent</span>
   <span class="chip"><strong>French</strong> &middot; Intermediate</span>
+  <span class="chip"><strong>Chinese</strong> &middot; Beginner</span>
 </div>
 </div>
 </div>
