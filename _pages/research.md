@@ -10,7 +10,7 @@ permalink: /research/
 
 <div class="research-card" id="bioelectronics">
 <div class="research-body">
-<h2 class="research-title"><a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics &amp; Wearable Sensors</a></h2>
+<h2 class="research-title"><a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics</a></h2>
 <p class="research-desc">Design and fabrication of skin-conformal, stretchable, and electrospun wearable sensors for continuous physiological monitoring, breath analysis, rehabilitation, and human–machine interfaces.</p>
 <p style="margin-top: var(--space-3);"><a href="{{ '/research/bioelectronics/' | relative_url }}">Explore area &amp; publications &rarr;</a></p>
 </div>
@@ -18,7 +18,7 @@ permalink: /research/
 
 <div class="research-card" id="polymers">
 <div class="research-body">
-<h2 class="research-title"><a href="{{ '/research/polymers/' | relative_url }}">Functional Polymers &amp; Nanocomposites</a></h2>
+<h2 class="research-title"><a href="{{ '/research/polymers/' | relative_url }}">Functional Polymers</a></h2>
 <p class="research-desc">Engineering sustainable, self-healing, and recyclable polymer nanocomposites reinforced with CNTs, MXenes, and 2D nanomaterials, alongside electrospun nanofibrous architectures.</p>
 <p style="margin-top: var(--space-3);"><a href="{{ '/research/polymers/' | relative_url }}">Explore area &amp; publications &rarr;</a></p>
 </div>
@@ -26,7 +26,7 @@ permalink: /research/
 
 <div class="research-card" id="diagnostics">
 <div class="research-body">
-<h2 class="research-title"><a href="{{ '/research/diagnostics/' | relative_url }}">Point-of-Care Digital &amp; Electrochemical Diagnostics</a></h2>
+<h2 class="research-title"><a href="{{ '/research/diagnostics/' | relative_url }}">Point-of-Care Digital Diagnostics</a></h2>
 <p class="research-desc">Integration of electrochemical lateral flow assays (eLFA), aptamer biosensors, and battery-free NFC electronics for rapid, quantitative clinical and agricultural diagnostics.</p>
 <p style="margin-top: var(--space-3);"><a href="{{ '/research/diagnostics/' | relative_url }}">Explore area &amp; publications &rarr;</a></p>
 </div>
