@@ -7,7 +7,8 @@ permalink: /
 <div class="modern-hero" markdown="0">
   <h1 class="modern-hero-title">Sanli Research Group</h1>
   <p class="modern-hero-lead">
-    Engineering <strong>next-generation bioelectronics &amp; smart sensing</strong> by combining functional polymers, nanomaterials, and flexible electronics for <strong>wearable healthcare<strong> and <strong>point-of-care diagnostics.</strong>
+      <p class="modern-hero-lead">
+    Engineering <strong>next-generation bioelectronics &amp; smart sensing</strong> by combining functional polymers, nanomaterials, and flexible electronics for <strong>wearable healthcare</strong> and <strong>point-of-care diagnostics.</strong>
   </p>
   <div class="chip-container">
     <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
