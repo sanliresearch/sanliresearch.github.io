@@ -37,6 +37,6 @@ permalink: /
 </div>
 {% endif %}
 
-## About me
+<!--## About me
 
-Experienced researcher specializing in bioelectronics, functional polymers, and nanocomposites, with expertise in designing sustainable, high-performance materials for multifunctional sensing, autonomous drug delivery, and digital diagnostics. Integrates nanotechnology and polymer science to develop biodegradable, recyclable, and multifunctional materials for advanced biomedical and healthcare applications.
+Experienced researcher specializing in bioelectronics, functional polymers, and nanocomposites, with expertise in designing sustainable, high-performance materials for multifunctional sensing, autonomous drug delivery, and digital diagnostics. Integrates nanotechnology and polymer science to develop biodegradable, recyclable, and multifunctional materials for advanced biomedical and healthcare applications.-->
