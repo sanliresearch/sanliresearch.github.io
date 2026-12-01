@@ -5,9 +5,9 @@ permalink: /
 ---
 
 <div class="modern-hero" markdown="0">
-  <h1 class="modern-hero-title">Next-generation bioelectronics &amp; smart sensing.</h1>
+  <h1 class="modern-hero-title">Sanli Research Group</h1>
   <p class="modern-hero-lead">
-    <strong>Sanli Research Group</strong> combines functional polymers, nanomaterials, and flexible electronics to engineer <strong>wearable sensors and point-of-care diagnostics.</strong>
+    Engineering <strong>next-generation bioelectronics &amp; smart sensing</strong> by combining functional polymers, nanomaterials, and flexible electronics for <strong>wearable healthcare and point-of-care diagnostics.</strong>
   </p>
   <div class="chip-container">
     <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Wearable Sensors</a>
@@ -16,6 +16,7 @@ permalink: /
     <a href="{{ '/research/smart-systems/' | relative_url }}" class="chip">Autonomous Drug Delivery &amp; Smart Instrumentation</a>
   </div>
 </div>
+
 
 
 At the **Sanli Research Group**, we design and engineer next-generation functional polymers, nanocomposites, and flexible bioelectronic devices at the intersection of materials science, nanotechnology, and biomedical engineering. Our research focuses on translating sustainable, skin-conformal, and biodegradable materials into multifunctional physical and electrochemical sensors, autonomous drug delivery systems, and point-of-care digital diagnostics. By bridging fundamental electromechanical and impedance characterization with scalable fabrication techniques such as electrospinning and printed electronics, we aim to create practical, accessible healthcare and environmental monitoring technologies.
