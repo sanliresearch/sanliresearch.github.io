@@ -51,3 +51,82 @@
 @import "utilities/dark-mode";
 @import "utilities/animations";
 @import "utilities/print";
+
+/* === Modern Limatica-Inspired Typography & Hero Style === */
+:root {
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --brand-blue: #1456f1;
+}
+
+body {
+  font-family: var(--font-body);
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, .home-hero, .research-title, .pi-name {
+  font-family: var(--font-heading) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.08 !important;
+}
+
+/* Ana Sayfa Geniş Modern Hero Alanı */
+.modern-hero {
+  position: relative;
+  border-radius: 16px;
+  padding: 2.75rem 2.25rem;
+  margin-bottom: 1.75rem;
+  background: linear-gradient(120deg, rgba(246, 248, 252, 0.96) 45%, rgba(235, 241, 255, 0.85) 100%),
+              url('/images/hero-bg.jpg') center/cover no-repeat;
+  border: 1px solid rgba(20, 86, 241, 0.12);
+  overflow: hidden;
+}
+
+[data-bs-theme="dark"] .modern-hero {
+  background: linear-gradient(120deg, rgba(22, 26, 35, 0.96) 50%, rgba(20, 40, 85, 0.88) 100%),
+              url('/images/hero-bg.jpg') center/cover no-repeat;
+}
+
+.modern-hero-title {
+  font-size: clamp(2.2rem, 4.2vw, 3.35rem) !important;
+  color: #14151a;
+  margin: 0 0 1.1rem 0;
+  max-width: 18ch;
+}
+
+[data-bs-theme="dark"] .modern-hero-title {
+  color: #f4f6fb;
+}
+
+.modern-hero-lead {
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: #4b5563;
+  max-width: 54ch;
+  margin: 0 0 1.4rem 0;
+}
+
+[data-bs-theme="dark"] .modern-hero-lead {
+  color: #cbd5e1;
+}
+
+.modern-hero-lead strong {
+  color: var(--brand-blue);
+  font-weight: 600;
+}
+
+/* Mavi Vurgulu Etiketler (Chips) */
+.chip-container .chip {
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.chip-container .chip:hover {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+  color: #ffffff;
+}
+
