@@ -274,3 +274,38 @@ main strong, main b {
   color: #ffffff !important;
 }
 
+/* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu */
+.news-scrollable {
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 0.45rem;
+}
+
+.news-scrollable::-webkit-scrollbar {
+  width: 5px;
+}
+
+.news-scrollable::-webkit-scrollbar-thumb {
+  background-color: rgba(20, 86, 241, 0.25);
+  border-radius: 999px;
+}
+
+.join-btn {
+  display: inline-block;
+  background-color: #1456f1;
+  color: #ffffff !important;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.55rem 1.05rem;
+  border-radius: 10px;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.join-btn:hover {
+  background-color: #0f43c4;
+  transform: translateY(-1px);
+}
+
+
