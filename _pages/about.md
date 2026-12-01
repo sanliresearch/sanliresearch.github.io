@@ -22,7 +22,7 @@ permalink: /about/
 {% if site.data.pi[0].education %}
 <ul style="margin-top: var(--space-4);">
 {% for education in site.data.pi[0].education %}
-<li>{{ education | replace: "-","&#8211;" }}</li>
+<li>{{ education | replace: "-","–" }}</li>
 {% endfor %}
 </ul>
 {% endif %}
@@ -42,6 +42,7 @@ permalink: /about/
 </div>
 {% endif %}
 
+<div style="display: flex; flex-direction: column; gap: 1.5rem;">
 {% if site.data.awards %}
 <div class="section-card">
 <h3>Awards</h3>
@@ -52,8 +53,19 @@ permalink: /about/
 </ul>
 </div>
 {% endif %}
-</div>
 
+<div class="section-card">
+<h3>Languages</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem;">
+  <span class="chip"><strong>Turkish</strong> &middot; Native</span>
+  <span class="chip"><strong>Kurdish</strong> &middot; Native</span>
+  <span class="chip"><strong>English</strong> &middot; Fluent</span>
+  <span class="chip"><strong>German</strong> &middot; Fluent</span>
+  <span class="chip"><strong>French</strong> &middot; Intermediate</span>
+</div>
+</div>
+</div>
+</div>
 
 {% if site.data.funders %}
 <div class="section-card">
