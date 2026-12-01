@@ -1,26 +1,25 @@
 ---
-title: "Autonomous Drug Delivery"
+title: "Autonomous Drug Delivery & Smart Instrumentation"
 layout: page
 permalink: /research/smart-systems/
 ---
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Autonomous Drug Delivery
+# Autonomous Drug Delivery &amp; Smart Instrumentation
 
-<div class="section-card">
-<h3>Overview</h3>
-<p>We develop closed-loop, battery-free therapeutic devices alongside intelligent instrumentation and embedded sensing systems for structural health monitoring (SHM). By uniting soft actuation, wireless electronics, and adaptive signal processing, our platforms enable both autonomous on-demand drug delivery and real-time mechanical integrity monitoring.</p>
+<div class="research-detail-card">
+<p>We integrate <strong>closed-loop implantable drug delivery devices</strong> with <strong>embedded structural health monitoring (SHM)</strong> sensors and adaptive measurement instrumentation.</p>
 
-<h3>Key Research Directions</h3>
+<h3>Key Focus Areas</h3>
 <ul>
-<li>Battery-free, implantable soft-actuated drug delivery systems and closed-loop bioelectronic therapeutics</li>
-<li>Real-time detection of loosening torque in bolted joints and micro-cracks using embedded piezoresistive nanocomposite layers</li>
-<li>Error compensation circuits, electrical impedance tomography (EIT), and adaptive signal processing for precision sensors</li>
+<li><strong>Battery-free implantable soft actuators</strong> for programmable, on-demand drug release</li>
+<li><strong>Embedded nanocomposite sensing layers</strong> for real-time bolted-joint torque and crack monitoring</li>
+<li><strong>Adaptive signal processing &amp; impedance tomography</strong> for precision industrial sensors</li>
 </ul>
 </div>
 
-<h2>Selected &amp; Related Publications</h2>
+<h2>Related Publications</h2>
 <div class="section-card">
 {% bibliography --query @*[topic~=smart-systems] %}
 </div>
