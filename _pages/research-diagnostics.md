@@ -1,12 +1,12 @@
 ---
-title: "Point-of-Care Digital & Electrochemical Diagnostics"
+title: "Point-of-Care Digital Diagnostics"
 layout: page
 permalink: /research/diagnostics/
 ---
 
 <p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
 
-# Point-of-Care Digital &amp; Electrochemical Diagnostics
+# Point-of-Care Digital Diagnostics
 
 <div class="section-card">
 <h3>Overview</h3>
