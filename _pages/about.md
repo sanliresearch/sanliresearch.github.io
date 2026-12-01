@@ -30,6 +30,7 @@ permalink: /about/
 </div>
 </div>
 
+<div class="about-two-col">
 {% if site.data.grants %}
 <div class="section-card">
 <h3>Grants</h3>
@@ -46,11 +47,13 @@ permalink: /about/
 <h3>Awards</h3>
 <ul>
 {% for award in site.data.awards %}
-<li>{{ award.name | replace: "-","&#8211;" }}</li>
+<li>{{ award.name | replace: "-","–" }}</li>
 {% endfor %}
 </ul>
 </div>
 {% endif %}
+</div>
+
 
 {% if site.data.funders %}
 <div class="section-card">
