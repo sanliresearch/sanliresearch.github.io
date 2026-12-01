@@ -1,7 +1,7 @@
 ---
-title: "Team"
+title: "People"
 layout: page
-permalink: /team/
+permalink: /people/
 ---
 
 # Meet the Team
