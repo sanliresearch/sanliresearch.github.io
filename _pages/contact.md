@@ -4,9 +4,6 @@ layout: page
 permalink: /contact/
 ---
 
-<link rel="stylesheet" href="https://cloudflare.com" />
-<script src="https://cloudflare.com"></script>
-
 <div class="contact-layout" markdown="0">
   <div class="contact-heading">
     <h1 style="margin: 0;">Contact</h1>
@@ -58,15 +55,22 @@ permalink: /contact/
       {% endif %}
     </ul>
 
-    <div id="lsbu-map" class="contact-map" style="height: 290px; width: 100%;"></div>
+    <div id="lsbu-map-container" class="contact-map" style="height: 290px; width: 100%;"></div>
   </div>
 </div>
 
 <script>
-window.addEventListener("load", function() {
-  if (typeof L !== "undefined") {
-    var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
-    L.tileLayer("https://openstreetmap.org{z}/{x}/{y}.png", {
+(function() {
+  var css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = "https://" + "cdnjs.cloudflare.com" + "/ajax/libs/leaflet/1.9.4/leaflet.min.css";
+  document.head.appendChild(css);
+
+  var js = document.createElement("script");
+  js.src = "https://" + "cdnjs.cloudflare.com" + "/ajax/libs/leaflet/1.9.4/leaflet.min.js";
+  js.onload = function() {
+    var map = L.map("lsbu-map-container").setView([51.4982, -0.1023], 15);
+    L.tileLayer("https://" + "tile.openstreetmap.org" + "/{z}/{x}/{y}.png", {
       maxZoom: 19,
       attribution: "&copy; OpenStreetMap"
     }).addTo(map);
@@ -74,6 +78,7 @@ window.addEventListener("load", function() {
       .bindPopup("<strong>London South Bank University</strong><br>Tower Block, London SE1 0AA")
       .openPopup();
     setTimeout(function() { map.invalidateSize(); }, 300);
-  }
-});
+  };
+  document.head.appendChild(js);
+})();
 </script>
