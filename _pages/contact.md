@@ -58,10 +58,8 @@ permalink: /contact/
     <div class="contact-map">
       <iframe
         title="London South Bank University Map"
-        src="https://google.com"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen>
+        src="https://openstreetmap.org"
+        loading="lazy">
       </iframe>
     </div>
   </div>
