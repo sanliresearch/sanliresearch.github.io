@@ -7,7 +7,7 @@ permalink: /
 <div class="modern-hero" markdown="0">
   <h1 class="modern-hero-title">Sanli Research Group</h1>
   <p class="modern-hero-lead">
-    We are based at <strong>XXX University</strong> and develop <strong>next-generation bioelectronics and smart sensing platforms</strong> that integrate functional polymers, nanomaterials, and flexible electronics.
+    We are based at <strong>London South Bank University</strong> and develop <strong>next-generation bioelectronics and smart sensing platforms</strong> that integrate functional polymers, nanomaterials, and flexible electronics.
   </p>
   <p class="modern-hero-lead" style="margin-top: -0.5rem;">
     Our work spans <strong>skin-conformal wearable sensors</strong>, sustainable electrospun and 2D nanocomposites, <strong>battery-free point-of-care digital diagnostics</strong>, and autonomous drug delivery systems. We design scalable materials and validate them on real-world healthcare and structural monitoring applications.
