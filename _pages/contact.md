@@ -55,13 +55,28 @@ permalink: /contact/
       {% endif %}
     </ul>
 
-    <div class="contact-map">
-      <iframe
-        title="London South Bank University Location"
-        src="https://google.com"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
+    <a href="https://google.com" target="_blank" class="contact-map-card" aria-label="Open London South Bank University on Google Maps">
+      <svg class="contact-map-bg" viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="240" fill="#eef3ff"/>
+        <!-- River Thames -->
+        <path d="M0,55 Q240,25 460,65 T800,45 L800,82 Q460,102 240,62 T0,92 Z" fill="#cfe0ff"/>
+        <!-- Street Grid -->
+        <g stroke="#ffffff" stroke-width="4" fill="none">
+          <path d="M120,0 L190,240"/>
+          <path d="M340,0 L390,240"/>
+          <path d="M540,0 L490,240"/>
+          <path d="M0,145 L800,125"/>
+          <path d="M0,195 L800,180"/>
+        </g>
+        <!-- LSBU Pin -->
+        <circle cx="465" cy="142" r="24" fill="#1456f1" fill-opacity="0.16"/>
+        <circle cx="465" cy="142" r="9" fill="#1456f1" stroke="#ffffff" stroke-width="3"/>
+      </svg>
+      <div class="contact-map-badge">
+        <span style="font-weight: 700; color: #14151a;">London South Bank University</span>
+        <span style="font-size: 0.88rem; color: #4b5563;">Tower Block, 103 Borough Rd, London SE1 0AA</span>
+        <span style="font-size: 0.9rem; font-weight: 600; color: #1456f1; margin-top: 0.25rem;">Open in Google Maps &rarr;</span>
+      </div>
+    </a>
   </div>
 </div>
