@@ -4,9 +4,6 @@ layout: page
 permalink: /contact/
 ---
 
-<link rel="stylesheet" href="https://unpkg.com" crossorigin="" />
-<script src="https://unpkg.com" crossorigin=""></script>
-
 <div class="contact-layout" markdown="0">
   <div class="contact-heading">
     <h1 style="margin: 0;">Contact</h1>
@@ -58,22 +55,13 @@ permalink: /contact/
       {% endif %}
     </ul>
 
-    <div id="lsbu-map" class="contact-map" style="height: 280px; width: 100%; z-index: 1;"></div>
+    <div class="contact-map">
+      <iframe
+        title="London South Bank University Map"
+        src="https://openstreetmap.org"
+        style="width: 100%; height: 280px; border: 0; display: block;"
+        loading="lazy">
+      </iframe>
+    </div>
   </div>
 </div>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    if (typeof L !== "undefined") {
-      var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
-      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: "&copy; OpenStreetMap"
-      }).addTo(map);
-      L.marker([51.4982, -0.1023])
-        .addTo(map)
-        .bindPopup("<strong>London South Bank University</strong><br>Tower Block, SE1 0AA")
-        .openPopup();
-    }
-  });
-</script>
