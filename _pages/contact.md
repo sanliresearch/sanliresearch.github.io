@@ -34,7 +34,7 @@ permalink: /contact/
         </span>
         <div>
           Tower Block, Division of Electrical and Electronic Engineering,<br>
-          <a href="https://lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
+          <a href="https://www.lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
         </div>
       </li>
 
@@ -63,24 +63,17 @@ permalink: /contact/
 </div>
 
 <script>
-  window.addEventListener("load", function () {
-    if (window.L) {
-      var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
-      L.tileLayer("https://{s}://{z}/{x}/{y}{r}.png", {
-        maxZoom: 19,
-        attribution: "&copy; OpenStreetMap &copy; CARTO"
-      }).addTo(map);
-      L.circleMarker([51.4982, -0.1023], {
-        radius: 9,
-        fillColor: "#1456f1",
-        color: "#ffffff",
-        weight: 3,
-        opacity: 1,
-        fillOpacity: 1
-      })
-        .addTo(map)
-        .bindPopup("<strong>London South Bank University</strong><br>Tower Block, London SE1 0AA")
-        .openPopup();
-    }
-  });
+window.addEventListener("load", function() {
+  if (typeof L !== "undefined") {
+    var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
+    L.tileLayer("https://openstreetmap.org{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap"
+    }).addTo(map);
+    L.marker([51.4982, -0.1023]).addTo(map)
+      .bindPopup("<strong>London South Bank University</strong><br>Tower Block, London SE1 0AA")
+      .openPopup();
+    setTimeout(function() { map.invalidateSize(); }, 300);
+  }
+});
 </script>
