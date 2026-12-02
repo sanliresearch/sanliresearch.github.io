@@ -8,14 +8,14 @@ permalink: /research/bioelectronics/
 
 # Flexible Bioelectronics &amp; Wearable Sensors
 
-<div class="research-detail-card">
-<p>We engineer <strong>skin-conformal, stretchable, and biodegradable bioelectronic patches</strong> and wearable sensor arrays for continuous, non-invasive health monitoring and human–machine interfaces.</p>
+<div class="research-detail-card" markdown="0">
+<p>We engineer <strong>skin-conformal, stretchable, and biodegradable bioelectronic patches</strong> alongside wearable and electrochemical biosensor platforms for continuous, non-invasive health monitoring and human–machine interfaces.</p>
 
 <h3>Key Focus Areas</h3>
 <ul>
 <li><strong>Degradable bioelectronic patches</strong> for high-fidelity electrophysiology (ECG, EMG) and gesture-controlled robotics</li>
-<li><strong>Electrospun soft-sensing platforms</strong> (<em>SqueezAble</em>) for pediatric rehabilitation and motion tracking</li>
-<li><strong>Wearable breath &amp; respiratory sensors</strong> for real-time monitoring of clinical biomarkers</li>
+<li><strong>Electrospun soft-sensing platforms</strong> (<em>SqueezAble</em>) for pediatric rehabilitation and human motion tracking</li>
+<li><strong>Wearable breath, respiratory &amp; electrochemical biosensors</strong> (including battery-free NFC and paper-based sensing platforms) for rapid monitoring of clinical biomarkers</li>
 </ul>
 </div>
 
