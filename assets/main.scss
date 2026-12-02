@@ -532,5 +532,22 @@ main strong, main b {
   border: 0;
 }
 
+.contact-map-card {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.contact-map-bg {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+}
+
+.contact-map-badge {
+  position: relative !important;
+  z-index: 1 !important;
+}
 
 
