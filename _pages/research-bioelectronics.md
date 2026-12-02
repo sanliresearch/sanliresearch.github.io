@@ -9,7 +9,7 @@ permalink: /research/bioelectronics/
 # Flexible Bioelectronics &amp; Wearable Sensors
 
 <div class="research-detail-card" markdown="0">
-<p>We engineer <strong>skin-conformal, stretchable, and biodegradable bioelectronic patches</strong> alongside wearable and electrochemical biosensor platforms for continuous, non-invasive health monitoring and human–machine interfaces.</p>
+<p>We engineer <strong>skin-conformal, stretchable</strong> and <strong>biodegradable bioelectronic patches</strong> alongside wearable and electrochemical biosensor platforms for continuous, non-invasive health monitoring and human–machine interfaces.</p>
 
 <h3>Key Focus Areas</h3>
 <ul>
