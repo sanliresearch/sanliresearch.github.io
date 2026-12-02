@@ -4,6 +4,9 @@ layout: page
 permalink: /contact/
 ---
 
+<link rel="stylesheet" href="https://unpkg.com" crossorigin="" />
+<script src="https://unpkg.com" crossorigin=""></script>
+
 <div class="contact-layout" markdown="0">
   <div class="contact-heading">
     <h1 style="margin: 0;">Contact</h1>
@@ -31,7 +34,7 @@ permalink: /contact/
         </span>
         <div>
           Tower Block, Division of Electrical and Electronic Engineering,<br>
-          <a href="https://lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
+          <a href="https://www.lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
         </div>
       </li>
 
@@ -55,12 +58,22 @@ permalink: /contact/
       {% endif %}
     </ul>
 
-    <div class="contact-map">
-      <iframe
-        title="London South Bank University Map"
-        src="https://openstreetmap.org"
-        loading="lazy">
-      </iframe>
-    </div>
+    <div id="lsbu-map" class="contact-map" style="height: 280px; width: 100%; z-index: 1;"></div>
   </div>
 </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (typeof L !== "undefined") {
+      var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution: "&copy; OpenStreetMap"
+      }).addTo(map);
+      L.marker([51.4982, -0.1023])
+        .addTo(map)
+        .bindPopup("<strong>London South Bank University</strong><br>Tower Block, SE1 0AA")
+        .openPopup();
+    }
+  });
+</script>
