@@ -10,22 +10,20 @@
     </div>
     <div>
       <h2 class="footer-heading">Contact</h2>
-      <p>
+      <p style="margin-bottom: 0;">
         <a href="mailto:{{ site.email }}">{% include icon.html name="envelope" %} {{ site.email }}</a><br>
         {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}">{% include icon.html name="github" %} GitHub</a><br>{% endif %}
-      </p>
-      <div style="margin-top: 0.75rem;">
-        <a href="https://lsbu.ac.uk" target="_blank" rel="noopener" aria-label="London South Bank University">
-          <img src="{{ '/images/lsbupng.png' | relative_url }}" alt="London South Bank University" style="max-height: 120px; width: auto; display: block;">
+        <a href="https://lsbu.ac.uk" target="_blank" rel="noopener" aria-label="London South Bank University" style="display: inline-block; margin-top: 0.35rem; border-bottom: none; background: none;">
+          <img src="{{ '/images/lsbupng.png' | relative_url }}" alt="London South Bank University" style="max-height: 36px; width: auto; display: block;">
         </a>
-      </div>
+      </p>
     </div>
     <div>
       <h2 class="footer-heading">Links</h2>
       <p>
         {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}">{% include icon.html name="google-scholar" %} Google Scholar</a><br>{% endif %}
         {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}">{% include icon.html name="researchgate" %} ResearchGate</a><br>{% endif %}
-        <a href="https://github.com/sbryngelson/academic-website-template">{% include icon.html name="github" %} Use this template!</a>
+        <a href="https://github.com">{% include icon.html name="github" %} Use this template!</a>
       </p>
     </div>
   </div>
