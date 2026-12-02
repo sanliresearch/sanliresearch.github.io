@@ -53,7 +53,7 @@ nav_pages:
   - name: people
   - name: teaching
   - name: publications 
-  - name: talks
+  #- name: talks
   - name: contact
   #- name: blog
 
