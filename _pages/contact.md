@@ -4,6 +4,9 @@ layout: page
 permalink: /contact/
 ---
 
+<link rel="stylesheet" href="https://cloudflare.com" />
+<script src="https://cloudflare.com"></script>
+
 <div class="contact-layout" markdown="0">
   <div class="contact-heading">
     <h1 style="margin: 0;">Contact</h1>
@@ -31,7 +34,7 @@ permalink: /contact/
         </span>
         <div>
           Tower Block, Division of Electrical and Electronic Engineering,<br>
-          <a href="https://www.lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
+          <a href="https://lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
         </div>
       </li>
 
@@ -55,13 +58,29 @@ permalink: /contact/
       {% endif %}
     </ul>
 
-    <div class="contact-map">
-      <iframe
-        title="London South Bank University Map"
-        src="https://openstreetmap.org"
-        style="width: 100%; height: 280px; border: 0; display: block;"
-        loading="lazy">
-      </iframe>
-    </div>
+    <div id="lsbu-map" class="contact-map" style="height: 290px; width: 100%;"></div>
   </div>
 </div>
+
+<script>
+  window.addEventListener("load", function () {
+    if (window.L) {
+      var map = L.map("lsbu-map").setView([51.4982, -0.1023], 15);
+      L.tileLayer("https://{s}://{z}/{x}/{y}{r}.png", {
+        maxZoom: 19,
+        attribution: "&copy; OpenStreetMap &copy; CARTO"
+      }).addTo(map);
+      L.circleMarker([51.4982, -0.1023], {
+        radius: 9,
+        fillColor: "#1456f1",
+        color: "#ffffff",
+        weight: 3,
+        opacity: 1,
+        fillOpacity: 1
+      })
+        .addTo(map)
+        .bindPopup("<strong>London South Bank University</strong><br>Tower Block, London SE1 0AA")
+        .openPopup();
+    }
+  });
+</script>
