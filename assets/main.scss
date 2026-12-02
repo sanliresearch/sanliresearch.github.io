@@ -444,4 +444,16 @@ main strong, main b {
   transform: translateY(-2px);
 }
 
+/* Ana Sayfa 3 Sütunlu Araştırma Rozetleri */
+.modern-hero .chip-container.chip-three-col {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+@media (max-width: 900px) {
+  .modern-hero .chip-container.chip-three-col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
 
