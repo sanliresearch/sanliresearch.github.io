@@ -41,7 +41,7 @@ permalink: /teaching/
         <td>Graduate (M.Sc.)</td>
         <td>TU Chemnitz, Germany</td>
         <td>English</td>
-        <td>2020–2022</td>
+        <td>2015–2017</td>
         <td>~30 / term</td>
       </tr>
       <tr>
