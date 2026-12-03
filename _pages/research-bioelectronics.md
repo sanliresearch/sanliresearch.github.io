@@ -38,3 +38,8 @@ permalink: /research/bioelectronics/
     </div>
   </div>
 </div>
+
+<h2>Related Publications</h2>
+<div class="section-card">
+{% bibliography --query @*[topic~=bioelectronics] %}
+</div>
