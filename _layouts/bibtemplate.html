@@ -25,24 +25,18 @@
 {% if arxiv_id == nil or arxiv_id == "" %}
   {% if entry.type == 'unpublished' and entry.doi %}{% assign arxiv_id = entry.doi %}{% endif %}
 {% endif %}
-{% assign pub_img = entry.image | default: entry.preview %}
+{% assign pub_img = entry.image | default: entry.preview | strip %}
 
 <div class="pub-entry" data-pub-searchable>
   <div class="pub-card-inner">
-    {% if pub_img and pub_img != "" %}
-    <div class="pub-thumb">
-      <img src="{{ pub_img | prepend: '/images/publications/' | relative_url }}" alt="Graphical abstract" loading="lazy">
-    </div>
-    {% endif %}
-
     <div class="pub-content">
       {% if entry.year %}<span class="year-badge">{{ entry.year }}</span>{% endif %}
       <div class="pub-ref text-justify">{{ ref }}</div>
 
       <div class="pub-actions">
         {% if has_pdf %}<a href="{{ entry.file | prepend: '/papers/' | relative_url }}" target="_blank" class="btn-pill btn-pdf">PDF</a>{% endif %}
-        {% if arxiv_id and arxiv_id != "" %}<a href="https://arxiv.org/abs/{{ arxiv_id }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>{% endif %}
-        {% if entry.doi and entry.doi != arxiv_id %}<a href="https://doi.org/{{ entry.doi }}" target="_blank" class="btn-pill btn-doi">DOI</a>{% endif %}
+        {% if arxiv_id and arxiv_id != "" %}<a href="https://arxiv.org{{ arxiv_id }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>{% endif %}
+        {% if entry.doi and entry.doi != arxiv_id %}<a href="https://doi.org{{ entry.doi }}" target="_blank" class="btn-pill btn-doi">DOI</a>{% endif %}
         {% if entry.url %}<a href="{{ entry.url }}" target="_blank" class="btn-pill btn-link">Link</a>{% endif %}
         {% if entry.code %}<a href="{{ entry.code }}" target="_blank" class="btn-pill btn-code">Code</a>{% endif %}
         {% if entry.slides %}<a href="{{ entry.slides }}" target="_blank" class="btn-pill btn-slides">Slides</a>{% endif %}
@@ -63,5 +57,11 @@
       </div>
       {% endif %}
     </div>
+
+    {% if pub_img and pub_img != "" %}
+    <div class="pub-thumb">
+      <img src="{{ pub_img | prepend: '/images/publications/' | relative_url }}" alt="Graphical abstract" loading="lazy">
+    </div>
+    {% endif %}
   </div>
 </div>
