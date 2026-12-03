@@ -106,7 +106,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Sensors and Transducers I &amp; II</strong></td>
-        <td><span class="t-pill-neutral">Graduate (M.Sc.)</span></td>
+        <td><span class="t-pill-neutral">M.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>English</td>
         <td><span class="t-pill-blue">2020–2022</span></td>
@@ -114,7 +114,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Smart Materials</strong></td>
-        <td><span class="t-pill-neutral">Graduate (M.Sc.)</span></td>
+        <td><span class="t-pill-neutral">M.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>English</td>
         <td><span class="t-pill-blue">2020–2022</span></td>
@@ -122,7 +122,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Circuit Theory I &amp; II</strong></td>
-        <td><span class="t-pill-neutral">Undergraduate (B.Sc.)</span></td>
+        <td><span class="t-pill-neutral">B.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>German</td>
         <td><span class="t-pill-blue">2018–2022</span></td>
@@ -130,7 +130,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Industrial Automation &amp; Applied Control Technology</strong></td>
-        <td><span class="t-pill-neutral">Undergraduate (B.Sc.)</span></td>
+        <td><span class="t-pill-neutral"> B.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>German</td>
         <td><span class="t-pill-blue">2018–2022</span></td>
@@ -138,7 +138,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Introduction to Computer Science &amp; Programming</strong></td>
-        <td><span class="t-pill-neutral">Undergraduate (B.Sc.)</span></td>
+        <td><span class="t-pill-neutral"> B.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>German</td>
         <td><span class="t-pill-blue">2018–2022</span></td>
@@ -146,7 +146,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Scientific Research Methods &amp; Robotic Project</strong></td>
-        <td><span class="t-pill-neutral">Undergraduate (B.Sc.)</span></td>
+        <td><span class="t-pill-neutral"> B.Sc.</span></td>
         <td>Turkish-German University, Türkiye</td>
         <td>German</td>
         <td><span class="t-pill-blue">2018–2022</span></td>
@@ -154,7 +154,7 @@ permalink: /teaching/
       </tr>
       <tr>
         <td><strong>Automotive Sensors &amp; Smart Sensor Systems</strong></td>
-        <td><span class="t-pill-neutral">Graduate (M.Sc.)</span></td>
+        <td><span class="t-pill-neutral">M.Sc.</span></td>
         <td>TU Chemnitz, Germany</td>
         <td>English</td>
         <td><span class="t-pill-blue">2015–2017</span></td>
