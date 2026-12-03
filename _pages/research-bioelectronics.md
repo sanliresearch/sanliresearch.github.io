@@ -33,7 +33,7 @@ permalink: /research/bioelectronics/
       </div>
 
       <div style="display: flex; justify-content: center; align-items: center;">
-        <img src="{{ '/images/flexible-bioelectronics.png' | relative_url }}" alt="Flexible Bioelectronics and Wearable Sensors" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
+        <img src="{{ '/images/research/flexible-bioelectronics.png' | relative_url }}" alt="Flexible Bioelectronics and Wearable Sensors" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
       </div>
     </div>
   </div>
