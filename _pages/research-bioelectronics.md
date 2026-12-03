@@ -1,25 +1,24 @@
----
-title: "Flexible Bioelectronics & Wearable Sensors"
-layout: page
-permalink: /research/bioelectronics/
----
+<div style="display: grid; grid-template-columns: 1.25fr 1fr; gap: 2rem; align-items: center;">
+  <div>
+    <p style="margin-top: 0;">
+      We engineer <strong style="color: #1456f1;">skin-conformal, stretchable</strong> and <strong style="color: #1456f1;">biodegradable bioelectronic patches</strong> alongside wearable electrochemical sensors for continuous health monitoring.
+    </p>
 
-<p><a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a></p>
+    <h3 style="margin-top: 1.25rem; margin-bottom: 0.75rem;">Key Focus Areas</h3>
+    <ul style="margin-bottom: 0; padding-left: 1.25rem;">
+      <li style="margin-bottom: 0.5rem;">
+        <strong style="color: #1456f1;">Degradable bioelectronic patches</strong> for ECG/EMG recording and gesture-controlled robotics
+      </li>
+      <li style="margin-bottom: 0.5rem;">
+        <strong style="color: #1456f1;">Electrospun soft sensors</strong> (<em>SqueezAble</em>) for pediatric rehabilitation and motion tracking
+      </li>
+      <li style="margin-bottom: 0;">
+        <strong style="color: #1456f1;">Wearable &amp; NFC biosensors</strong> for rapid, non-invasive monitoring of clinical biomarkers
+      </li>
+    </ul>
+  </div>
 
-# Flexible Bioelectronics &amp; Wearable Sensors
-
-<div class="research-detail-card" markdown="0">
-<p>We engineer <strong>skin-conformal, stretchable</strong> and <strong>biodegradable bioelectronic patches</strong> alongside wearable and electrochemical biosensor platforms for continuous, non-invasive health monitoring and human–machine interfaces.</p>
-
-<h3>Key Focus Areas</h3>
-<ul>
-<li><strong>Degradable bioelectronic patches</strong> for high-fidelity electrophysiology (ECG, EMG) and gesture-controlled robotics</li>
-<li><strong>Electrospun soft-sensing platforms</strong> (<em>SqueezAble</em>) for pediatric rehabilitation and human motion tracking</li>
-<li><strong>Wearable breath, respiratory &amp; electrochemical biosensors</strong> (including battery-free NFC and paper-based sensing platforms) for rapid monitoring of clinical biomarkers</li>
-</ul>
-</div>
-
-<h2>Related Publications</h2>
-<div class="section-card">
-{% bibliography --query @*[topic~=bioelectronics] %}
+  <div style="display: flex; justify-content: center; align-items: center;">
+    <img src="{{ '/images/flexible-bioelectronics.png' | relative_url }}" alt="Flexible Bioelectronics and Wearable Sensors" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
+  </div>
 </div>
