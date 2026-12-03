@@ -1,9 +1,8 @@
 // =============================================================
 // Publications — Full-width search, bluish outer container,
-//                right-aligned figure
+//                right-aligned figure & strict mobile fit
 // =============================================================
 
-// Search bar matching outer container width
 .pub-search {
   display: block;
   width: 100% !important;
@@ -30,14 +29,12 @@
   }
 }
 
-// Outer bluish container
 #pubList {
   background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.02) 100%) !important;
   border: 1px solid rgba(20, 86, 241, 0.16) !important;
   border-radius: 16px;
 }
 
-// Individual publication card inside the bluish container
 .pub-entry {
   background-color: var(--bg-card);
   border: 1px solid rgba(20, 86, 241, 0.1);
@@ -45,6 +42,8 @@
   padding: 1.25rem 1.4rem;
   margin-bottom: 1rem;
   position: relative;
+  max-width: 100%;
+  box-sizing: border-box;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 
   &:hover {
@@ -63,14 +62,15 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 1.25rem;
+  max-width: 100%;
 }
 
 .pub-content {
   flex: 1 1 auto;
   min-width: 0;
+  max-width: 100%;
 }
 
-// Right-aligned figure box
 .pub-thumb {
   flex: 0 0 160px;
   width: 160px;
@@ -104,7 +104,6 @@
   margin-top: var(--space-3);
 }
 
-// Year badge — accent pill floated right inside text area
 .year-badge {
   display: inline-block;
   float: right;
@@ -121,14 +120,12 @@
   margin-top: 0.1rem;
 }
 
-// Selected publications on the home page: no list numbering
 .selected-pubs ol.bibliography {
   list-style: none;
   padding-left: 0;
   margin-bottom: 0;
 }
 
-// Collapsible bibtex/abstract
 .pub-collapse {
   max-height: 0;
   overflow: hidden;
@@ -152,7 +149,6 @@
   }
 }
 
-// Copy button inside bibtex blocks
 .copy-wrapper {
   position: relative;
 }
@@ -189,26 +185,8 @@
   }
 }
 
-// Mobile layout
-@media (max-width: 640px) {
-  .pub-card-inner {
-    flex-direction: column;
-  }
-
-  .pub-thumb {
-    flex: none;
-    width: 100%;
-    height: 160px;
-  }
-
-  .year-badge {
-    float: none;
-    margin-left: 0;
-    margin-bottom: 0.4rem;
-  }
-}
 // =============================================================
-// Portrait mobile strict width & overflow fix
+// Mobile portrait strict fit (Home, Research & Publications)
 // =============================================================
 @media (max-width: 768px) {
   .site-container,
@@ -221,6 +199,13 @@
     max-width: 100% !important;
     width: 100% !important;
     box-sizing: border-box !important;
+  }
+
+  .section-card,
+  .selected-pubs {
+    padding-left: 0.9rem !important;
+    padding-right: 0.9rem !important;
+    overflow-x: hidden !important;
   }
 
   ol.bibliography {
@@ -237,18 +222,28 @@
   }
 
   ol.bibliography > li {
-    display: list-item !important;
     width: 100% !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
   }
 
-  .selected-pubs ol.bibliography > li {
-    display: block !important;
+  .pub-card-inner {
+    flex-direction: column !important;
+  }
+
+  .pub-thumb {
+    flex: none !important;
+    width: 100% !important;
+    height: 160px !important;
+  }
+
+  .year-badge {
+    float: none !important;
+    margin-left: 0 !important;
+    margin-bottom: 0.4rem !important;
   }
 
   .pub-entry,
-  .pub-card-inner,
   .pub-content,
   .pub-ref,
   .pub-ref * {
@@ -258,6 +253,11 @@
     overflow-wrap: break-word !important;
     word-wrap: break-word !important;
     word-break: break-word !important;
+  }
+
+  .pub-entry {
+    padding: 0.95rem !important;
+    width: 100% !important;
   }
 
   .pub-ref {
@@ -273,9 +273,3 @@
     word-break: break-all !important;
   }
 }
-
-  .pub-actions {
-    flex-wrap: wrap !important;
-  }
-}
-
