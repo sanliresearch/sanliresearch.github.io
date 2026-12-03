@@ -4,9 +4,45 @@ layout: page
 permalink: /about/
 ---
 
+<style>
+  .about-blue-card {
+    background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.025) 100%) !important;
+    background-color: rgba(20, 86, 241, 0.04) !important;
+    border: 1px solid rgba(20, 86, 241, 0.16) !important;
+    border-radius: 16px !important;
+  }
+
+  .about-blue-card h3,
+  .about-blue-card h4 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .about-styled-list {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+  }
+
+  .about-styled-list li {
+    color: var(--text-primary, #1e293b);
+    font-size: 0.96rem;
+    line-height: 1.65;
+    margin-bottom: 0.85rem;
+  }
+
+  .about-styled-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  .about-role-highlight {
+    font-weight: 700;
+    color: #1456f1;
+  }
+</style>
+
 <p><a href="{{ '/people/' | relative_url }}">&larr; Back to People</a></p>
 
-# Abdulkadir Sanli
+<h1>Abdulkadir Sanli</h1>
 
 <div class="research-detail-card">
 <div class="pi-card">
@@ -34,14 +70,20 @@ permalink: /about/
 </div>
 </div>
 
-
 <div class="about-two-col">
 {% if site.data.grants %}
-<div class="section-card">
+<div class="section-card about-blue-card">
 <h3>Grants</h3>
-<ul>
+<ul class="about-styled-list">
 {% for grant in site.data.grants %}
-<li>{{ grant.name }}</li>
+  {% assign parts = grant.name | split: ", " %}
+  {% if parts.size > 1 %}
+    {% assign first_part = parts[0] %}
+    {% assign rest_part = grant.name | remove_first: first_part %}
+    <li><span class="about-role-highlight">{{ first_part }}</span>{{ rest_part }}</li>
+  {% else %}
+    <li>{{ grant.name }}</li>
+  {% endif %}
 {% endfor %}
 </ul>
 </div>
@@ -49,17 +91,25 @@ permalink: /about/
 
 <div style="display: flex; flex-direction: column; gap: 1.5rem;">
 {% if site.data.awards %}
-<div class="section-card">
+<div class="section-card about-blue-card">
 <h3>Awards</h3>
-<ul>
+<ul class="about-styled-list">
 {% for award in site.data.awards %}
-<li>{{ award.name | replace: "-","–" }}</li>
+  {% assign award_clean = award.name | replace: "-","–" %}
+  {% assign ap_parts = award_clean | split: ", " %}
+  {% if ap_parts.size > 1 %}
+    {% assign a_first = ap_parts[0] %}
+    {% assign a_rest = award_clean | remove_first: a_first %}
+    <li><strong style="color: var(--text-primary); font-weight: 700;">{{ a_first }}</strong>{{ a_rest }}</li>
+  {% else %}
+    <li>{{ award_clean }}</li>
+  {% endif %}
 {% endfor %}
 </ul>
 </div>
 {% endif %}
 
-<div class="section-card">
+<div class="section-card about-blue-card">
 <h3>Languages</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem;">
   <span class="chip"><strong>Turkish</strong> &middot; Native</span>
@@ -74,7 +124,7 @@ permalink: /about/
 </div>
 
 {% if site.data.funders %}
-<div class="section-card">
+<div class="section-card about-blue-card">
 <h4>Sponsors</h4>
 <div class="sponsor-logos" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-6);">
 {% for funder in site.data.funders %}
