@@ -143,3 +143,22 @@
     color: var(--text-muted);
   }
 }
+@media (max-width: 768px) {
+  #pubList,
+  #pubList ol.bibliography,
+  .pub-entry {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    overflow: visible !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .year-badge {
+    float: none;
+    display: inline-block;
+    margin-left: 0;
+    margin-bottom: var(--space-2);
+  }
+}
