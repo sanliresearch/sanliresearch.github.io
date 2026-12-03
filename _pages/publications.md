@@ -5,18 +5,6 @@ permalink: /publications/
 ---
 
 <style>
-  #pubSearch.pub-search {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-    padding: 0.85rem 1.25rem !important;
-    border: 1px solid rgba(20, 86, 241, 0.28) !important;
-    border-radius: 999px !important;
-    background-color: var(--bg-card, #ffffff) !important;
-    margin-bottom: 1.5rem !important;
-  }
-
   #pubList.section-card {
     width: 100% !important;
     max-width: 100% !important;
@@ -41,7 +29,7 @@ permalink: /publications/
 
 <h1>Publications</h1>
 
-<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
+<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year..." style="display: block; width: 100%; max-width: none; box-sizing: border-box; padding: 0.85rem 1.25rem; border: 1px solid rgba(20, 86, 241, 0.28); border-radius: 999px; background-color: var(--bg-card, #ffffff); margin-bottom: 1.5rem;">
 
 <div class="section-card" id="pubList">
 <h2>Refereed Journal Articles</h2>
