@@ -1,5 +1,5 @@
 ---
-title: "Flexible Bioelectronics & Wearable Sensors"
+title: "Flexible Bioelectronics"
 layout: page
 permalink: /research/bioelectronics/
 ---
