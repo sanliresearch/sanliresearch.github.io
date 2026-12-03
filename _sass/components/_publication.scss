@@ -208,47 +208,71 @@
   }
 }
 // =============================================================
-// Global mobile overflow fix (Home, Research & Publications)
+// Portrait mobile strict width & overflow fix
 // =============================================================
-.selected-pubs,
-.section-card,
-ol.bibliography,
-.pub-entry,
-.pub-card-inner,
-.pub-content,
-.pub-ref,
-.pub-ref a {
-  max-width: 100%;
-  box-sizing: border-box;
-  overflow-wrap: anywhere;
-  word-break: break-word;
-}
-
 @media (max-width: 768px) {
-  .selected-pubs,
-  .section-card {
-    padding-left: 0.9rem !important;
-    padding-right: 0.9rem !important;
-    overflow-x: hidden !important;
+  .site-container,
+  .home-grid,
+  .home-grid > div,
+  .home-content,
+  .section-card,
+  .selected-pubs {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   ol.bibliography {
-    padding-left: 1.15rem !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 1.2rem !important;
     margin-left: 0 !important;
+    box-sizing: border-box !important;
   }
 
   .selected-pubs ol.bibliography {
     padding-left: 0 !important;
   }
 
-  .pub-entry {
-    padding: 0.95rem !important;
+  ol.bibliography > li {
+    display: list-item !important;
     width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .selected-pubs ol.bibliography > li {
+    display: block !important;
+  }
+
+  .pub-entry,
+  .pub-card-inner,
+  .pub-content,
+  .pub-ref,
+  .pub-ref * {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+    word-break: break-word !important;
   }
 
   .pub-ref {
     text-align: left !important;
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
   }
+
+  .pub-collapse pre {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    white-space: pre-wrap !important;
+    word-break: break-all !important;
+  }
+}
 
   .pub-actions {
     flex-wrap: wrap !important;
