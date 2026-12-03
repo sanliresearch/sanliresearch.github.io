@@ -5,16 +5,36 @@ permalink: /publications/
 ---
 
 <style>
+  .pub-search-wrap {
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .pub-search-wrap #pubSearch {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0.85rem 1.25rem !important;
+    border: 1px solid rgba(20, 86, 241, 0.28) !important;
+    border-radius: 999px !important;
+    background-color: var(--bg-card, #ffffff) !important;
+    font-size: 0.95rem !important;
+  }
+
   #pubList.section-card {
     width: 100% !important;
     max-width: 100% !important;
-    background: linear-gradient(180deg, rgba(20, 86, 241, 0.06) 0%, rgba(20, 86, 241, 0.025) 100%) !important;
+    box-sizing: border-box !important;
+    background: rgba(20, 86, 241, 0.05) !important;
+    background-color: rgba(20, 86, 241, 0.05) !important;
     border: 1px solid rgba(20, 86, 241, 0.18) !important;
     border-radius: 16px !important;
   }
 
   #pubList .pub-entry {
     background: var(--bg-card, #ffffff) !important;
+    background-color: var(--bg-card, #ffffff) !important;
     border: 1px solid rgba(20, 86, 241, 0.12) !important;
     border-radius: 12px !important;
     padding: 1.25rem 1.4rem !important;
@@ -29,7 +49,9 @@ permalink: /publications/
 
 <h1>Publications</h1>
 
-<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year..." style="display: block; width: 100%; max-width: none; box-sizing: border-box; padding: 0.85rem 1.25rem; border: 1px solid rgba(20, 86, 241, 0.28); border-radius: 999px; background-color: var(--bg-card, #ffffff); margin-bottom: 1.5rem;">
+<div class="pub-search-wrap" markdown="0">
+  <input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
+</div>
 
 <div class="section-card" id="pubList">
 <h2>Refereed Journal Articles</h2>
