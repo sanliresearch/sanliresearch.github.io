@@ -1,7 +1,7 @@
 ---
 title: "Flexible Bioelectronics & Wearable Sensors"
 layout: page
-permalink: /research/flexible-bioelectronics/
+permalink: /research/bioelectronics/
 ---
 
 <div markdown="0">
