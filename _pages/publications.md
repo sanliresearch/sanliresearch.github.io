@@ -30,6 +30,12 @@ permalink: /publications/
     background-color: rgba(20, 86, 241, 0.05) !important;
     border: 1px solid rgba(20, 86, 241, 0.18) !important;
     border-radius: 16px !important;
+    overflow-x: hidden !important;
+  }
+
+  #pubList ol.bibliography {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   #pubList .pub-entry {
@@ -39,11 +45,41 @@ permalink: /publications/
     border-radius: 12px !important;
     padding: 1.25rem 1.4rem !important;
     margin-bottom: 1rem !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
   }
 
   #pubList .pub-entry:hover {
     border-color: rgba(20, 86, 241, 0.35) !important;
     box-shadow: 0 8px 20px -8px rgba(20, 86, 241, 0.14) !important;
+  }
+
+  #pubList .pub-content,
+  #pubList .pub-ref,
+  #pubList .pub-ref a {
+    max-width: 100% !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+
+  @media (max-width: 640px) {
+    #pubList.section-card {
+      padding: 1.1rem 0.9rem !important;
+    }
+
+    #pubList ol.bibliography {
+      padding-left: 1.25rem !important;
+    }
+
+    #pubList .pub-entry {
+      padding: 1rem !important;
+    }
+
+    #pubList .pub-ref {
+      text-align: left !important;
+    }
   }
 </style>
 
