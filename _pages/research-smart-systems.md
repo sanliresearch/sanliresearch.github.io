@@ -1,5 +1,5 @@
 ---
-title: "Autonomous Drug Delivery & Smart Instrumentation"
+title: "Autonomous Drug Delivery & Smart Systems"
 layout: page
 permalink: /research/smart-systems/
 ---
@@ -9,7 +9,7 @@ permalink: /research/smart-systems/
     <a href="{{ '/research/' | relative_url }}">&larr; Back to All Research Areas</a>
   </p>
 
-  <h1 style="margin-top: 0; margin-bottom: 1.5rem;">Autonomous Drug Delivery &amp; Smart Instrumentation</h1>
+  <h1 style="margin-top: 0; margin-bottom: 1.5rem;">Autonomous Drug Delivery &amp; Smart Systems</h1>
 
   <div style="background: rgba(20, 86, 241, 0.05); border: 1px solid rgba(20, 86, 241, 0.14); border-radius: 16px; padding: 2rem;">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; align-items: center;">
