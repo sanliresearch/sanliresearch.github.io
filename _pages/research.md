@@ -10,7 +10,7 @@ permalink: /research/
 
 <div class="research-card" id="bioelectronics">
 <div class="research-body">
-<h2 class="research-title"><a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics &amp; Wearable Sensors</a></h2>
+<h2 class="research-title"><a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics</a></h2>
 <p class="research-desc">Design and fabrication of skin-conformal, stretchable, and electrospun wearable sensors alongside electrochemical and NFC biosensor platforms for continuous physiological monitoring, breath analysis, rehabilitation, and human–machine interfaces.</p>
 <p style="margin-top: var(--space-3);"><a href="{{ '/research/bioelectronics/' | relative_url }}" style="color: #1456f1; font-weight: 600;">Explore area &amp; publications &rarr;</a></p>
 </div>
