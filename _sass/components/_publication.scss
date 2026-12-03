@@ -1,11 +1,47 @@
 // =============================================================
-// Publication entry — Bluish card style + optional figure
+// Publications — Full-width search, bluish outer container,
+//                right-aligned figure
 // =============================================================
 
+// Search bar matching outer container width
+.pub-search {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid rgba(20, 86, 241, 0.24);
+  border-radius: var(--radius-full);
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.92rem;
+  margin-bottom: var(--space-6);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+
+  &:focus {
+    outline: none;
+    border-color: #1456f1;
+    box-shadow: 0 0 0 3px rgba(20, 86, 241, 0.14);
+  }
+
+  &::placeholder {
+    color: var(--text-muted);
+  }
+}
+
+// Outer bluish container
+#pubList {
+  background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.02) 100%) !important;
+  border: 1px solid rgba(20, 86, 241, 0.16) !important;
+  border-radius: 16px;
+}
+
+// Individual publication card inside the bluish container
 .pub-entry {
-  background: linear-gradient(180deg, rgba(20, 86, 241, 0.045) 0%, rgba(20, 86, 241, 0.015) 100%);
-  border: 1px solid rgba(20, 86, 241, 0.14);
-  border-radius: 14px;
+  background-color: var(--bg-card);
+  border: 1px solid rgba(20, 86, 241, 0.1);
+  border-radius: 12px;
   padding: 1.25rem 1.4rem;
   margin-bottom: 1rem;
   position: relative;
@@ -13,8 +49,8 @@
 
   &:hover {
     transform: translateY(-2px);
-    border-color: rgba(20, 86, 241, 0.35);
-    box-shadow: 0 10px 22px -8px rgba(20, 86, 241, 0.14);
+    border-color: rgba(20, 86, 241, 0.32);
+    box-shadow: 0 8px 20px -8px rgba(20, 86, 241, 0.14);
   }
 
   &:last-child {
@@ -25,17 +61,24 @@
 .pub-card-inner {
   display: flex;
   align-items: flex-start;
+  justify-content: space-between;
   gap: 1.25rem;
 }
 
+.pub-content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+// Right-aligned figure box
 .pub-thumb {
-  flex: 0 0 155px;
-  width: 155px;
-  height: 112px;
+  flex: 0 0 160px;
+  width: 160px;
+  height: 115px;
   border-radius: 10px;
   overflow: hidden;
   background: #ffffff;
-  border: 1px solid rgba(20, 86, 241, 0.15);
+  border: 1px solid rgba(20, 86, 241, 0.16);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -54,11 +97,6 @@
   }
 }
 
-.pub-content {
-  flex: 1 1 auto;
-  min-width: 0;
-}
-
 .pub-actions {
   display: flex;
   flex-wrap: wrap;
@@ -66,7 +104,7 @@
   margin-top: var(--space-3);
 }
 
-// Year badge — accent pill floated right
+// Year badge — accent pill floated right inside text area
 .year-badge {
   display: inline-block;
   float: right;
@@ -148,30 +186,6 @@
     color: #1456f1;
     border-color: #1456f1;
     opacity: 1;
-  }
-}
-
-// Search bar
-.pub-search {
-  width: 100%;
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid rgba(20, 86, 241, 0.22);
-  border-radius: var(--radius-full);
-  background-color: var(--bg-card);
-  color: var(--text-primary);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.875rem;
-  margin-bottom: var(--space-6);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
-
-  &:focus {
-    outline: none;
-    border-color: #1456f1;
-    box-shadow: 0 0 0 3px rgba(20, 86, 241, 0.14);
-  }
-
-  &::placeholder {
-    color: var(--text-muted);
   }
 }
 
