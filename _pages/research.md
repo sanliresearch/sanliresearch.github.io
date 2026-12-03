@@ -86,7 +86,7 @@ permalink: /research/
           </svg>
         </div>
         <h2 class="custom-research-title">
-          <a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics &amp; Wearable Sensors</a>
+          <a href="{{ '/research/bioelectronics/' | relative_url }}">Flexible Bioelectronics</a>
         </h2>
         <p class="custom-research-desc">
           Skin-conformal, stretchable, and NFC biosensor platforms for continuous health monitoring, breath analysis, and rehabilitation.
