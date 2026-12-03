@@ -18,6 +18,44 @@ permalink: /about/
     margin-bottom: 1rem;
   }
 
+  .edu-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1.15rem;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .edu-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    color: var(--text-primary, #1e293b);
+    font-size: 0.96rem;
+    line-height: 1.55;
+  }
+
+  .edu-year-pill {
+    flex-shrink: 0;
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.18rem 0.65rem;
+    border-radius: 999px;
+    background-color: rgba(20, 86, 241, 0.1);
+    color: #1456f1;
+    border: 1px solid rgba(20, 86, 241, 0.25);
+    margin-top: 0.15rem;
+  }
+
+  .edu-degree {
+    font-weight: 700;
+    color: var(--text-primary, #0f172a);
+  }
+
   .about-styled-list {
     padding-left: 1.2rem;
     margin-bottom: 0;
@@ -44,12 +82,12 @@ permalink: /about/
 
 <h1>Abdulkadir Sanli</h1>
 
-<div class="research-detail-card">
+<div class="research-detail-card about-blue-card">
 <div class="pi-card">
-<img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160">
+<img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160" style="border-radius: 14px; border: 2px solid rgba(20, 86, 241, 0.18);">
 <div>
-<h2 class="pi-name">{{ site.name }}</h2>
-<p style="font-style: italic; color: var(--text-secondary);">{{ site.title }}, {{ site.institution }}</p>
+<h2 class="pi-name" style="margin-bottom: 0.25rem;">{{ site.name }}</h2>
+<p style="font-style: italic; color: var(--text-secondary); margin-top: 0;">{{ site.title }}, {{ site.institution }}</p>
 <div class="pi-links">
 {% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
 {% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
@@ -59,10 +97,23 @@ permalink: /about/
 {% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
 {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
 </div>
+
 {% if site.data.pi[0].education %}
-<ul style="margin-top: var(--space-4);">
+<ul class="edu-list">
 {% for education in site.data.pi[0].education %}
-<li>{{ education | replace: "-","–" }}</li>
+  {% assign edu_clean = education | replace: "-","–" %}
+  {% if edu_clean contains ") " %}
+    {% assign year_split = edu_clean | split: ") " %}
+    {% assign year_val = year_split[0] | remove_first: "(" %}
+    {% assign rest_edu = edu_clean | remove_first: year_split[0] | remove_first: ") " %}
+    {% assign rest_edu = rest_edu | replace_first: "Ph.D.", "<span class='edu-degree'>Ph.D.</span>" | replace_first: "M.Eng.", "<span class='edu-degree'>M.Eng.</span>" | replace_first: "M.Sc.", "<span class='edu-degree'>M.Sc.</span>" | replace_first: "B.Sc.", "<span class='edu-degree'>B.Sc.</span>" %}
+    <li class="edu-item">
+      <span class="edu-year-pill">{{ year_val }}</span>
+      <span>{{ rest_edu }}</span>
+    </li>
+  {% else %}
+    <li class="edu-item">{{ edu_clean }}</li>
+  {% endif %}
 {% endfor %}
 </ul>
 {% endif %}
