@@ -83,7 +83,7 @@ permalink: /people/
 </div>
 
 <div class="team-card" style="text-align: left; padding: 1.5rem;">
-<h3 class="team-name" style="margin-bottom: 0.25rem;">Dr. Sofia Lindqvist</h3>
+<h3 class="team-name" style="margin-bottom: 0.25rem;">Dr. Dimitrios Papageorgiou</h3>
 <p class="team-info" style="color: #1456f1; font-weight: 600; margin-bottom: 0.35rem;">Queen Mary University of London, UK</p>
 <p class="team-info" style="font-size: 0.9rem; margin-bottom: 0.85rem;">School of Engineering &amp; Materials Science &middot; Sustainable Polymers</p>
 <div class="team-links" style="justify-content: flex-start;">
