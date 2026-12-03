@@ -33,7 +33,7 @@ permalink: /research/polymers/
       </div>
 
       <div style="display: flex; justify-content: center; align-items: center;">
-        <img src="{{ '/images/polymers.png' | relative_url }}" alt="Functional Polymers and Nanocomposites" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
+        <img src="{{ '/images/research/polymers.png' | relative_url }}" alt="Functional Polymers and Nanocomposites" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
       </div>
     </div>
   </div>
