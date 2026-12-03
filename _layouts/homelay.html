@@ -2,6 +2,17 @@
 layout: default
 ---
 
+<style>
+  .home-grid {
+    align-items: start !important;
+  }
+
+  .home-grid > .home-content > *:first-child,
+  .home-grid > div:last-child > *:first-child {
+    margin-top: 0 !important;
+  }
+</style>
+
 <div class="home-grid">
   <div class="home-content">
     {{ content }}
