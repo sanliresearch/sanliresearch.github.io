@@ -37,14 +37,6 @@ permalink: /teaching/
         <td>~200 / term</td>
       </tr>
       <tr>
-        <td><strong>Automotive Sensors &amp; Smart Sensor Systems</strong></td>
-        <td>Graduate (M.Sc.)</td>
-        <td>TU Chemnitz, Germany</td>
-        <td>English</td>
-        <td>2015–2017</td>
-        <td>~30 / term</td>
-      </tr>
-      <tr>
         <td><strong>Sensors and Transducers I &amp; II</strong></td>
         <td>Graduate (M.Sc.)</td>
         <td>Turkish-German University, Türkiye</td>
@@ -91,6 +83,14 @@ permalink: /teaching/
         <td>German</td>
         <td>2018–2022</td>
         <td>~45 / term</td>
+      </tr>
+      <tr>
+        <td><strong>Automotive Sensors &amp; Smart Sensor Systems</strong></td>
+        <td>Graduate (M.Sc.)</td>
+        <td>TU Chemnitz, Germany</td>
+        <td>English</td>
+        <td>2015–2017</td>
+        <td>~30 / term</td>
       </tr>
     </tbody>
   </table>
