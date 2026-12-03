@@ -114,7 +114,7 @@ permalink: /teaching/
         <td>Ph.D. (Co-supervisor)</td>
         <td>Resilient, Repairable and Recyclable Electronics Based on Natural Polymers</td>
         <td>Queen Mary University of London</td>
-        <td>Expected 2027</td>
+        <td>Expected 2028</td>
       </tr>
       <tr>
         <td><strong>I. F. Ertas</strong></td>
