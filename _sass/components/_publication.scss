@@ -207,3 +207,51 @@
     margin-bottom: 0.4rem;
   }
 }
+// =============================================================
+// Global mobile overflow fix (Home, Research & Publications)
+// =============================================================
+.selected-pubs,
+.section-card,
+ol.bibliography,
+.pub-entry,
+.pub-card-inner,
+.pub-content,
+.pub-ref,
+.pub-ref a {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 768px) {
+  .selected-pubs,
+  .section-card {
+    padding-left: 0.9rem !important;
+    padding-right: 0.9rem !important;
+    overflow-x: hidden !important;
+  }
+
+  ol.bibliography {
+    padding-left: 1.15rem !important;
+    margin-left: 0 !important;
+  }
+
+  .selected-pubs ol.bibliography {
+    padding-left: 0 !important;
+  }
+
+  .pub-entry {
+    padding: 0.95rem !important;
+    width: 100% !important;
+  }
+
+  .pub-ref {
+    text-align: left !important;
+  }
+
+  .pub-actions {
+    flex-wrap: wrap !important;
+  }
+}
+
