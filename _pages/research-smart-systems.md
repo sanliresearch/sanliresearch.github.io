@@ -33,7 +33,7 @@ permalink: /research/smart-systems/
       </div>
 
       <div style="display: flex; justify-content: center; align-items: center;">
-        <img src="{{ '/images/smart-systems.png' | relative_url }}" alt="Autonomous Drug Delivery and Smart Instrumentation" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
+        <img src="{{ '/images/research/smart-systems.png' | relative_url }}" alt="Autonomous Drug Delivery and Smart Instrumentation" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 10px;">
       </div>
     </div>
   </div>
