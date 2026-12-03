@@ -21,6 +21,22 @@ permalink: /teaching/
     </thead>
     <tbody>
       <tr>
+        <td><strong>Circuits, Signals and Systems</strong></td>
+        <td>Undergraduate (B.Eng. – Level 5)</td>
+        <td>London South Bank University, UK</td>
+        <td>English</td>
+        <td>2027–Present</td>
+        <td>~80–100 / term</td>
+      </tr>
+      <tr>
+        <td><strong>Principles of Instrumentation and Measurement</strong></td>
+        <td>Undergraduate (B.Eng. – Level 4)</td>
+        <td>London South Bank University, UK</td>
+        <td>English</td>
+        <td>2027–Present</td>
+        <td>~200 / term</td>
+      </tr>
+      <tr>
         <td><strong>Automotive Sensors &amp; Smart Sensor Systems</strong></td>
         <td>Graduate (M.Sc.)</td>
         <td>TU Chemnitz, Germany</td>
