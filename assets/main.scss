@@ -275,42 +275,6 @@ main strong, main b {
 }
 
 /* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu */
-.section-card:has(.news-scrollable),
-.home-sidebar .section-card,
-.news-card,
-.home-layout > *:last-child,
-.home-grid > *:last-child,
-main aside,
-main aside > div,
-.news-section,
-.news-wrapper {
-  background: #f4f7fe !important;
-  background-color: #f4f7fe !important;
-  border: 1px solid rgba(20, 86, 241, 0.12) !important;
-  border-radius: 16px !important;
-}
-
-[data-bs-theme="dark"] .section-card:has(.news-scrollable),
-[data-bs-theme="dark"] .home-sidebar .section-card,
-[data-bs-theme="dark"] .news-card,
-[data-bs-theme="dark"] .home-layout > *:last-child,
-[data-bs-theme="dark"] .home-grid > *:last-child,
-[data-bs-theme="dark"] main aside,
-[data-bs-theme="dark"] main aside > div,
-[data-bs-theme="dark"] .news-section,
-[data-bs-theme="dark"] .news-wrapper {
-  background: #171d2b !important;
-  background-color: #171d2b !important;
-}
-
-.news-scrollable,
-.news-scrollable * {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
 .news-scrollable {
   max-height: 360px;
   overflow-y: auto;
@@ -347,6 +311,4 @@ main aside > div,
 /* İç Sayfa Kart ve Metin Genişliği Düzeltmesi */
 .page-content, main .container {
   max-width: var(--container-max, 1140px) !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
+  margin-left: au
