@@ -25,19 +25,6 @@ permalink: /people/
     text-align: left !important;
     padding: 1.5rem !important;
   }
-
-  .collab-role-badge {
-    display: inline-block;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.74rem;
-    font-weight: 700;
-    padding: 0.2rem 0.65rem;
-    border-radius: 999px;
-    background-color: rgba(20, 86, 241, 0.1);
-    color: #1456f1;
-    border: 1px solid rgba(20, 86, 241, 0.25);
-    margin-bottom: 0.65rem;
-  }
 </style>
 
 <h1>Meet the Team</h1>
@@ -96,36 +83,86 @@ permalink: /people/
 {% endif %}
 
 <h2>Collaborators</h2>
+
 <div class="team-grid" markdown="0">
-  <!-- Dr. Dimitrios Papageorgiou, Prof. Dr.-Ing. Olfa Kanoun ve Prof. Firat Güder iş birliği kartları -->
+
   <div class="team-card people-blue-card collab-card">
     <div>
-      <h3 class="team-name">Dr. Dimitrios Papageorgiou</h3>
-      <p class="team-info" style="font-weight: 600;">Queen Mary University of London, UK</p>
+      <h3 class="team-name" style="margin-bottom: 0.25rem;">Dr. Dimitrios Papageorgiou</h3>
+      <p class="team-info" style="color: var(--text-primary, #1e293b); font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem;">
+        Queen Mary University of London, UK
+      </p>
+      <p class="team-info" style="font-size: 0.88rem; margin-bottom: 0.25rem;">
+        Reader in Functional Polymers and Composites
+      </p>
+      <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
+        School of Engineering &amp; Materials Science &middot; Sustainable Polymers &amp; 2D Nanocomposites
+      </p>
+    </div>
+    <div class="team-links" style="justify-content: flex-start;">
+      <a href="mailto:d.papageorgiou@qmul.ac.uk" class="icon-link" title="Email: d.papageorgiou@qmul.ac.uk" aria-label="Email">{% include icon.html name="envelope" %}</a>
+      <a href="https://qmul.ac.uk" target="_blank" rel="noopener" class="icon-link" title="Faculty Profile" aria-label="Website">{% include icon.html name="house" %}</a>
+      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
     </div>
   </div>
+
   <div class="team-card people-blue-card collab-card">
     <div>
-      <h3 class="team-name">Prof. Dr.-Ing. Olfa Kanoun</h3>
-      <p class="team-info" style="font-weight: 600;">Technische Universität Chemnitz, Germany</p>
+      <h3 class="team-name" style="margin-bottom: 0.25rem;">Prof. Dr.-Ing. Olfa Kanoun</h3>
+      <p class="team-info" style="color: var(--text-primary, #1e293b); font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem;">
+        Technische Universität Chemnitz, Germany
+      </p>
+      <p class="team-info" style="font-size: 0.88rem; margin-bottom: 0.25rem;">
+        Chair of Measurement and Sensor Technology
+      </p>
+      <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
+        Faculty of Electrical Engineering &amp; Information Technology &middot; Impedance Spectroscopy &amp; Nanocomposite Sensors
+      </p>
+    </div>
+    <div class="team-links" style="justify-content: flex-start;">
+      <a href="mailto:olfa.kanoun@etit.tu-chemnitz.de" class="icon-link" title="Email: olfa.kanoun@etit.tu-chemnitz.de" aria-label="Email">{% include icon.html name="envelope" %}</a>
+      <a href="https://tu-chemnitz.de" target="_blank" rel="noopener" class="icon-link" title="Chair Website" aria-label="Website">{% include icon.html name="house" %}</a>
+      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
     </div>
   </div>
+
   <div class="team-card people-blue-card collab-card">
     <div>
-      <h3 class="team-name">Prof. Firat Güder</h3>
-      <p class="team-info" style="font-weight: 600;">Imperial College London, UK</p>
+      <h3 class="team-name" style="margin-bottom: 0.25rem;">Prof. Firat Güder</h3>
+      <p class="team-info" style="color: var(--text-primary, #1e293b); font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem;">
+        Imperial College London, UK
+      </p>
+      <p class="team-info" style="font-size: 0.88rem; margin-bottom: 0.25rem;">
+        Professor of Intelligent Interfaces
+      </p>
+      <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
+        Department of Bioengineering &middot; Wearable Sensors &amp; Point-of-Care Diagnostics
+      </p>
+    </div>
+    <div class="team-links" style="justify-content: flex-start;">
+      <a href="mailto:f.guder@imperial.ac.uk" class="icon-link" title="Email: f.guder@imperial.ac.uk" aria-label="Email">{% include icon.html name="envelope" %}</a>
+      <a href="https://imperial.ac.uk" target="_blank" rel="noopener" class="icon-link" title="Faculty Profile" aria-label="Website">{% include icon.html name="house" %}</a>
+      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
     </div>
   </div>
+
 </div>
 
 {% if site.data.alumni.size > 0 %}
 <h2>Alumni</h2>
+
 <div class="section-card people-blue-card" markdown="0">
   <table class="modern-table">
-    <thead><tr><th>Name</th><th>Duration</th><th>Current Position</th></tr></thead>
+    <thead>
+      <tr><th>Name</th><th>Duration</th><th>Current Position</th></tr>
+    </thead>
     <tbody>
     {% for member in site.data.alumni %}
-      <tr><td><strong>{{ member.name }}</strong></td><td>{{ member.duration }}</td><td>{{ member.info }}</td></tr>
+      <tr>
+        <td><strong>{{ member.name }}</strong></td>
+        <td>{{ member.duration }}</td>
+        <td>{{ member.info }}</td>
+      </tr>
     {% endfor %}
     </tbody>
   </table>
@@ -134,5 +171,5 @@ permalink: /people/
 
 <h2>Administrative Support</h2>
 <div class="section-card people-blue-card" markdown="0">
-  <p><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
+  <p style="margin-bottom: 0;"><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
 </div>
