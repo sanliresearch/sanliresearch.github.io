@@ -274,11 +274,14 @@ main strong, main b {
   color: #ffffff !important;
 }
 
-/* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu */
+/* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu (Sadece Ana Sayfa) */
 .news-scrollable {
   max-height: 360px;
   overflow-y: auto;
   padding-right: 0.45rem;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 .news-scrollable::-webkit-scrollbar {
@@ -307,6 +310,7 @@ main strong, main b {
   background-color: #0f43c4;
   transform: translateY(-1px);
 }
+
 
 /* İç Sayfa Kart ve Metin Genişliği Düzeltmesi */
 .page-content, main .container {
