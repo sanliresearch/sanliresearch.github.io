@@ -274,14 +274,11 @@ main strong, main b {
   color: #ffffff !important;
 }
 
-/* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu (Sadece Ana Sayfa) */
+/* Sağ Sütun Kaydırılabilir Haber Kutusu ve Join Us Butonu */
 .news-scrollable {
   max-height: 360px;
   overflow-y: auto;
   padding-right: 0.45rem;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
 }
 
 .news-scrollable::-webkit-scrollbar {
@@ -311,8 +308,10 @@ main strong, main b {
   transform: translateY(-1px);
 }
 
-
 /* İç Sayfa Kart ve Metin Genişliği Düzeltmesi */
 .page-content, main .container {
   max-width: var(--container-max, 1140px) !important;
-  margin-left: au
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
