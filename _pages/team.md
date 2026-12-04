@@ -96,80 +96,36 @@ permalink: /people/
 {% endif %}
 
 <h2>Collaborators</h2>
-
 <div class="team-grid" markdown="0">
-
+  <!-- Dr. Dimitrios Papageorgiou, Prof. Dr.-Ing. Olfa Kanoun ve Prof. Firat Güder iş birliği kartları -->
   <div class="team-card people-blue-card collab-card">
     <div>
-      <span class="collab-role-badge">Queen Mary University of London, UK</span>
-      <h3 class="team-name" style="margin-bottom: 0.35rem;">Dr. Dimitrios Papageorgiou</h3>
-      <p class="team-info" style="font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.9rem; margin-bottom: 0.35rem;">
-        Reader in Functional Polymers and Composites
-      </p>
-      <p class="team-info" style="font-size: 0.86rem; opacity: 0.85; margin-bottom: 1rem;">
-        School of Engineering &amp; Materials Science &middot; Sustainable Polymers &amp; 2D Nanocomposites
-      </p>
-    </div>
-    <div class="team-links" style="justify-content: flex-start;">
-      <a href="mailto:d.papageorgiou@qmul.ac.uk" class="icon-link" title="Email: d.papageorgiou@qmul.ac.uk" aria-label="Email">{% include icon.html name="envelope" %}</a>
-      <a href="https://www.sems.qmul.ac.uk/staff/d.papageorgiou" target="_blank" rel="noopener" class="icon-link" title="Faculty Profile" aria-label="Website">{% include icon.html name="house" %}</a>
-      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
+      <h3 class="team-name">Dr. Dimitrios Papageorgiou</h3>
+      <p class="team-info" style="font-weight: 600;">Queen Mary University of London, UK</p>
     </div>
   </div>
-
   <div class="team-card people-blue-card collab-card">
     <div>
-      <span class="collab-role-badge">Technische Universität Chemnitz, Germany</span>
-      <h3 class="team-name" style="margin-bottom: 0.35rem;">Prof. Dr.-Ing. Olfa Kanoun</h3>
-      <p class="team-info" style="font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.9rem; margin-bottom: 0.35rem;">
-        Chair of Measurement and Sensor Technology
-      </p>
-      <p class="team-info" style="font-size: 0.86rem; opacity: 0.85; margin-bottom: 1rem;">
-        Faculty of Electrical Engineering &amp; Information Technology &middot; Impedance Spectroscopy &amp; Nanocomposite Sensors
-      </p>
-    </div>
-    <div class="team-links" style="justify-content: flex-start;">
-      <a href="mailto:olfa.kanoun@etit.tu-chemnitz.de" class="icon-link" title="Email: olfa.kanoun@etit.tu-chemnitz.de" aria-label="Email">{% include icon.html name="envelope" %}</a>
-      <a href="https://www.tu-chemnitz.de/etit/messtech/inhaber.php.en" target="_blank" rel="noopener" class="icon-link" title="Chair Website" aria-label="Website">{% include icon.html name="house" %}</a>
-      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
+      <h3 class="team-name">Prof. Dr.-Ing. Olfa Kanoun</h3>
+      <p class="team-info" style="font-weight: 600;">Technische Universität Chemnitz, Germany</p>
     </div>
   </div>
-
   <div class="team-card people-blue-card collab-card">
     <div>
-      <span class="collab-role-badge">Imperial College London, UK</span>
-      <h3 class="team-name" style="margin-bottom: 0.35rem;">Prof. Firat Güder</h3>
-      <p class="team-info" style="font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.9rem; margin-bottom: 0.35rem;">
-        Professor of Intelligent Interfaces
-      </p>
-      <p class="team-info" style="font-size: 0.86rem; opacity: 0.85; margin-bottom: 1rem;">
-        Department of Bioengineering &middot; Wearable Sensors &amp; Point-of-Care Diagnostics
-      </p>
-    </div>
-    <div class="team-links" style="justify-content: flex-start;">
-      <a href="mailto:f.guder@imperial.ac.uk" class="icon-link" title="Email: f.guder@imperial.ac.uk" aria-label="Email">{% include icon.html name="envelope" %}</a>
-      <a href="https://imperial.ac.uk" target="_blank" rel="noopener" class="icon-link" title="Faculty Profile" aria-label="Website">{% include icon.html name="house" %}</a>
-      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
+      <h3 class="team-name">Prof. Firat Güder</h3>
+      <p class="team-info" style="font-weight: 600;">Imperial College London, UK</p>
     </div>
   </div>
-
 </div>
 
 {% if site.data.alumni.size > 0 %}
 <h2>Alumni</h2>
-
 <div class="section-card people-blue-card" markdown="0">
   <table class="modern-table">
-    <thead>
-      <tr><th>Name</th><th>Duration</th><th>Current Position</th></tr>
-    </thead>
+    <thead><tr><th>Name</th><th>Duration</th><th>Current Position</th></tr></thead>
     <tbody>
     {% for member in site.data.alumni %}
-      <tr>
-        <td><strong>{{ member.name }}</strong></td>
-        <td>{{ member.duration }}</td>
-        <td>{{ member.info }}</td>
-      </tr>
+      <tr><td><strong>{{ member.name }}</strong></td><td>{{ member.duration }}</td><td>{{ member.info }}</td></tr>
     {% endfor %}
     </tbody>
   </table>
@@ -178,5 +134,5 @@ permalink: /people/
 
 <h2>Administrative Support</h2>
 <div class="section-card people-blue-card" markdown="0">
-  <p style="margin-bottom: 0;"><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
+  <p><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
 </div>
