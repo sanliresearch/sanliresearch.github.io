@@ -96,7 +96,7 @@ permalink: /people/
         Reader in Functional Polymers and Composites
       </p>
       <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
-        School of Engineering &amp; Materials Science &middot; Sustainable Polymers &amp; 2D Nanocomposites
+        School of Engineering and Materials Science
       </p>
     </div>
     <div class="team-links" style="justify-content: flex-start;">
@@ -116,7 +116,7 @@ permalink: /people/
         Chair of Measurement and Sensor Technology
       </p>
       <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
-        Faculty of Electrical Engineering &amp; Information Technology &middot; Impedance Spectroscopy &amp; Nanocomposite Sensors
+        Faculty of Electrical Engineering &amp; Information Technology
       </p>
     </div>
     <div class="team-links" style="justify-content: flex-start;">
@@ -136,7 +136,7 @@ permalink: /people/
         Professor of Intelligent Interfaces
       </p>
       <p class="team-info" style="font-size: 0.84rem; opacity: 0.85; margin-bottom: 1rem;">
-        Department of Bioengineering &middot; Wearable Sensors &amp; Point-of-Care Diagnostics
+        Department of Bioengineering
       </p>
     </div>
     <div class="team-links" style="justify-content: flex-start;">
