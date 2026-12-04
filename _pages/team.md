@@ -76,21 +76,23 @@ permalink: /people/
 </div>
 
 {% if site.data.team_members.size > 0 %}
+
+{% if site.data.team_members.size > 0 %}
 <h2>Researchers</h2>
 
 <div class="team-grid">
 {% for member in site.data.team_members %}
-  <div class="team-card people-blue-card">
-    <img src="{{ member.photo | prepend: '/images/' | relative_url }}" class="team-photo" alt="{{ member.name }}" width="100" height="100" loading="lazy">
-    <h3 class="team-name">{{ member.name }}</h3>
-    <p class="team-info">{{ member.info }}</p>
-    <div class="team-links">
-      {% if member.email %}<a href="mailto:{{ member.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
-      {% if member.website %}<a href="{{ member.website }}" class="icon-link" title="Website" aria-label="Website">{% include icon.html name="house" %}</a>{% endif %}
-      {% if member.scholar %}<a href="{{ member.scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
-      {% if member.github %}<a href="{{ member.github }}" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
-    </div>
-  </div>
+<div class="team-card">
+<img src="{{ member.photo | prepend: '/images/' | relative_url }}" class="team-photo" alt="{{ member.name }}" width="100" height="100" loading="lazy">
+<h3 class="team-name">{{ member.name }}</h3>
+<p class="team-info">{{ member.info }}</p>
+<div class="team-links">
+{% if member.email %}<a href="mailto:{{ member.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
+{% if member.website %}<a href="{{ member.website }}" class="icon-link" title="Website" aria-label="Website">{% include icon.html name="house" %}</a>{% endif %}
+{% if member.scholar %}<a href="{{ member.scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
+{% if member.github %}<a href="{{ member.github }}" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
+</div>
+</div>
 {% endfor %}
 </div>
 {% endif %}
