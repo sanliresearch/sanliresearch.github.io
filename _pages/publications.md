@@ -102,6 +102,10 @@ permalink: /publications/
 
 {% bibliography --query @incollection %}
 
+<h2>Theses</h2>
+
+{% bibliography --query @phdthesis %}
+
 <h2>Patents &amp; Other Publications</h2>
 
 {% bibliography --query @misc %}
