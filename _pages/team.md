@@ -76,8 +76,6 @@ permalink: /people/
 </div>
 
 {% if site.data.team_members.size > 0 %}
-
-{% if site.data.team_members.size > 0 %}
 <h2>Researchers</h2>
 
 <div class="team-grid">
@@ -151,7 +149,7 @@ permalink: /people/
     <div class="team-links" style="justify-content: flex-start;">
       <a href="mailto:f.guder@imperial.ac.uk" class="icon-link" title="Email: f.guder@imperial.ac.uk" aria-label="Email">{% include icon.html name="envelope" %}</a>
       <a href="https://imperial.ac.uk" target="_blank" rel="noopener" class="icon-link" title="Faculty Profile" aria-label="Website">{% include icon.html name="house" %}</a>
-      <a href="https://scholar.google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
+      <a href="https://google.com" target="_blank" rel="noopener" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
     </div>
   </div>
 
