@@ -58,41 +58,24 @@ permalink: /people/
 {% endif %}
 
 <h2>Collaborators</h2>
-
-<div class="team-grid" markdown="0">
-<div class="team-card" style="text-align: left; padding: 1.5rem;">
-<h3 class="team-name" style="margin-bottom: 0.25rem;">Prof. Dr. Elena Vance</h3>
-<p class="team-info" style="color: #1456f1; font-weight: 600; margin-bottom: 0.35rem;">Imperial College London, UK</p>
-<p class="team-info" style="font-size: 0.9rem; margin-bottom: 0.85rem;">Department of Bioengineering &middot; Wearable &amp; Point-of-Care Diagnostics</p>
-<div class="team-links" style="justify-content: flex-start;">
-<a href="mailto:e.vance@imperial.ac.uk" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>
-<a href="https://imperial.ac.uk" target="_blank" class="icon-link" title="Website" aria-label="Website">{% include icon.html name="house" %}</a>
-<a href="https://google.com" target="_blank" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
-</div>
-</div>
-
-<div class="team-card" style="text-align: left; padding: 1.5rem;">
-<h3 class="team-name" style="margin-bottom: 0.25rem;">Prof. Dr. Markus Weber</h3>
-<p class="team-info" style="color: #1456f1; font-weight: 600; margin-bottom: 0.35rem;">Technische Universität Chemnitz, Germany</p>
-<p class="team-info" style="font-size: 0.9rem; margin-bottom: 0.85rem;">Measurement &amp; Sensor Technology &middot; Nanocomposite Sensors</p>
-<div class="team-links" style="justify-content: flex-start;">
-<a href="mailto:markus.weber@etit.tu-chemnitz.de" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>
-<a href="https://tu-chemnitz.de" target="_blank" class="icon-link" title="Website" aria-label="Website">{% include icon.html name="house" %}</a>
-<a href="https://google.com" target="_blank" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
-</div>
+<div class="section-card people-blue-card" style="padding: 0.25rem 1.5rem; margin-bottom: 2rem;" markdown="0">
+  <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Dr. Dimitrios Papageorgiou</h3>
+    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Queen Mary University of London, UK</p>
+    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Reader in Functional Polymers and Composites &middot; School of Engineering &amp; Materials Science</p>
+  </div>
+  <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Dr.-Ing. Olfa Kanoun</h3>
+    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Technische Universität Chemnitz, Germany</p>
+    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Chair of Measurement and Sensor Technology &middot; Faculty of Electrical Engineering &amp; Information Technology</p>
+  </div>
+  <div style="padding: 1.15rem 0;">
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Firat Güder</h3>
+    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Imperial College London, UK</p>
+    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Professor of Intelligent Interfaces &middot; Department of Bioengineering</p>
+  </div>
 </div>
 
-<div class="team-card" style="text-align: left; padding: 1.5rem;">
-<h3 class="team-name" style="margin-bottom: 0.25rem;">Dr. Dimitrios Papageorgiou</h3>
-<p class="team-info" style="color: #1456f1; font-weight: 600; margin-bottom: 0.35rem;">Queen Mary University of London, UK</p>
-<p class="team-info" style="font-size: 0.9rem; margin-bottom: 0.85rem;">School of Engineering &amp; Materials Science &middot; Sustainable Polymers</p>
-<div class="team-links" style="justify-content: flex-start;">
-<a href="mailto:s.lindqvist@qmul.ac.uk" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>
-<a href="https://qmul.ac.uk" target="_blank" class="icon-link" title="Website" aria-label="Website">{% include icon.html name="house" %}</a>
-<a href="https://google.com" target="_blank" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>
-</div>
-</div>
-</div>
 
 {% if site.data.alumni.size > 0 %}
 <h2>Alumni</h2>
