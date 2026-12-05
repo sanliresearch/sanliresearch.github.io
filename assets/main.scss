@@ -549,4 +549,35 @@ main strong, main b {
   position: relative !important;
   z-index: 1 !important;
 }
+/* Sağdaki Latest News kutusunu soldaki Hero kutusu ile birebir aynı açık tona getirir */
+.home-sidebar .section-card,
+.news-card,
+.sidebar-card,
+aside .section-card,
+.col-lg-4 .section-card,
+.col-md-4 .section-card {
+  background: linear-gradient(120deg, #f6f8fc 45%, #ebf1ff 100%) !important;
+  background-color: #f4f7fe !important;
+  border: 1px solid rgba(20, 86, 241, 0.12) !important;
+  box-shadow: none !important;
+}
+
+/* İçteki kaydırılabilir haber listesinin arka planını tamamen şeffaf yapar (çift katman koyuluğunu önler) */
+.news-scrollable,
+.news-scrollable > div,
+.news-item {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* Karanlık mod uyumu */
+[data-bs-theme="dark"] .home-sidebar .section-card,
+[data-bs-theme="dark"] .news-card,
+[data-bs-theme="dark"] .sidebar-card,
+[data-bs-theme="dark"] aside .section-card,
+[data-bs-theme="dark"] .col-lg-4 .section-card,
+[data-bs-theme="dark"] .col-md-4 .section-card {
+  background: linear-gradient(120deg, #161a23 50%, #142855 100%) !important;
+}
 
