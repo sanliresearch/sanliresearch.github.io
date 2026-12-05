@@ -60,22 +60,26 @@ permalink: /people/
 <h2>Collaborators</h2>
 <div class="section-card people-blue-card" style="padding: 0.25rem 1.5rem; margin-bottom: 2rem;" markdown="0">
   <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Dr.-Ing. Olfa Kanoun</h3>
+    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Technische Universität Chemnitz, Germany</p>
+    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Chair of Measurement and Sensor Technology &middot; Faculty of Electrical Engineering &amp; Information Technology</p>
+  </div>
+  <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
     <h3 class="team-name" style="margin-bottom: 0.2rem;">Dr. Dimitrios Papageorgiou</h3>
     <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Queen Mary University of London, UK</p>
     <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Reader in Functional Polymers and Composites &middot; School of Engineering &amp; Materials Science</p>
   </div>
   <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
-    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Dr.-Ing. Olfa Kanoun</h3>
-    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Technische Universität Chemnitz, Germany</p>
-    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Chair of Measurement and Sensor Technology &middot; Faculty of Electrical Engineering &amp; Information Technology</p>
-  </div>
-  <div style="padding: 1.15rem 0;">
     <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Firat Güder</h3>
     <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Imperial College London, UK</p>
     <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Professor of Intelligent Interfaces &middot; Department of Bioengineering</p>
   </div>
+  <div style="padding: 1.15rem 0;">
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Assoc. Prof. Dr. Cenk Denktaş</h3>
+    <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Yıldız Technical University, Türkiye</p>
+    <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Faculty of Arts &amp; Science &middot; Department of Physics</p>
+  </div>
 </div>
-
 
 {% if site.data.alumni.size > 0 %}
 <h2>Alumni</h2>
