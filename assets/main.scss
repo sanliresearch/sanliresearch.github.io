@@ -524,4 +524,84 @@ main strong, main b {
   align-items: center;
   justify-content: center;
   width: 28px;
-  height:
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--ink-primary);
+  margin-top: 0.1rem;
+}
+
+[data-bs-theme="dark"] .contact-icon {
+  color: #f4f6fb;
+}
+
+.contact-list a {
+  color: var(--brand-blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+.contact-map {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 260px;
+  border: 0;
+}
+
+.contact-map-card {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.contact-map-bg {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+}
+
+.contact-map-badge {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Sağdaki Latest News Kutusunu Sol Ana Kart İle Aynı Yüzey Tonuna Getirir */
+.home-sidebar .section-card,
+.news-card,
+.sidebar-card,
+aside .section-card,
+.col-lg-4 .section-card,
+.col-md-4 .section-card {
+  background: var(--surface-card) !important;
+  background-color: var(--surface-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: none !important;
+}
+
+.news-scrollable,
+.news-scrollable > div,
+.news-item {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+[data-bs-theme="dark"] .home-sidebar .section-card,
+[data-bs-theme="dark"] .news-card,
+[data-bs-theme="dark"] .sidebar-card,
+[data-bs-theme="dark"] aside .section-card,
+[data-bs-theme="dark"] .col-lg-4 .section-card,
+[data-bs-theme="dark"] .col-md-4 .section-card {
+  background: #1f2430 !important;
+  background-color: #1f2430 !important;
+}
