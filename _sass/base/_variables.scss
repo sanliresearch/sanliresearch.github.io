@@ -1,29 +1,27 @@
 // =============================================================
-// Design Tokens — Editorial Academic
+// Design Tokens — Sanli Research Group Inspired
 // =============================================================
 
 :root {
-  // Accent. Set `accent_color` in _config.yml (it overrides --accent-base);
-  // every other accent variable is derived from it so light and dark mode
-  // both stay readable whatever color is chosen.
-  --accent-base: #1a7a6d;
+  // Accent (can also be overridden via `accent_color` in _config.yml)
+  --accent-base: #1d4ed8;
   --accent: var(--accent-base);
-  --accent-hover: color-mix(in srgb, var(--accent-base) 82%, black);
+  --accent-hover: color-mix(in srgb, var(--accent-base) 84%, black);
   --accent-light: color-mix(in srgb, var(--accent-base) 8%, transparent);
-  --on-accent: #ffffff;           // text placed on a solid accent background
+  --on-accent: #ffffff;
 
-  // Light mode — warm parchment tones
-  --bg-primary: #f8f6f1;
-  --bg-secondary: #f0ece4;
-  --bg-card: #ffffff;
-  --text-primary: #2c2a25;
-  --text-secondary: #5c5850;
-  --text-muted: #6f6a61;
-  --border-color: #e2ded6;
-  --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.06);
-  --shadow-md: 0 4px 12px rgba(44, 42, 37, 0.08);
-  --shadow-lg: 0 8px 24px rgba(44, 42, 37, 0.1);
-  --shadow-navbar: 0 1px 4px rgba(44, 42, 37, 0.1);
+  // Light mode — soft warm-cool academic surface
+  --bg-primary: #f7f6f2;
+  --bg-secondary: #eef2f8;
+  --bg-card: #f3f6fb;
+  --text-primary: #111318;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --border-color: #dce3ee;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 10px 24px rgba(15, 23, 42, 0.08);
+  --shadow-navbar: 0 1px 4px rgba(15, 23, 42, 0.06);
 
   // Layout
   --container-max: 1100px;
@@ -41,9 +39,9 @@
   --space-16: 4rem;
 
   // Border radius
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
   --radius-xl: 1rem;
   --radius-full: 9999px;
 
@@ -53,21 +51,19 @@
   --transition-slow: 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-// Dark mode — rich warm dark
 [data-bs-theme="dark"] {
-  // Lighten the accent so text and pills meet WCAG AA on dark surfaces
   --accent: color-mix(in srgb, var(--accent-base) 62%, white);
   --accent-hover: color-mix(in srgb, var(--accent-base) 45%, white);
   --accent-light: color-mix(in srgb, var(--accent-base) 14%, transparent);
-  --on-accent: #1c1b18;
+  --on-accent: #0f172a;
 
-  --bg-primary: #1c1b18;
-  --bg-secondary: #262520;
-  --bg-card: #2a2924;
-  --text-primary: #e8e4dc;
-  --text-secondary: #b5b0a5;
-  --text-muted: #9a958a;
-  --border-color: #3d3a33;
+  --bg-primary: #16181d;
+  --bg-secondary: #1e222b;
+  --bg-card: #222733;
+  --text-primary: #f3f4f6;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-color: #333b4d;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
