@@ -72,9 +72,9 @@ permalink: /research/
 
 <div markdown="0">
   <h1 style="margin-bottom: 0.5rem;">Research</h1>
-  <p style="opacity: 0.8; margin-top: 0; max-width: 650px;">
-    Core research themes bridging soft materials, wearable bioelectronics, and intelligent medical instrumentation.
-  </p>
+  <p style="font-size: 1.12rem; line-height: 1.55; color: var(--text-secondary, #4b5563); max-width: 100%; width: 100%; margin: 0 0 1.75rem 0;">
+  Core research themes bridging <strong style="color: #1456f1; font-weight: 600;">soft materials, wearable bioelectronics, and intelligent medical instrumentation</strong>.
+</p>
 
   <div class="custom-research-grid">
 
