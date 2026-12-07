@@ -82,27 +82,4 @@ permalink: /people/
 </div>
 
 {% if site.data.alumni.size > 0 %}
-<!--<h2>Alumni</h2>
 
-<div class="section-card" markdown="0">
-<table class="modern-table">
-<thead>
-<tr><th>Name</th><th>Duration</th><th>Current Position</th></tr>
-</thead>
-<tbody>
-{% for member in site.data.alumni %}
-<tr>
-<td>{{ member.name }}</td>
-<td>{{ member.duration }}</td>
-<td>{{ member.info }}</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-</div>
-{% endif %}
-
-<!--<h2>Administrative Support</h2>
-<div class="section-card" markdown="0">
-<p style="margin-bottom: 0;"><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
-</div>
