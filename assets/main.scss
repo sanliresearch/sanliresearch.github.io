@@ -241,41 +241,51 @@ aside .section-card,
   color: var(--brand-blue);
 }
 
-/* Ana Sayfa Hero Alanı */
-.modern-hero {
+/* Ana Sayfa Hero Alanı — Canlı Renk Geçişli Animasyon */
+@keyframes heroMeshFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.modern-hero,
+.home-hero {
   position: relative;
-  padding: 2.5rem 2.25rem;
-  margin-bottom: 1.75rem;
+  border-radius: 16px !important;
+  padding: 2.75rem 2.25rem !important;
+  margin-bottom: 1.75rem !important;
+  background: linear-gradient(
+    -45deg,
+    #eef4ff,
+    #d6e6ff,
+    #e8e6ff,
+    #d0eeff,
+    #f2f7ff
+  ) !important;
+  background-size: 300% 300% !important;
+  animation: heroMeshFlow 8s ease infinite !important;
+  border: 1px solid rgba(20, 86, 241, 0.18) !important;
   overflow: hidden;
 }
 
-.modern-hero-title {
-  font-size: clamp(2.1rem, 4vw, 3.15rem) !important;
-  margin: 0 0 1.1rem 0;
-  max-width: 18ch;
-}
-
-.modern-hero-lead {
-  font-size: 1.08rem;
-  line-height: 1.6;
-  color: var(--ink-secondary);
-  max-width: 56ch;
-  margin: 0 0 1.35rem 0;
-}
-
-[data-bs-theme="dark"] .modern-hero-lead {
-  color: #cbd5e1;
-}
-
-.modern-hero-lead strong,
-.modern-hero-lead a {
-  color: var(--brand-blue) !important;
-  font-weight: 600 !important;
-  text-decoration: none;
-}
-
-.modern-hero-lead a:hover {
-  text-decoration: underline;
+[data-bs-theme="dark"] .modern-hero,
+[data-bs-theme="dark"] .home-hero {
+  background: linear-gradient(
+    -45deg,
+    #131722,
+    #192b59,
+    #211e42,
+    #123361,
+    #151926
+  ) !important;
+  background-size: 300% 300% !important;
+  animation: heroMeshFlow 8s ease infinite !important;
 }
 
 /* Araştırma Rozetleri / Kart Butonları */
