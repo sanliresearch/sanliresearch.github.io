@@ -82,7 +82,7 @@ permalink: /people/
 </div>
 
 {% if site.data.alumni.size > 0 %}
-<h2>Alumni</h2>
+<!--<h2>Alumni</h2>
 
 <div class="section-card" markdown="0">
 <table class="modern-table">
@@ -102,7 +102,7 @@ permalink: /people/
 </div>
 {% endif %}
 
-<h2>Administrative Support</h2>
+<!--<h2>Administrative Support</h2>
 <div class="section-card" markdown="0">
 <p style="margin-bottom: 0;"><a href="mailto:study@lsbu.ac.uk" style="color: #1456f1; font-weight: 600;">Admin staff</a> is helping us with administration.</p>
 </div>
