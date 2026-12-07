@@ -127,10 +127,22 @@ main p, main li {
   color: #cbd5e1;
 }
 
-main strong, main b {
-  color: var(--ink-primary);
+/* Tüm ana metin ve kartlardaki kalın (bold) vurguları marka mavisi yapar */
+main strong,
+main b,
+.section-card strong,
+.section-card b {
+  color: #1456f1 !important;
   font-weight: 600;
 }
+
+[data-bs-theme="dark"] main strong,
+[data-bs-theme="dark"] main b,
+[data-bs-theme="dark"] .section-card strong,
+[data-bs-theme="dark"] .section-card b {
+  color: #60a5fa !important;
+}
+
 
 [data-bs-theme="dark"] main strong,
 [data-bs-theme="dark"] main b {
