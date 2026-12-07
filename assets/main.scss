@@ -598,3 +598,39 @@ aside .section-card,
   position: relative !important;
   z-index: 1 !important;
 }
+
+/* Latest News dış kutusunu soldaki Hero kutusu ile birebir aynı açık tona getirir */
+.home-sidebar > *,
+.home-right > *,
+aside > *,
+.col-lg-4 > .section-card,
+.col-md-4 > .section-card,
+.section-card:has(.news-scrollable),
+div:has(> .news-scrollable) {
+  background: linear-gradient(120deg, rgba(246, 248, 252, 0.96) 45%, rgba(235, 241, 255, 0.85) 100%) !important;
+  background-color: #f2f5fc !important;
+  border: 1px solid rgba(20, 86, 241, 0.12) !important;
+  box-shadow: none !important;
+}
+
+/* İçteki kaydırılabilir alanın ekstra koyu arka planını tamamen kaldırır */
+.news-scrollable,
+.news-scrollable > *,
+.news-item {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Karanlık mod uyumu */
+[data-bs-theme="dark"] .home-sidebar > *,
+[data-bs-theme="dark"] .home-right > *,
+[data-bs-theme="dark"] aside > *,
+[data-bs-theme="dark"] .col-lg-4 > .section-card,
+[data-bs-theme="dark"] .col-md-4 > .section-card,
+[data-bs-theme="dark"] .section-card:has(.news-scrollable),
+[data-bs-theme="dark"] div:has(> .news-scrollable) {
+  background: linear-gradient(120deg, rgba(22, 26, 35, 0.96) 50%, rgba(20, 40, 85, 0.88) 100%) !important;
+  background-color: #161c2b !important;
+}
