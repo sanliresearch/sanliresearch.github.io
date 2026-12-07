@@ -64,6 +64,7 @@
   --ink-secondary: #3f4652;
 }
 
+/* Sayfa Geneli Arka Plan */
 html,
 body,
 main,
@@ -171,12 +172,13 @@ main strong, main b {
   border-bottom-color: #60a5fa !important;
 }
 
-/* Ana Kartlar ve Çerçeveler */
+/* Ana Kartlar ve Çerçeveler (Hero, Latest News, Join Our Group, Selected Publications) */
 .modern-hero,
 .section-card,
 .research-card,
 .research-detail-card,
 .home-sidebar .section-card,
+.home-right .section-card,
 .news-card,
 .sidebar-card,
 aside .section-card,
@@ -200,6 +202,7 @@ aside .section-card,
 [data-bs-theme="dark"] .research-card,
 [data-bs-theme="dark"] .research-detail-card,
 [data-bs-theme="dark"] .home-sidebar .section-card,
+[data-bs-theme="dark"] .home-right .section-card,
 [data-bs-theme="dark"] .news-card,
 [data-bs-theme="dark"] .sidebar-card,
 [data-bs-theme="dark"] aside .section-card,
@@ -221,11 +224,12 @@ aside .section-card,
 }
 
 .news-scrollable,
-.news-scrollable > div,
+.news-scrollable > *,
 .news-item {
   background: transparent !important;
   background-color: transparent !important;
   border: none !important;
+  box-shadow: none !important;
 }
 
 .research-title a {
@@ -237,54 +241,42 @@ aside .section-card,
   color: var(--brand-blue);
 }
 
-/* Ana Sayfa Geniş Modern Hero Alanı — Canlı Renk Geçişli Animasyon */
-@keyframes heroMeshFlow {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
+/* Ana Sayfa Hero Alanı */
 .modern-hero {
   position: relative;
-  border-radius: 16px;
-  padding: 2.75rem 2.25rem;
+  padding: 2.5rem 2.25rem;
   margin-bottom: 1.75rem;
-  background: linear-gradient(
-    -45deg,
-    #f5f8ff,
-    #e0ebff,
-    #eef2ff,
-    #dceeff,
-    #f0f7ff
-  ) !important;
-  background-size: 320% 320% !important;
-  animation: heroMeshFlow 14s ease infinite !important;
-  border: 1px solid rgba(20, 86, 241, 0.16) !important;
-  box-shadow: 0 10px 30px -10px rgba(20, 86, 241, 0.12) !important;
   overflow: hidden;
 }
 
-/* Karanlık Mod İçin Canlı Derin Mavi/İndigo Animasyon */
-[data-bs-theme="dark"] .modern-hero {
-  background: linear-gradient(
-    -45deg,
-    #131722,
-    #17254a,
-    #1a1f35,
-    #122b52,
-    #151926
-  ) !important;
-  background-size: 320% 320% !important;
-  animation: heroMeshFlow 14s ease infinite !important;
-  border-color: rgba(96, 165, 250, 0.22) !important;
+.modern-hero-title {
+  font-size: clamp(2.1rem, 4vw, 3.15rem) !important;
+  margin: 0 0 1.1rem 0;
+  max-width: 18ch;
 }
 
+.modern-hero-lead {
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+  margin: 0 0 1.35rem 0;
+}
+
+[data-bs-theme="dark"] .modern-hero-lead {
+  color: #cbd5e1;
+}
+
+.modern-hero-lead strong,
+.modern-hero-lead a {
+  color: var(--brand-blue) !important;
+  font-weight: 600 !important;
+  text-decoration: none;
+}
+
+.modern-hero-lead a:hover {
+  text-decoration: underline;
+}
 
 /* Araştırma Rozetleri / Kart Butonları */
 .modern-hero .chip-container {
@@ -609,40 +601,4 @@ aside .section-card,
 .contact-map-badge {
   position: relative !important;
   z-index: 1 !important;
-}
-
-/* Latest News dış kutusunu soldaki Hero kutusu ile birebir aynı açık tona getirir */
-.home-sidebar > *,
-.home-right > *,
-aside > *,
-.col-lg-4 > .section-card,
-.col-md-4 > .section-card,
-.section-card:has(.news-scrollable),
-div:has(> .news-scrollable) {
-  background: linear-gradient(120deg, rgba(246, 248, 252, 0.96) 45%, rgba(235, 241, 255, 0.85) 100%) !important;
-  background-color: #f2f5fc !important;
-  border: 1px solid rgba(20, 86, 241, 0.12) !important;
-  box-shadow: none !important;
-}
-
-/* İçteki kaydırılabilir alanın ekstra koyu arka planını tamamen kaldırır */
-.news-scrollable,
-.news-scrollable > *,
-.news-item {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-/* Karanlık mod uyumu */
-[data-bs-theme="dark"] .home-sidebar > *,
-[data-bs-theme="dark"] .home-right > *,
-[data-bs-theme="dark"] aside > *,
-[data-bs-theme="dark"] .col-lg-4 > .section-card,
-[data-bs-theme="dark"] .col-md-4 > .section-card,
-[data-bs-theme="dark"] .section-card:has(.news-scrollable),
-[data-bs-theme="dark"] div:has(> .news-scrollable) {
-  background: linear-gradient(120deg, rgba(22, 26, 35, 0.96) 50%, rgba(20, 40, 85, 0.88) 100%) !important;
-  background-color: #161c2b !important;
 }
