@@ -81,5 +81,3 @@ permalink: /people/
   </div>
 </div>
 
-{% if site.data.alumni.size > 0 %}
-
