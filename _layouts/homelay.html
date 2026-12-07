@@ -12,23 +12,42 @@ layout: default
     margin-top: 0 !important;
   }
 
-  /* Sağ sütundaki tüm kutular (Latest News, Join Our Group) ve Selected publications kutusu */
+  /* Sağ sütundaki kutular (Latest News, Join Our Group) ve Selected publications kutusu */
   .home-grid .section-card,
   .home-grid .selected-pubs,
   .home-grid > div:last-child > div,
   .home-grid > div:last-child > section,
   .home-grid > div:last-child > aside > div {
-    background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.025) 100%) !important;
-    background-color: rgba(20, 86, 241, 0.04) !important;
-    border: 1px solid rgba(20, 86, 241, 0.16) !important;
-    border-radius: 16px !important;
+    background: #eef2f8 !important;
+    background-color: #eef2f8 !important;
+    border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border-radius: 14px !important;
+    box-shadow: none !important;
   }
 
-  /* Selected publications içindeki tekil yayın kartları temiz beyaz kalsın */
+  /* Selected publications içindeki tekil yayın kartları */
   .home-grid .selected-pubs .pub-entry {
-    background: var(--bg-card, #ffffff) !important;
-    background-color: var(--bg-card, #ffffff) !important;
-    border: 1px solid rgba(20, 86, 241, 0.12) !important;
+    background: #f7f9fc !important;
+    background-color: #f7f9fc !important;
+    border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    box-shadow: none !important;
+  }
+
+  /* Karanlık mod uyumu */
+  [data-bs-theme="dark"] .home-grid .section-card,
+  [data-bs-theme="dark"] .home-grid .selected-pubs,
+  [data-bs-theme="dark"] .home-grid > div:last-child > div,
+  [data-bs-theme="dark"] .home-grid > div:last-child > section,
+  [data-bs-theme="dark"] .home-grid > div:last-child > aside > div {
+    background: #1f2430 !important;
+    background-color: #1f2430 !important;
+    border-color: rgba(148, 163, 184, 0.16) !important;
+  }
+
+  [data-bs-theme="dark"] .home-grid .selected-pubs .pub-entry {
+    background: #272d3b !important;
+    background-color: #272d3b !important;
+    border-color: rgba(148, 163, 184, 0.16) !important;
   }
 </style>
 
