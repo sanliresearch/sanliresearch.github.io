@@ -1,30 +1,63 @@
 ---
-title: "Home"
-layout: homelay
-permalink: /
+layout: default
 ---
 
-<div class="modern-hero" markdown="0">
-  <h1 class="modern-hero-title">Sanli Research Group</h1>
-  <p class="modern-hero-lead">
-    We are based at <strong>London South Bank University</strong> and develop <strong>next-generation bioelectronics and smart sensing platforms</strong> that integrate functional polymers, nanomaterials, and flexible electronics.
-  </p>
-  <p class="modern-hero-lead" style="margin-top: -0.5rem;">
-    Our work spans <strong>skin-conformal wearable and electrochemical biosensors</strong>, sustainable electrospun and 2D nanocomposites, and <strong>autonomous drug delivery &amp; smart instrumentation</strong>. We design scalable materials and validate them on real-world healthcare and structural monitoring applications.
-  </p>
-  <div class="chip-container chip-three-col">
-    <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Sensors <span class="chip-arrow">&rarr;</span></a>
-    <a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites <span class="chip-arrow">&rarr;</span></a>
-    <a href="{{ '/research/smart-systems/' | relative_url }}" class="chip">Autonomous Drug Delivery &amp; Smart Systems <span class="chip-arrow">&rarr;</span></a>
+<style>
+  .home-grid {
+    align-items: start !important;
+  }
+
+  .home-grid > .home-content > *:first-child,
+  .home-grid > div:last-child > *:first-child {
+    margin-top: 0 !important;
+  }
+
+  /* Sol Hero, Sağ Sütun Kartları (Latest News, Join Our Group) ve Selected Publications birebir aynı renk */
+  .home-grid .modern-hero,
+  .home-grid .section-card,
+  .home-grid .selected-pubs,
+  .home-grid > div:last-child .section-card {
+    background: linear-gradient(120deg, #f6f8fc 45%, #ebf1ff 100%) !important;
+    background-color: #f4f7fe !important;
+    border: 1px solid rgba(20, 86, 241, 0.14) !important;
+    border-radius: 16px !important;
+    box-shadow: none !important;
+  }
+
+  /* Sağ sütundaki dış kapsayıcı ile içteki kaydırılabilir kutunun ikinci kez renk almasını engeller */
+  .home-grid > div:last-child,
+  .home-grid .news-scrollable,
+  .home-grid .news-scrollable > div {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Selected publications içindeki tekil yayın kartları temiz beyaz kalsın */
+  .home-grid .selected-pubs .pub-entry {
+    background: var(--bg-card, #ffffff) !important;
+    background-color: var(--bg-card, #ffffff) !important;
+    border: 1px solid rgba(20, 86, 241, 0.12) !important;
+  }
+
+  /* Karanlık Mod Uyumu */
+  [data-bs-theme="dark"] .home-grid .modern-hero,
+  [data-bs-theme="dark"] .home-grid .section-card,
+  [data-bs-theme="dark"] .home-grid .selected-pubs,
+  [data-bs-theme="dark"] .home-grid > div:last-child .section-card {
+    background: linear-gradient(120deg, #161a23 50%, #142855 100%) !important;
+    background-color: #161c2b !important;
+    border-color: rgba(96, 165, 250, 0.2) !important;
+  }
+</style>
+
+<div class="home-grid">
+  <div class="home-content">
+    {{ content }}
+  </div>
+
+  <div>
+    {% include sidebar.html %}
   </div>
 </div>
-
-{% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
-{% if selected contains "pub-entry" %}
-## Selected publications
-
-<div class="section-card selected-pubs" markdown="0">
-{{ selected }}
-<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications' | relative_url }}" style="color: #1456f1; font-weight: 600;">All publications &rarr;</a></p>
-</div>
-{% endif %}
