@@ -631,18 +631,21 @@ main table td {
   background-color: transparent !important;
 }
 
-/* Karanlık Mod Uyumu */
+/* Teaching ve diğer iç sayfalarda Gece Modu uyumu */
 [data-bs-theme="dark"] .page-content .section-card,
 [data-bs-theme="dark"] main .section-card,
 [data-bs-theme="dark"] .research-detail-card,
-[data-bs-theme="dark"] main div:has(> table) {
-  background: linear-gradient(120deg, #161a23 50%, #142855 100%) !important;
-  background-color: #161c2b !important;
+[data-bs-theme="dark"] main div:has(> table),
+html.dark .page-content .section-card,
+html.dark main .section-card,
+html.dark .research-detail-card,
+html.dark main div:has(> table),
+body.dark .page-content .section-card,
+body.dark main .section-card,
+body.dark .research-detail-card,
+body.dark main div:has(> table) {
+  background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
+  background-color: #161b26 !important;
   border-color: rgba(96, 165, 250, 0.22) !important;
 }
 
-
-.contact-map-badge {
-  position: relative !important;
-  z-index: 1 !important;
-}
