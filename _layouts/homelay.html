@@ -12,16 +12,27 @@ layout: default
     margin-top: 0 !important;
   }
 
-  /* Sağ sütundaki tüm kutular (Latest News, Join Our Group) ve Selected publications kutusu */
+  /* Sağ sütundaki tüm kutular ve Selected publications kutusu — soldaki Hero ile birebir aynı renk */
   .home-grid .section-card,
   .home-grid .selected-pubs,
   .home-grid > div:last-child > div,
   .home-grid > div:last-child > section,
   .home-grid > div:last-child > aside > div {
-    background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.025) 100%) !important;
-    background-color: rgba(20, 86, 241, 0.04) !important;
-    border: 1px solid rgba(20, 86, 241, 0.16) !important;
+    background: linear-gradient(120deg, rgba(246, 248, 252, 0.96) 45%, rgba(235, 241, 255, 0.85) 100%) !important;
+    background-color: #f3f6fd !important;
+    border: 1px solid rgba(20, 86, 241, 0.12) !important;
     border-radius: 16px !important;
+  }
+
+  /* Latest News içindeki koyu kaydırılabilir kutunun ikinci arka planını temizle */
+  .home-grid .news-scrollable,
+  .home-grid .news-scrollable > div,
+  .home-grid .section-card > div[class*="news"],
+  .home-grid .section-card > div[style*="overflow"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
   }
 
   /* Selected publications içindeki tekil yayın kartları temiz beyaz kalsın */
