@@ -606,6 +606,42 @@ aside .section-card,
   z-index: 0 !important;
 }
 
+/* Teaching ve diğer iç sayfalardaki tüm kart/tablo kutularını ana sayfa ile aynı tona getirir */
+.page-content .section-card,
+main .section-card,
+.research-detail-card,
+.teaching-card,
+main .table-responsive,
+main div:has(> table) {
+  background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
+  background-color: #e8effd !important;
+  border: 1px solid rgba(20, 86, 241, 0.16) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+
+/* Tablo içindeki satırların ekstra arka planını temizle */
+main table,
+main table thead,
+main table tbody,
+main table tr,
+main table th,
+main table td {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Karanlık Mod Uyumu */
+[data-bs-theme="dark"] .page-content .section-card,
+[data-bs-theme="dark"] main .section-card,
+[data-bs-theme="dark"] .research-detail-card,
+[data-bs-theme="dark"] main div:has(> table) {
+  background: linear-gradient(120deg, #161a23 50%, #142855 100%) !important;
+  background-color: #161c2b !important;
+  border-color: rgba(96, 165, 250, 0.22) !important;
+}
+
+
 .contact-map-badge {
   position: relative !important;
   z-index: 1 !important;
