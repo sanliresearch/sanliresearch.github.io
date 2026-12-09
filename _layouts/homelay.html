@@ -12,7 +12,7 @@ layout: default
     margin-top: 0 !important;
   }
 
-  /* Sağ sütundaki tüm kutular, Hero ve Selected publications — dengeli açık mavi ton */
+  /* Gündüz Modu: Sol Hero ve Sağ Sütun Kutuları */
   .home-grid .modern-hero,
   .home-grid .section-card,
   .home-grid .selected-pubs,
@@ -25,8 +25,31 @@ layout: default
     border-radius: 16px !important;
   }
 
+  /* Gece Modu: Hem data-bs-theme="dark" hem de .dark sınıfı için koyu arka plan */
+  [data-bs-theme="dark"] .home-grid .modern-hero,
+  [data-bs-theme="dark"] .home-grid .section-card,
+  [data-bs-theme="dark"] .home-grid .selected-pubs,
+  [data-bs-theme="dark"] .home-grid > div:last-child > div,
+  [data-bs-theme="dark"] .home-grid > div:last-child > section,
+  [data-bs-theme="dark"] .home-grid > div:last-child > aside > div,
+  html.dark .home-grid .modern-hero,
+  html.dark .home-grid .section-card,
+  html.dark .home-grid .selected-pubs,
+  html.dark .home-grid > div:last-child > div,
+  html.dark .home-grid > div:last-child > section,
+  html.dark .home-grid > div:last-child > aside > div,
+  body.dark .home-grid .modern-hero,
+  body.dark .home-grid .section-card,
+  body.dark .home-grid .selected-pubs,
+  body.dark .home-grid > div:last-child > div,
+  body.dark .home-grid > div:last-child > section,
+  body.dark .home-grid > div:last-child > aside > div {
+    background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
+    background-color: #161b26 !important;
+    border: 1px solid rgba(96, 165, 250, 0.22) !important;
+  }
 
-  /* Latest News içindeki koyu kaydırılabilir kutunun ikinci arka planını temizle */
+  /* İçteki kaydırılabilir haber kutusunun ekstra arka planını temizle */
   .home-grid .news-scrollable,
   .home-grid .news-scrollable > div,
   .home-grid .section-card > div[class*="news"],
@@ -37,11 +60,19 @@ layout: default
     box-shadow: none !important;
   }
 
-  /* Selected publications içindeki tekil yayın kartları temiz beyaz kalsın */
+  /* Selected publications içindeki tekil yayın kartları */
   .home-grid .selected-pubs .pub-entry {
     background: var(--bg-card, #ffffff) !important;
     background-color: var(--bg-card, #ffffff) !important;
     border: 1px solid rgba(20, 86, 241, 0.12) !important;
+  }
+
+  [data-bs-theme="dark"] .home-grid .selected-pubs .pub-entry,
+  html.dark .home-grid .selected-pubs .pub-entry,
+  body.dark .home-grid .selected-pubs .pub-entry {
+    background: #1e2536 !important;
+    background-color: #1e2536 !important;
+    border: 1px solid rgba(96, 165, 250, 0.18) !important;
   }
 </style>
 
