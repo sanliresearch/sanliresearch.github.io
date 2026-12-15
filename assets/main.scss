@@ -665,18 +665,22 @@ body > header > nav.navbar {
   border-bottom: 1px solid rgba(20, 86, 241, 0.08) !important;
 }
 
-/* Sabit menünün sayfa içeriğinin üstünü kapatmaması için üst boşluk bırakır */
+/* Sabit Üst Menü (Fixed Navbar) Görünümü ve Üst Boşluk */
+.navbar.fixed-top {
+  background-color: rgba(249, 248, 244, 0.94) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(20, 86, 241, 0.08) !important;
+  z-index: 1050 !important;
+}
+
 body {
-  padding-top: 82px !important;
+  padding-top: 84px !important;
 }
 
 /* Gece Modu Uyumu */
-[data-bs-theme="dark"] header,
-[data-bs-theme="dark"] body > nav.navbar,
-[data-bs-theme="dark"] body > header > nav.navbar,
-html.dark header,
-html.dark body > nav.navbar,
-html.dark body > header > nav.navbar {
+[data-bs-theme="dark"] .navbar.fixed-top,
+html.dark .navbar.fixed-top {
   background-color: rgba(18, 22, 31, 0.92) !important;
   border-bottom: 1px solid rgba(96, 165, 250, 0.14) !important;
 }
