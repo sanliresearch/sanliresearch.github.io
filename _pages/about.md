@@ -208,7 +208,7 @@ permalink: /about/
       <span class="edu-year-pill exp-date-pill">07/2019 – 02/2023</span>
       <div>
         <span class="exp-title">Assistant Professor &amp; Deputy Department Head</span> &middot; <span class="exp-org">Turkish-German University, Türkiye</span>
-        <p class="exp-desc">Faculty of Engineering, Mechatronics Engineering. Also served as Director of the Career Center / Industrial Relations Office (2019–2022).</p>
+        <p class="exp-desc">Faculty of Engineering, Mechatronics Engineering. Director of the Career Center / Industrial Relations Office (2019–2022).</p>
       </div>
     </li>
     <li class="exp-item">
