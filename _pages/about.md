@@ -256,7 +256,7 @@ permalink: /about/
 
 <div style="display: flex; flex-direction: column; gap: 1.5rem;">
 {% if site.data.awards %}
-
+<div class="section-card about-blue-card">
 <h3>Awards</h3>
 <ul class="about-styled-list">
 {% for award in site.data.awards %}
