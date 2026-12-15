@@ -665,12 +665,13 @@ body > header > nav.navbar {
   border-bottom: 1px solid rgba(20, 86, 241, 0.08) !important;
 }
 
-/* Sabit Üst Menü (Fixed Navbar) Görünümü ve Üst Boşluk */
+/* Sabit Üst Menü — Hafif Transparan Buzlu Cam (Glassmorphism) Efekti */
 .navbar.fixed-top {
-  background-color: rgba(249, 248, 244, 0.94) !important;
-  backdrop-filter: blur(10px) !important;
-  -webkit-backdrop-filter: blur(10px) !important;
-  border-bottom: 1px solid rgba(20, 86, 241, 0.08) !important;
+  background-color: rgba(249, 248, 244, 0.72) !important;
+  backdrop-filter: blur(14px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(160%) !important;
+  border-bottom: 1px solid rgba(20, 86, 241, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
   z-index: 1050 !important;
 }
 
@@ -678,10 +679,11 @@ body {
   padding-top: 84px !important;
 }
 
-/* Gece Modu Uyumu */
+/* Gece Modu İçin Hafif Transparan Buzlu Cam Efekti */
 [data-bs-theme="dark"] .navbar.fixed-top,
 html.dark .navbar.fixed-top {
-  background-color: rgba(18, 22, 31, 0.92) !important;
-  border-bottom: 1px solid rgba(96, 165, 250, 0.14) !important;
+  background-color: rgba(18, 22, 31, 0.72) !important;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.16) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
 }
 
