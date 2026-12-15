@@ -76,6 +76,64 @@ permalink: /about/
     font-weight: 700;
     color: #1456f1;
   }
+
+  /* Professional Experience Stilleri */
+  .exp-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .exp-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    color: var(--text-primary, #1e293b);
+    font-size: 0.96rem;
+    line-height: 1.55;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(20, 86, 241, 0.1);
+  }
+
+  .exp-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .exp-date-pill {
+    min-width: 112px;
+    text-align: center;
+  }
+
+  .exp-title {
+    font-weight: 700;
+    color: var(--text-primary, #0f172a);
+  }
+
+  .exp-org {
+    font-weight: 600;
+    color: #1456f1;
+  }
+
+  .exp-desc {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary, #475569);
+    line-height: 1.55;
+  }
+
+  @media (max-width: 600px) {
+    .exp-item {
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .exp-date-pill {
+      min-width: auto;
+    }
+  }
 </style>
 
 <p><a href="{{ '/people/' | relative_url }}">&larr; Back to People</a></p>
@@ -121,6 +179,62 @@ permalink: /about/
 </div>
 </div>
 
+<!-- PROFESSIONAL EXPERIENCE -->
+<div class="section-card about-blue-card" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+  <h3>Professional Experience</h3>
+  <ul class="exp-list">
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">01/2027 – Present</span>
+      <div>
+        <span class="exp-title">Lecturer &amp; Principal Investigator (Sanli Research Group)</span> &middot; <span class="exp-org">London South Bank University (LSBU), UK</span>
+        <p class="exp-desc">School of Engineering and Design, Electrical and Electronic Engineering. Leading research on next-generation bioelectronics, smart sensing, 2D nanocomposites, skin-conformal wearables, battery-free diagnostics, and autonomous drug delivery.</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">04/2026 – Present</span>
+      <div>
+        <span class="exp-title">Visiting Postdoctoral Research Associate</span> &middot; <span class="exp-org">Queen Mary University of London, UK</span>
+        <p class="exp-desc">School of Engineering and Materials Science. Interdisciplinary research on self-healing materials, functional polymers, nanocomposites, and biomaterials for biomedical and engineering sensing platforms.</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">11/2022 – 07/2025</span>
+      <div>
+        <span class="exp-title">Postdoctoral Research Associate</span> &middot; <span class="exp-org">Imperial College London, UK</span>
+        <p class="exp-desc">Department of Bioengineering (Güder Research Group). Developed portable NFC-enabled in-field diagnostic platforms (ELLA, published in <em>PNAS</em>) and soft-sensing gamified rehabilitation platforms (SqueezAble).</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">07/2019 – 02/2023</span>
+      <div>
+        <span class="exp-title">Assistant Professor &amp; Deputy Department Head</span> &middot; <span class="exp-org">Turkish-German University, Türkiye</span>
+        <p class="exp-desc">Faculty of Engineering, Mechatronics Engineering. Also served as Director of the Career Center / Industrial Relations Office (2019–2022). Supervised graduate theses and led nationally funded sensor projects.</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">06/2018 – 07/2019</span>
+      <div>
+        <span class="exp-title">Lecturer</span> &middot; <span class="exp-org">Turkish-German University, Türkiye</span>
+        <p class="exp-desc">Faculty of Engineering, Electrical and Electronics Engineering. Taught undergraduate and graduate courses in Industrial Automation and Applied Control Technology.</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">01/2013 – 02/2018</span>
+      <div>
+        <span class="exp-title">Research Assistant</span> &middot; <span class="exp-org">Technische Universität Chemnitz, Germany</span>
+        <p class="exp-desc">Chair for Measurement and Sensor Technology. Synthesis, electromechanical characterization, and impedance modelling of strain-sensitive MWCNTs/epoxy nanocomposites.</p>
+      </div>
+    </li>
+    <li class="exp-item">
+      <span class="edu-year-pill exp-date-pill">03/2012 – 08/2012</span>
+      <div>
+        <span class="exp-title">Researcher (Master Thesis)</span> &middot; <span class="exp-org">ChenYang Technologies GmbH &amp; Co. KG, Germany</span>
+        <p class="exp-desc">Measuring error analysis and development of an integrable zero-offset compensation circuit for closed-loop Hall effect current sensors.</p>
+      </div>
+    </li>
+  </ul>
+</div>
+
 <div class="about-two-col">
 {% if site.data.grants %}
 <div class="section-card about-blue-card">
@@ -142,7 +256,7 @@ permalink: /about/
 
 <div style="display: flex; flex-direction: column; gap: 1.5rem;">
 {% if site.data.awards %}
-<div class="section-card about-blue-card">
+
 <h3>Awards</h3>
 <ul class="about-styled-list">
 {% for award in site.data.awards %}
