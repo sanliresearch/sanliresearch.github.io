@@ -3,28 +3,28 @@
 # Each entry needs: date, headline
 
 - date: December, 2026
-  headline: "Dr. Sanli has accepted a Lecturer position in the Department of Electrical and Electronic Engineering at London South Bank University (LSBU), starting in January 2027."
+  headline: "<a href='/news/lsbu-lecturer-position/'>Dr. Sanli has accepted a Lecturer position in the Department of Electrical and Electronic Engineering at London South Bank University (LSBU), starting in January 2027.</a>"
   
 - date: August, 2026
-  headline: "Our paper on smartphone-powered aptamer tests for point-of-care procalcitonin quantification is accepted in <em>npj Digital Medicine</em>."
+  headline: "Our paper on <a href='https://medrxiv.org' target='_blank' rel='noopener'>smartphone-powered aptamer tests for point-of-care procalcitonin quantification</a> is accepted in <em>npj Digital Medicine</em>."
 
 - date: July, 2026
-  headline: "New paper on electrochemical lateral flow assays with ELISA-level performance for plant disease detection published in <em>PNAS</em>."
+  headline: "New paper on <a href='https://doi.org' target='_blank' rel='noopener'>electrochemical lateral flow assays with ELISA-level performance for plant disease detection</a> published in <em>PNAS</em>."
 
 - date: July, 2026
-  headline: "Review on 2D material exfoliation techniques published in <em>Chemical Engineering Journal</em> and degradable bioelectronic patches in <em>Advanced Functional Materials</em>."
+  headline: "Review on <a href='https://researchgate.net' target='_blank' rel='noopener'>2D material exfoliation techniques</a> published in <em>Chemical Engineering Journal</em> and <a href='https://doi.org' target='_blank' rel='noopener'>degradable bioelectronic patches</a> in <em>Advanced Functional Materials</em>."
 
 - date: April, 2026
-  headline: "Joined the School of Engineering and Materials Science at Queen Mary University of London as Visiting Postdoctoral Research Associate."
+  headline: "<a href='/news/qmul-visiting-postdoc/'>Joined the School of Engineering and Materials Science at Queen Mary University of London as Visiting Postdoctoral Research Associate.</a>"
 
 - date: February, 2026
-  headline: "Awarded the title of Associate Professor (Doçent) in Biomedical Engineering by the Council of Higher Education (YÖK), Türkiye."
+  headline: "<a href='/news/associate-professor-yok/'>Awarded the title of Associate Professor (Doçent) in Biomedical Engineering by the Council of Higher Education (YÖK), Türkiye.</a>"
 
 - date: February, 2026
-  headline: "Perspective on next-generation biosensing for in situ monitoring published in <em>Nature Sensors</em>, and review on wearable body-fluid sensing in <em>Device</em>."
+  headline: "Perspective on <a href='https://doi.org' target='_blank' rel='noopener'>next-generation biosensing for in situ monitoring</a> published in <em>Nature Sensors</em>, and review on <a href='https://www.cell.com/device/fulltext/S2666-9986(26)00166-3' target='_blank' rel='noopener'>wearable body-fluid sensing</a> in <em>Device</em>."
 
 - date: August, 2025
-  headline: "Perspective on autonomous devices for drug delivery published in <em>Nature Biomedical Engineering</em>."
+  headline: "Perspective on <a href='https://nih.gov' target='_blank' rel='noopener'>autonomous devices for drug delivery</a> published in <em>Nature Biomedical Engineering</em>."
 
 - date: April, 2025
-  headline: "Paper on wearable facemask-attached printed sensor arrays for breath monitoring published in <em>PNAS Nexus</em>."
+  headline: "Paper on <a href='https://doi.org' target='_blank' rel='noopener'>wearable facemask-attached printed sensor arrays for breath monitoring</a> published in <em>PNAS Nexus</em>."
