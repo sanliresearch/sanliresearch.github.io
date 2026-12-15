@@ -4,7 +4,7 @@ layout: page
 permalink: /news/associate-professor-yok/
 ---
 
-<p><a href="{{ '/news/' | relative_url }}">&larr; Back to All News</a></p>
+<p><a href="{{ '/allnews/' | relative_url }}">&larr; Back to All News</a></p>
 
 <div class="research-detail-card about-blue-card" style="padding: 2rem;">
   <span class="edu-year-pill" style="margin-bottom: 1rem;">February, 2026</span>
