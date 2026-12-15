@@ -187,49 +187,42 @@ permalink: /about/
       <span class="edu-year-pill exp-date-pill">01/2027 – Present</span>
       <div>
         <span class="exp-title">Lecturer &amp; Principal Investigator (Sanli Research Group)</span> &middot; <span class="exp-org">London South Bank University (LSBU), UK</span>
-        <p class="exp-desc">School of Engineering and Design, Electrical and Electronic Engineering. Leading research on next-generation bioelectronics, smart sensing, 2D nanocomposites, skin-conformal wearables, battery-free diagnostics, and autonomous drug delivery.</p>
+        <p class="exp-desc">School of Engineering and Design, Electrical and Electronic Engineering.</p>
       </div>
     </li>
     <li class="exp-item">
       <span class="edu-year-pill exp-date-pill">04/2026 – Present</span>
       <div>
         <span class="exp-title">Visiting Postdoctoral Research Associate</span> &middot; <span class="exp-org">Queen Mary University of London, UK</span>
-        <p class="exp-desc">School of Engineering and Materials Science. Interdisciplinary research on self-healing materials, functional polymers, nanocomposites, and biomaterials for biomedical and engineering sensing platforms.</p>
+        <p class="exp-desc">School of Engineering and Materials Science.</p>
       </div>
     </li>
     <li class="exp-item">
       <span class="edu-year-pill exp-date-pill">11/2022 – 07/2025</span>
       <div>
         <span class="exp-title">Postdoctoral Research Associate</span> &middot; <span class="exp-org">Imperial College London, UK</span>
-        <p class="exp-desc">Department of Bioengineering (Güder Research Group). Developed portable NFC-enabled in-field diagnostic platforms (ELLA, published in <em>PNAS</em>) and soft-sensing gamified rehabilitation platforms (SqueezAble).</p>
+        <p class="exp-desc">Department of Bioengineering (Güder Research Group).</p>
       </div>
     </li>
     <li class="exp-item">
       <span class="edu-year-pill exp-date-pill">07/2019 – 02/2023</span>
       <div>
         <span class="exp-title">Assistant Professor &amp; Deputy Department Head</span> &middot; <span class="exp-org">Turkish-German University, Türkiye</span>
-        <p class="exp-desc">Faculty of Engineering, Mechatronics Engineering. Also served as Director of the Career Center / Industrial Relations Office (2019–2022). Supervised graduate theses and led nationally funded sensor projects.</p>
+        <p class="exp-desc">Faculty of Engineering, Mechatronics Engineering. Also served as Director of the Career Center / Industrial Relations Office (2019–2022).</p>
       </div>
     </li>
     <li class="exp-item">
       <span class="edu-year-pill exp-date-pill">06/2018 – 07/2019</span>
       <div>
         <span class="exp-title">Lecturer</span> &middot; <span class="exp-org">Turkish-German University, Türkiye</span>
-        <p class="exp-desc">Faculty of Engineering, Electrical and Electronics Engineering. Taught undergraduate and graduate courses in Industrial Automation and Applied Control Technology.</p>
+        <p class="exp-desc">Faculty of Engineering, Electrical and Electronics Engineering.</p>
       </div>
     </li>
     <li class="exp-item">
       <span class="edu-year-pill exp-date-pill">01/2013 – 02/2018</span>
       <div>
         <span class="exp-title">Research Assistant</span> &middot; <span class="exp-org">Technische Universität Chemnitz, Germany</span>
-        <p class="exp-desc">Chair for Measurement and Sensor Technology. Synthesis, electromechanical characterization, and impedance modelling of strain-sensitive MWCNTs/epoxy nanocomposites.</p>
-      </div>
-    </li>
-    <li class="exp-item">
-      <span class="edu-year-pill exp-date-pill">03/2012 – 08/2012</span>
-      <div>
-        <span class="exp-title">Researcher (Master Thesis)</span> &middot; <span class="exp-org">ChenYang Technologies GmbH &amp; Co. KG, Germany</span>
-        <p class="exp-desc">Measuring error analysis and development of an integrable zero-offset compensation circuit for closed-loop Hall effect current sensors.</p>
+        <p class="exp-desc">Chair for Measurement and Sensor Technology.</p>
       </div>
     </li>
   </ul>
