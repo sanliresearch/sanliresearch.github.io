@@ -2,6 +2,9 @@
 # The 3 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
 
+- date: December, 2026
+  headline: "Dr. Sanli has accepted a Lecturer position in the Department of Electrical and Electronic Engineering at London South Bank University (LSBU), starting in January 2027."
+  
 - date: August, 2026
   headline: "Our paper on smartphone-powered aptamer tests for point-of-care procalcitonin quantification is accepted in <em>npj Digital Medicine</em>."
 
