@@ -649,3 +649,28 @@ body.dark main div:has(> table) {
   border-color: rgba(96, 165, 250, 0.22) !important;
 }
 
+/* Üst Menüyü (Navbar) Sayfa Kaydırıldığında En Üstte Sabit Tutar */
+header,
+.navbar,
+nav.navbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1030 !important;
+  background-color: rgba(249, 248, 244, 0.92) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(20, 86, 241, 0.08);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Gece Modunda Sabit Menü Arka Planı */
+[data-bs-theme="dark"] header,
+[data-bs-theme="dark"] .navbar,
+[data-bs-theme="dark"] nav.navbar,
+html.dark header,
+html.dark .navbar,
+html.dark nav.navbar {
+  background-color: rgba(18, 22, 31, 0.9) !important;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.14);
+}
+
