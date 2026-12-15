@@ -4,7 +4,7 @@ layout: page
 permalink: /news/qmul-visiting-postdoc/
 ---
 
-<p><a href="{{ '/news/' | relative_url }}">&larr; Back to All News</a></p>
+<p><a href="{{ '/allnews.html' | relative_url }}">&larr; Back to All News</a></p>
 
 <div class="research-detail-card about-blue-card" style="padding: 2rem;">
   <span class="edu-year-pill" style="margin-bottom: 1rem;">April, 2026</span>
