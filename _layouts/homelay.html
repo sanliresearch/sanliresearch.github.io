@@ -3,80 +3,106 @@ layout: default
 ---
 
 <style>
-  .home-grid {
-    align-items: start !important;
+  .home-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+    gap: 2rem;
+    align-items: start;
+    margin-top: 2.25rem;
   }
 
-  .home-grid > .home-content > *:first-child,
-  .home-grid > div:last-child > *:first-child {
+  @media (max-width: 900px) {
+    .home-bottom-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .home-bottom-grid > div > *:first-child {
     margin-top: 0 !important;
   }
 
-  /* Gündüz Modu: Sol Hero ve Sağ Sütun Kutuları */
-  .home-grid .modern-hero,
-  .home-grid .section-card,
-  .home-grid .selected-pubs,
-  .home-grid > div:last-child > div,
-  .home-grid > div:last-child > section,
-  .home-grid > div:last-child > aside > div {
+  /* Başlıkların altındaki ince vurgu çizgisini tema mavisiyle bütünleştirir */
+  .home-bottom-grid h2 {
+    position: relative;
+    padding-bottom: 0.55rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .home-bottom-grid h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36px;
+    height: 3px;
+    border-radius: 999px;
+    background-color: #1456f1 !important;
+  }
+
+  /* Gündüz Modu: Tam Genişlik Hero ve Alt Sütun Kartları */
+  .modern-hero,
+  .home-bottom-grid .section-card,
+  .home-bottom-grid .selected-pubs {
     background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
     background-color: #e8effd !important;
     border: 1px solid rgba(20, 86, 241, 0.16) !important;
     border-radius: 16px !important;
   }
 
-  /* Gece Modu: Hem data-bs-theme="dark" hem de .dark sınıfı için koyu arka plan */
-  [data-bs-theme="dark"] .home-grid .modern-hero,
-  [data-bs-theme="dark"] .home-grid .section-card,
-  [data-bs-theme="dark"] .home-grid .selected-pubs,
-  [data-bs-theme="dark"] .home-grid > div:last-child > div,
-  [data-bs-theme="dark"] .home-grid > div:last-child > section,
-  [data-bs-theme="dark"] .home-grid > div:last-child > aside > div,
-  html.dark .home-grid .modern-hero,
-  html.dark .home-grid .section-card,
-  html.dark .home-grid .selected-pubs,
-  html.dark .home-grid > div:last-child > div,
-  html.dark .home-grid > div:last-child > section,
-  html.dark .home-grid > div:last-child > aside > div,
-  body.dark .home-grid .modern-hero,
-  body.dark .home-grid .section-card,
-  body.dark .home-grid .selected-pubs,
-  body.dark .home-grid > div:last-child > div,
-  body.dark .home-grid > div:last-child > section,
-  body.dark .home-grid > div:last-child > aside > div {
+  /* Gece Modu Uyumu */
+  [data-bs-theme="dark"] .modern-hero,
+  [data-bs-theme="dark"] .home-bottom-grid .section-card,
+  [data-bs-theme="dark"] .home-bottom-grid .selected-pubs,
+  html.dark .modern-hero,
+  html.dark .home-bottom-grid .section-card,
+  html.dark .home-bottom-grid .selected-pubs {
     background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
     background-color: #161b26 !important;
     border: 1px solid rgba(96, 165, 250, 0.22) !important;
   }
 
   /* İçteki kaydırılabilir haber kutusunun ekstra arka planını temizle */
-  .home-grid .news-scrollable,
-  .home-grid .news-scrollable > div,
-  .home-grid .section-card > div[class*="news"],
-  .home-grid .section-card > div[style*="overflow"] {
+  .home-bottom-grid .news-scrollable,
+  .home-bottom-grid .news-scrollable > div {
     background: transparent !important;
     background-color: transparent !important;
     border: none !important;
     box-shadow: none !important;
   }
 
-  /* Selected publications içindeki tekil yayın kartları */
-  .home-grid .selected-pubs .pub-entry {
+  /* Selected publications içindeki tekil yayın kartları temiz beyaz kalsın */
+  .home-bottom-grid .selected-pubs .pub-entry {
     background: var(--bg-card, #ffffff) !important;
     background-color: var(--bg-card, #ffffff) !important;
     border: 1px solid rgba(20, 86, 241, 0.12) !important;
   }
 
-  [data-bs-theme="dark"] .home-grid .selected-pubs .pub-entry,
-  html.dark .home-grid .selected-pubs .pub-entry,
-  body.dark .home-grid .selected-pubs .pub-entry {
+  [data-bs-theme="dark"] .home-bottom-grid .selected-pubs .pub-entry,
+  html.dark .home-bottom-grid .selected-pubs .pub-entry {
     background: #1e2536 !important;
     background-color: #1e2536 !important;
     border: 1px solid rgba(96, 165, 250, 0.18) !important;
   }
 </style>
 
-<div class="home-grid">
+<!-- Üstte Tam Genişlikte Hero Alanı -->
+<div class="modern-hero" markdown="0">
+  <h1 class="modern-hero-title">Sanli Research Group</h1>
+  <p class="modern-hero-lead" style="max-width: 100%;">
+    We are based at <strong>London South Bank University</strong> and develop <strong>next-generation bioelectronics and smart sensing platforms</strong> that integrate functional polymers, nanomaterials, and flexible electronics.
+  </p>
+  <p class="modern-hero-lead" style="margin-top: -0.5rem; max-width: 100%;">
+    Our work spans <strong>skin-conformal wearable and electrochemical biosensors</strong>, sustainable electrospun and 2D nanocomposites, and <strong>autonomous drug delivery &amp; smart instrumentation</strong>. We design scalable materials and validate them on real-world healthcare and structural monitoring applications.
+  </p>
+  <div class="chip-container chip-three-col">
+    <a href="{{ '/research/bioelectronics/' | relative_url }}" class="chip">Flexible Bioelectronics &amp; Sensors <span class="chip-arrow">&rarr;</span></a>
+    <a href="{{ '/research/polymers/' | relative_url }}" class="chip">Functional Polymers &amp; Nanocomposites <span class="chip-arrow">&rarr;</span></a>
+    <a href="{{ '/research/smart-systems/' | relative_url }}" class="chip">Autonomous Drug Delivery &amp; Smart Systems <span class="chip-arrow">&rarr;</span></a>
+  </div>
+</div>
+
+<!-- Altta İki Sütun: Solda Selected Publications, Sağda Latest News & Join Our Group -->
+<div class="home-bottom-grid">
   <div class="home-content">
     {{ content }}
   </div>
