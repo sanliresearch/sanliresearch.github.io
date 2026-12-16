@@ -1,3 +1,50 @@
+<div class="section-card">
+  <h2 style="margin-top: 0; font-size: 1.25rem;">Latest News</h2>
+  <div class="news-timeline news-scrollable">
+    {% for article in site.data.news limit:10 %}
+    <div class="news-item">
+      <div class="news-date">{{ article.date }}</div>
+      <div class="news-headline">{{ article.headline }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  <p style="margin: var(--space-4) 0 0;"><a href="{{ '/allnews.html' | relative_url }}" style="color: #1456f1; font-weight: 600;">See all news &rarr;</a></p>
+</div>
+
+<div class="section-card join-card" style="margin-top: var(--space-5);">
+  <h2 style="margin-top: 0; font-size: 1.2rem;">Join Our Group</h2>
+  <p style="font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.75rem;">
+    We welcome motivated <strong style="color: #1456f1;">undergraduates, M.Sc. students, Ph.D. candidates, postdocs, and visiting researchers</strong> interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics.
+  </p>
+
+  <div class="join-accordion">
+    <details>
+      <summary>Undergraduate &amp; M.Sc. Students</summary>
+      <p>If you are interested in joining the lab for a research project or thesis, please get in touch for available topics.</p>
+    </details>
+
+    <details>
+      <summary>Ph.D. Candidates</summary>
+      <p>We are always looking for driven students in an interdisciplinary environment. Applicants seeking <strong>LSBU/UK studentships</strong>, industry collaborations, or <strong>home-country scholarships</strong> are encouraged to contact us early.</p>
+    </details>
+
+    <details>
+      <summary>Postdocs &amp; Fellowships</summary>
+      <p>We currently have no open funded positions; however, if you are applying for an independent fellowship (e.g., <strong>Marie Curie, Leverhulme, Newton, TÜBİTAK</strong>) and need a host lab, please reach out.</p>
+    </details>
+
+    <details>
+      <summary>Visiting Researchers</summary>
+      <p>The group always welcomes visiting scholars and exchange researchers. Feel free to send an email with any questions.</p>
+    </details>
+  </div>
+
+  <p style="font-size: 0.88rem; margin-bottom: 1rem;">
+    Interested applicants should send their <strong>CV</strong> and a brief <strong>statement of research interests</strong>.
+  </p>
+  <a href="mailto:{{ site.email }}?subject=Prospective%20Researcher%20-%20Sanli%20Research%20Group" class="join-btn">Get in touch &rarr;</a>
+</div>
+
 <style>
   .join-accordion {
     border-top: 1px solid rgba(20, 86, 241, 0.14);
@@ -55,50 +102,3 @@
     color: #60a5fa !important;
   }
 </style>
-
-<div class="section-card">
-  <h2 style="margin-top: 0; font-size: 1.25rem;">Latest News</h2>
-  <div class="news-timeline news-scrollable">
-    {% for article in site.data.news limit:5 %}
-    <div class="news-item">
-      <div class="news-date">{{ article.date }}</div>
-      <div class="news-headline">{{ article.headline }}</div>
-    </div>
-    {% endfor %}
-  </div>
-  <p style="margin: var(--space-4) 0 0;"><a href="{{ '/allnews.html' | relative_url }}" style="color: #1456f1; font-weight: 600;">See all news &rarr;</a></p>
-</div>
-
-<div class="section-card join-card" style="margin-top: var(--space-5);">
-  <h2 style="margin-top: 0; font-size: 1.2rem;">Join Our Group</h2>
-  <p style="font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.75rem;">
-    We welcome motivated <strong style="color: #1456f1;">undergraduates, M.Sc. students, Ph.D. candidates, postdocs, and visiting researchers</strong> interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics.
-  </p>
-
-  <div class="join-accordion">
-    <details>
-      <summary>Undergraduate &amp; M.Sc. Students</summary>
-      <p>If you are interested in joining the lab for a research project or thesis, please get in touch for available topics.</p>
-    </details>
-
-    <details>
-      <summary>Ph.D. Candidates</summary>
-      <p>We are always looking for driven students in an interdisciplinary environment. Applicants seeking <strong>LSBU/UK studentships</strong>, industry collaborations, or <strong>home-country scholarships</strong> are encouraged to contact us early.</p>
-    </details>
-
-    <details>
-      <summary>Postdocs &amp; Fellowships</summary>
-      <p>We currently have no open funded positions; however, if you are applying for an independent fellowship (e.g., <strong>Marie Curie, Leverhulme, Newton, TÜBİTAK</strong>) and need a host lab, please reach out.</p>
-    </details>
-
-    <details>
-      <summary>Visiting Researchers</summary>
-      <p>The group always welcomes visiting scholars and exchange researchers. Feel free to send an email with any questions.</p>
-    </details>
-  </div>
-
-  <p style="font-size: 0.88rem; margin-bottom: 1rem;">
-    Interested applicants should send their <strong>CV</strong> and a brief <strong>statement of research interests</strong>.
-  </p>
-  <a href="mailto:{{ site.email }}?subject=Prospective%20Researcher%20-%20Sanli%20Research%20Group" class="join-btn">Get in touch &rarr;</a>
-</div>
