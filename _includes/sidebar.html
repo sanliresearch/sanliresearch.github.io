@@ -1,3 +1,61 @@
+<style>
+  .join-accordion {
+    border-top: 1px solid rgba(20, 86, 241, 0.14);
+    margin: 0.9rem 0 1.1rem 0;
+  }
+
+  .join-accordion details {
+    border-bottom: 1px solid rgba(20, 86, 241, 0.12);
+    padding: 0.55rem 0;
+  }
+
+  .join-accordion summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1456f1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    transition: opacity 0.15s ease;
+  }
+
+  .join-accordion summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .join-accordion summary::after {
+    content: "+";
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1456f1;
+    transition: transform 0.2s ease;
+  }
+
+  .join-accordion details[open] summary::after {
+    content: "−";
+  }
+
+  .join-accordion summary:hover {
+    opacity: 0.8;
+  }
+
+  .join-accordion details p {
+    font-size: 0.86rem !important;
+    line-height: 1.52 !important;
+    margin: 0.45rem 0 0.25rem 0 !important;
+  }
+
+  [data-bs-theme="dark"] .join-accordion summary,
+  [data-bs-theme="dark"] .join-accordion summary::after,
+  html.dark .join-accordion summary,
+  html.dark .join-accordion summary::after {
+    color: #60a5fa !important;
+  }
+</style>
+
 <div class="section-card">
   <h2 style="margin-top: 0; font-size: 1.25rem;">Latest News</h2>
   <div class="news-timeline news-scrollable">
@@ -13,11 +71,34 @@
 
 <div class="section-card join-card" style="margin-top: var(--space-5);">
   <h2 style="margin-top: 0; font-size: 1.2rem;">Join Our Group</h2>
-  <p style="font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.85rem;">
-    We welcome motivated <strong> undergraduates, M.Sc. students, Ph.D. candidates, Postdocs and visiting researchers</strong> interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics.
+  <p style="font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.75rem;">
+    We welcome motivated <strong style="color: #1456f1;">undergraduates, M.Sc. students, Ph.D. candidates, postdocs, and visiting researchers</strong> interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics.
   </p>
-  <p style="font-size: 0.9rem; margin-bottom: 1rem;">
-    Interested applicants should send their CV and a brief statement of research interests.
+
+  <div class="join-accordion">
+    <details>
+      <summary>Undergraduate &amp; M.Sc. Students</summary>
+      <p>If you are interested in joining the lab for a research project or thesis, please get in touch for available topics.</p>
+    </details>
+
+    <details>
+      <summary>Ph.D. Candidates</summary>
+      <p>We are always looking for driven students in an interdisciplinary environment. Applicants seeking <strong>LSBU/UK studentships</strong>, industry collaborations, or <strong>home-country scholarships</strong> are encouraged to contact us early.</p>
+    </details>
+
+    <details>
+      <summary>Postdocs &amp; Fellowships</summary>
+      <p>We currently have no open funded positions; however, if you are applying for an independent fellowship (e.g., <strong>Marie Curie, Leverhulme, Newton, TÜBİTAK</strong>) and need a host lab, please reach out.</p>
+    </details>
+
+    <details>
+      <summary>Visiting Researchers</summary>
+      <p>The group always welcomes visiting scholars and exchange researchers. Feel free to send an email with any questions.</p>
+    </details>
+  </div>
+
+  <p style="font-size: 0.88rem; margin-bottom: 1rem;">
+    Interested applicants should send their <strong>CV</strong> and a brief <strong>statement of research interests</strong>.
   </p>
   <a href="mailto:{{ site.email }}?subject=Prospective%20Researcher%20-%20Sanli%20Research%20Group" class="join-btn">Get in touch &rarr;</a>
 </div>
