@@ -4,9 +4,6 @@ layout: page
 permalink: /contact/
 ---
 
-<link href="https://calendly.com" rel="stylesheet">
-<script src="https://calendly.com" type="text/javascript" async></script>
-
 <div class="contact-layout" markdown="0">
   <div class="contact-heading">
     <h1 style="margin: 0;">Contact</h1>
@@ -34,7 +31,7 @@ permalink: /contact/
         </span>
         <div>
           Tower Block, Division of Electrical and Electronic Engineering,<br>
-          <a href="https://lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
+          <a href="https://www.lsbu.ac.uk" target="_blank">London South Bank University</a>, London, SE1 0AA, UK
         </div>
       </li>
 
@@ -43,7 +40,7 @@ permalink: /contact/
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
         </span>
         <div>
-          <a href="BURAYA_CALENDLY_LINKINIZI_YAPISTIRIN" onclick="if(window.Calendly){Calendly.initPopupWidget({url: 'BURAYA_CALENDLY_LINKINIZI_YAPISTIRIN'});return false;}" target="_blank" rel="noopener" style="color: #1456f1; font-weight: 600; text-decoration: underline; cursor: pointer;">Book a slot online</a> or email to schedule a meeting.<br>
+          Please email to book an appointment.<br>
           Office Hours: Mon &amp; Wed 09:00–10:00
         </div>
       </li>
@@ -66,14 +63,14 @@ permalink: /contact/
 (function() {
   var css = document.createElement("link");
   css.rel = "stylesheet";
-  css.href = "https://cloudflare.com";
+  css.href = "https://" + "cdnjs.cloudflare.com" + "/ajax/libs/leaflet/1.9.4/leaflet.min.css";
   document.head.appendChild(css);
 
   var js = document.createElement("script");
-  js.src = "https://cloudflare.com";
+  js.src = "https://" + "cdnjs.cloudflare.com" + "/ajax/libs/leaflet/1.9.4/leaflet.min.js";
   js.onload = function() {
     var map = L.map("lsbu-map-container").setView([51.4982, -0.1023], 15);
-    L.tileLayer("https://openstreetmap.org{z}/{x}/{y}.png", {
+    L.tileLayer("https://" + "tile.openstreetmap.org" + "/{z}/{x}/{y}.png", {
       maxZoom: 19,
       attribution: "&copy; OpenStreetMap"
     }).addTo(map);
