@@ -40,7 +40,7 @@ permalink: /contact/
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
         </span>
         <div>
-          Please email to book an appointment.<br>
+          Book a slot online below or email to schedule a meeting.<br>
           Office Hours: Mon &amp; Wed 09:00–10:00
         </div>
       </li>
@@ -56,6 +56,25 @@ permalink: /contact/
     </ul>
 
     <div id="lsbu-map-container" class="contact-map" style="height: 290px; width: 100%;"></div>
+
+    <!-- Google Calendar Randevu ve Müsaitlik Alanı -->
+    <div style="background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%); border: 1px solid rgba(20, 86, 241, 0.16); border-radius: 16px; padding: 1.35rem; margin-top: 1.75rem;">
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1rem;">
+        <div>
+          <h2 style="margin: 0; font-size: 1.2rem; color: #0f172a;">Meeting Schedule &amp; Booking</h2>
+          <p style="margin: 0.25rem 0 0 0; font-size: 0.9rem; color: #475569;">
+            Select an available time slot below to book a meeting directly.
+          </p>
+        </div>
+        <a href="BURAYA_GOOGLE_CALENDAR_LINKINI_YAPISTIRIN" target="_blank" rel="noopener" style="background-color: #1456f1; color: #ffffff; padding: 0.5rem 1rem; border-radius: 10px; font-weight: 600; font-size: 0.88rem; text-decoration: none;">
+          Open in Google Calendar &rarr;
+        </a>
+      </div>
+
+      <div style="border-radius: 12px; overflow: hidden; border: 1px solid rgba(20, 86, 241, 0.14); background: #ffffff;">
+        <iframe src="BURAYA_GOOGLE_CALENDAR_LINKINI_YAPISTIRIN" style="border: 0; width: 100%; height: 540px;" frameborder="0"></iframe>
+      </div>
+    </div>
   </div>
 </div>
 
