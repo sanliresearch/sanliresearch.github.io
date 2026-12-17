@@ -6,16 +6,30 @@ permalink: /about/
 
 <style>
   .about-blue-card {
-    background: linear-gradient(180deg, rgba(20, 86, 241, 0.055) 0%, rgba(20, 86, 241, 0.025) 100%) !important;
-    background-color: rgba(20, 86, 241, 0.04) !important;
+    background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
+    background-color: #e8effd !important;
     border: 1px solid rgba(20, 86, 241, 0.16) !important;
     border-radius: 16px !important;
+  }
+
+  [data-bs-theme="dark"] .about-blue-card,
+  html.dark .about-blue-card {
+    background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
+    background-color: #161b26 !important;
+    border-color: rgba(96, 165, 250, 0.22) !important;
   }
 
   .about-blue-card h3,
   .about-blue-card h4 {
     margin-top: 0;
     margin-bottom: 1rem;
+  }
+
+  .about-pi-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.75rem;
+    flex-wrap: wrap;
   }
 
   .edu-list {
@@ -51,6 +65,13 @@ permalink: /about/
     margin-top: 0.15rem;
   }
 
+  [data-bs-theme="dark"] .edu-year-pill,
+  html.dark .edu-year-pill {
+    background-color: rgba(96, 165, 250, 0.15);
+    color: #60a5fa;
+    border-color: rgba(96, 165, 250, 0.3);
+  }
+
   .edu-degree {
     font-weight: 700;
     color: var(--text-primary, #0f172a);
@@ -75,6 +96,11 @@ permalink: /about/
   .about-role-highlight {
     font-weight: 700;
     color: #1456f1;
+  }
+
+  [data-bs-theme="dark"] .about-role-highlight,
+  html.dark .about-role-highlight {
+    color: #60a5fa;
   }
 
   /* Professional Experience Stilleri */
@@ -118,6 +144,11 @@ permalink: /about/
     color: #1456f1;
   }
 
+  [data-bs-theme="dark"] .exp-org,
+  html.dark .exp-org {
+    color: #60a5fa;
+  }
+
   .exp-desc {
     margin: 0.3rem 0 0 0;
     font-size: 0.9rem;
@@ -136,49 +167,48 @@ permalink: /about/
   }
 </style>
 
-<p><a href="{{ '/people/' | relative_url }}">&larr; Back to People</a></p>
+<p><a href="{{ '/people/' | relative_url }}" style="color: #1456f1; font-weight: 600; text-decoration: none;">&larr; Back to People</a></p>
 
 <h1>Abdulkadir Sanli</h1>
 
 <div class="research-detail-card about-blue-card">
-<div class="pi-card">
-<img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160" style="border-radius: 14px; border: 2px solid rgba(20, 86, 241, 0.18);">
-<div>
-<h2 class="pi-name" style="margin-bottom: 0.25rem;">{{ site.name }}</h2>
-<p style="font-style: italic; color: var(--text-secondary); margin-top: 0;">{{ site.title }}, {{ site.institution }}</p>
-<div class="pi-links">
-{% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
-{% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
-{% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
-{% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
-{% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" class="icon-link" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
-{% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
-{% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
-</div>
+  <div class="about-pi-layout">
+    <img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160" style="border-radius: 14px; border: 2px solid rgba(20, 86, 241, 0.18); flex-shrink: 0;">
+    <div style="flex: 1; min-width: 260px;">
+      <p style="font-size: 1.05rem; font-weight: 600; color: var(--text-primary, #1e293b); margin: 0 0 0.75rem 0;">
+        {{ site.title }}, <span style="color: #1456f1;">{{ site.institution }}</span>
+      </p>
+      <div class="pi-links">
+        {% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
+        {% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
+        {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
+        {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
+        {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" class="icon-link" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
+        {% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
+        {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
+      </div>
 
-{% if site.data.pi[0].education %}
-<ul class="edu-list">
-{% for education in site.data.pi[0].education %}
-  {% assign edu_clean = education | replace: "-","–" %}
-  {% if edu_clean contains ") " %}
-    {% assign year_split = edu_clean | split: ") " %}
-    {% assign year_val = year_split[0] | remove_first: "(" %}
-    {% assign rest_edu = edu_clean | remove_first: year_split[0] | remove_first: ") " %}
-    {% assign rest_edu = rest_edu | replace_first: "Ph.D.", "<span class='edu-degree'>Ph.D.</span>" | replace_first: "M.Eng.", "<span class='edu-degree'>M.Eng.</span>" | replace_first: "M.Sc.", "<span class='edu-degree'>M.Sc.</span>" | replace_first: "B.Sc.", "<span class='edu-degree'>B.Sc.</span>" %}
-    <li class="edu-item">
-      <span class="edu-year-pill">{{ year_val }}</span>
-      <span>{{ rest_edu }}</span>
-    </li>
-  {% else %}
-    <li class="edu-item">{{ edu_clean }}</li>
-  {% endif %}
-{% endfor %}
-</ul>
-{% endif %}
+      {% if site.data.pi[0].education %}
+      <ul class="edu-list">
+      {% for education in site.data.pi[0].education %}
+        {% if education contains ") " %}
+          {% assign year_split = education | split: ") " %}
+          {% assign year_val = year_split[0] | remove_first: "(" %}
+          {% assign rest_edu = education | remove_first: year_split[0] | remove_first: ") " %}
+          {% assign rest_edu = rest_edu | replace_first: "Dr.-Ing.", "<span class='edu-degree'>Dr.-Ing.</span>" | replace_first: "Ph.D.", "<span class='edu-degree'>Ph.D.</span>" | replace_first: "M.Eng.", "<span class='edu-degree'>M.Eng.</span>" | replace_first: "M.Sc.", "<span class='edu-degree'>M.Sc.</span>" | replace_first: "B.Sc.", "<span class='edu-degree'>B.Sc.</span>" %}
+          <li class="edu-item">
+            <span class="edu-year-pill">{{ year_val }}</span>
+            <span>{{ rest_edu }}</span>
+          </li>
+        {% else %}
+          <li class="edu-item">{{ education }}</li>
+        {% endif %}
+      {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </div>
 </div>
-</div>
-</div>
-
 <!-- PROFESSIONAL EXPERIENCE -->
 <div class="section-card about-blue-card" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
   <h3>Professional Experience</h3>
