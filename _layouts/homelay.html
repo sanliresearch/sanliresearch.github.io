@@ -2,54 +2,52 @@
 layout: default
 ---
 
-<style>
-  .home-bottom-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
-    gap: 2rem;
-    align-items: start;
-    margin-top: 2.25rem;
-  }
-
-  @media (max-width: 900px) {
-    .home-bottom-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  .home-bottom-grid > div > *:first-child {
-    margin-top: 0 !important;
-  }
-
-  /* Başlıkların altındaki ince vurgu çizgisini tema mavisiyle bütünleştirir */
-  .home-bottom-grid h2 {
-    position: relative;
-    padding-bottom: 0.55rem;
-    margin-bottom: 1.15rem;
-  }
-
-  .home-bottom-grid h2::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 36px;
-    height: 3px;
-    border-radius: 999px;
-    background-color: #1456f1 !important;
-  }
-
-   @keyframes heroMeshFlow {
+  @keyframes auroraDrift {
     0% {
-      background-position: 0% 50%;
+      transform: translate(-15%, -10%) scale(1);
     }
     50% {
-      background-position: 100% 50%;
+      transform: translate(15%, 10%) scale(1.15);
     }
     100% {
-      background-position: 0% 50%;
+      transform: translate(-15%, -10%) scale(1);
     }
   }
+
+  .modern-hero {
+    position: relative !important;
+    overflow: hidden !important;
+    background-color: #eef4ff !important;
+    border: 1px solid rgba(20, 86, 241, 0.16) !important;
+    border-radius: 16px !important;
+    z-index: 1;
+  }
+
+  .modern-hero::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background: radial-gradient(circle at 25% 30%, rgba(20, 86, 241, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 75% 65%, rgba(16, 185, 129, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 50%);
+    animation: auroraDrift 6s ease-in-out infinite !important;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  [data-bs-theme="dark"] .modern-hero,
+  html.dark .modern-hero {
+    background-color: #141926 !important;
+    border-color: rgba(96, 165, 250, 0.22) !important;
+  }
+
+  [data-bs-theme="dark"] .modern-hero::before,
+  html.dark .modern-hero::before {
+    background: radial-gradient(circle at 25% 30%, rgba(59, 130, 246, 0.28) 0%, transparent 45%),
+                radial-gradient(circle at 75% 65%, rgba(16, 185, 129, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.24) 0%, transparent 50%);
+  }
+
 
  /* Üstteki Ana Hero Kutusu — Göz Yormayan Pastel Aurora Renk Geçişi */
   .modern-hero {
