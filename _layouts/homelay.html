@@ -2,6 +2,44 @@
 layout: default
 ---
 
+<style>
+  .home-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+    gap: 2rem;
+    align-items: start;
+    margin-top: 2.25rem;
+  }
+
+  @media (max-width: 900px) {
+    .home-bottom-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .home-bottom-grid > div > *:first-child {
+    margin-top: 0 !important;
+  }
+
+  /* Başlıkların altındaki ince vurgu çizgisini tema mavisiyle bütünleştirir */
+  .home-bottom-grid h2 {
+    position: relative;
+    padding-bottom: 0.55rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .home-bottom-grid h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36px;
+    height: 3px;
+    border-radius: 999px;
+    background-color: #1456f1 !important;
+  }
+
+  /* Üst Hero Kutusu — Yumuşak Aurora Işık Bulutu Animasyonu */
   @keyframes auroraDrift {
     0% {
       transform: translate(-15%, -10%) scale(1);
@@ -35,6 +73,16 @@ layout: default
     pointer-events: none;
   }
 
+  /* Alttaki Sütun Kartları — Sabit Dengeli Açık Mavi */
+  .home-bottom-grid .section-card,
+  .home-bottom-grid .selected-pubs {
+    background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
+    background-color: #e8effd !important;
+    border: 1px solid rgba(20, 86, 241, 0.16) !important;
+    border-radius: 16px !important;
+  }
+
+  /* Gece Modu Uyumu */
   [data-bs-theme="dark"] .modern-hero,
   html.dark .modern-hero {
     background-color: #141926 !important;
@@ -48,63 +96,8 @@ layout: default
                 radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.24) 0%, transparent 50%);
   }
 
-
- /* Üstteki Ana Hero Kutusu — Göz Yormayan Pastel Aurora Renk Geçişi */
-  .modern-hero {
-    background: linear-gradient(
-      -45deg,
-      #edf4ff,
-      #d6f3f0,
-      #ebe6ff,
-      #d9ebff,
-      #f4f7ff
-    ) !important;
-    background-size: 320% 320% !important;
-    animation: heroMeshFlow 6s ease-in-out infinite !important;
-    border: 1px solid rgba(20, 86, 241, 0.16) !important;
-    border-radius: 16px !important;
-  }
-
-  /* Alttaki Sütun Kartları — Sabit Dengeli Açık Mavi */
-  .home-bottom-grid .section-card,
-  .home-bottom-grid .selected-pubs {
-    background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
-    background-color: #e8effd !important;
-    border: 1px solid rgba(20, 86, 241, 0.16) !important;
-    border-radius: 16px !important;
-  }
-
-   /* Gece Modu İçin Derin Aurora Geçişi (Lacivert, Zümrüt/Teal, İndigo) */
-  [data-bs-theme="dark"] .modern-hero,
-  html.dark .modern-hero {
-    background: linear-gradient(
-      -45deg,
-      #141926,
-      #133845,
-      #241e4d,
-      #162d59,
-      #151a28
-    ) !important;
-    background-size: 320% 320% !important;
-    animation: heroMeshFlow 6s ease-in-out infinite !important;
-    border: 1px solid rgba(96, 165, 250, 0.22) !important;
-  }
-
   [data-bs-theme="dark"] .home-bottom-grid .section-card,
   [data-bs-theme="dark"] .home-bottom-grid .selected-pubs,
-  html.dark .home-bottom-grid .section-card,
-  html.dark .home-bottom-grid .selected-pubs {
-    background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
-    background-color: #161b26 !important;
-    border: 1px solid rgba(96, 165, 250, 0.22) !important;
-  }
-
-
-  /* Gece Modu Uyumu */
-  [data-bs-theme="dark"] .modern-hero,
-  [data-bs-theme="dark"] .home-bottom-grid .section-card,
-  [data-bs-theme="dark"] .home-bottom-grid .selected-pubs,
-  html.dark .modern-hero,
   html.dark .home-bottom-grid .section-card,
   html.dark .home-bottom-grid .selected-pubs {
     background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
@@ -145,7 +138,7 @@ layout: default
   <p class="modern-hero-lead" style="margin-top: -0.5rem; margin-bottom: 0; max-width: 100%;">
     Our work spans <strong>skin-conformal wearable and electrochemical biosensors</strong>, sustainable electrospun and 2D nanocomposites, and <strong>autonomous drug delivery &amp; smart instrumentation</strong>. We design scalable materials and validate them on real-world healthcare and structural monitoring applications.
   </p>
-    <p style="margin: 1.1rem 0 0 0; text-align: right; max-width: 100%; width: 100%;">
+  <p style="margin: 1.1rem 0 0 0; text-align: right; max-width: 100%; width: 100%;">
     <a href="{{ '/research/' | relative_url }}" style="color: #1456f1; font-weight: 600; text-decoration: none;">Explore our research &rarr;</a>
   </p>
 </div>
