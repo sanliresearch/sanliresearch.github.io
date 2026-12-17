@@ -39,8 +39,35 @@ layout: default
     background-color: #1456f1 !important;
   }
 
-  /* Gündüz Modu: Tam Genişlik Hero ve Alt Sütun Kartları */
-  .modern-hero,
+   @keyframes heroMeshFlow {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  /* Üstteki Ana Hero Kutusu — Canlı Renk Geçişli Animasyon */
+  .modern-hero {
+    background: linear-gradient(
+      -45deg,
+      #eef4ff,
+      #d6e6ff,
+      #e6e4ff,
+      #d2eeff,
+      #f0f6ff
+    ) !important;
+    background-size: 300% 300% !important;
+    animation: heroMeshFlow 10s ease infinite !important;
+    border: 1px solid rgba(20, 86, 241, 0.18) !important;
+    border-radius: 16px !important;
+  }
+
+  /* Alttaki Sütun Kartları — Sabit Dengeli Açık Mavi */
   .home-bottom-grid .section-card,
   .home-bottom-grid .selected-pubs {
     background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%) !important;
@@ -48,6 +75,32 @@ layout: default
     border: 1px solid rgba(20, 86, 241, 0.16) !important;
     border-radius: 16px !important;
   }
+
+  /* Gece Modu Uyumu — Hero İçin Canlı Koyu Mavi/İndigo Animasyon */
+  [data-bs-theme="dark"] .modern-hero,
+  html.dark .modern-hero {
+    background: linear-gradient(
+      -45deg,
+      #141926,
+      #192c5c,
+      #221d47,
+      #123463,
+      #161b29
+    ) !important;
+    background-size: 300% 300% !important;
+    animation: heroMeshFlow 10s ease infinite !important;
+    border: 1px solid rgba(96, 165, 250, 0.24) !important;
+  }
+
+  [data-bs-theme="dark"] .home-bottom-grid .section-card,
+  [data-bs-theme="dark"] .home-bottom-grid .selected-pubs,
+  html.dark .home-bottom-grid .section-card,
+  html.dark .home-bottom-grid .selected-pubs {
+    background: linear-gradient(120deg, #161b26 50%, #152547 100%) !important;
+    background-color: #161b26 !important;
+    border: 1px solid rgba(96, 165, 250, 0.22) !important;
+  }
+
 
   /* Gece Modu Uyumu */
   [data-bs-theme="dark"] .modern-hero,
