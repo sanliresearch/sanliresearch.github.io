@@ -8,7 +8,7 @@ permalink: /news/lsbu-lecturer-position/
 
 <div class="research-detail-card about-blue-card" style="padding: 2rem;">
   <span class="edu-year-pill" style="margin-bottom: 1rem;">December, 2026</span>
-  <h2 style="margin-top: 0.5rem;">Joining London South Bank University as Lecturer &amp; Principal Investigator</h2>
+  <h2 style="margin-top: 0.5rem;">Joining London South Bank University as Lecturer</h2>
   
   <img src="{{ '/images/news/lsbu.jpg' | relative_url }}" alt="London South Bank University" style="width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; margin: 1.25rem 0;">
 
