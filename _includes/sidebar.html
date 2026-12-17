@@ -1,5 +1,5 @@
+<h2 style="margin-top: 0;">Latest News</h2>
 <div class="section-card">
-  <h2 style="margin-top: 0; font-size: 1.25rem;">Latest News</h2>
   <div class="news-timeline news-scrollable">
     {% for article in site.data.news limit:10 %}
     <div class="news-item">
@@ -11,8 +11,8 @@
   <p style="margin: var(--space-4) 0 0;"><a href="{{ '/allnews.html' | relative_url }}" style="color: #1456f1; font-weight: 600;">See all news &rarr;</a></p>
 </div>
 
-<div class="section-card join-card" style="margin-top: var(--space-5);">
-  <h2 style="margin-top: 0; font-size: 1.2rem;">Join Our Group</h2>
+<h2 style="margin-top: 2rem;">Join Our Group</h2>
+<div class="section-card join-card">
   <p style="font-size: 0.94rem; line-height: 1.55; margin-bottom: 0.75rem;">
     We welcome motivated <strong style="color: #1456f1;">undergraduates, M.Sc. students, Ph.D. candidates, postdocs, and visiting researchers</strong> interested in flexible bioelectronics, functional polymers, and point-of-care diagnostics.
   </p>
@@ -78,15 +78,10 @@
     font-size: 1.05rem;
     font-weight: 700;
     color: #1456f1;
-    transition: transform 0.2s ease;
   }
 
   .join-accordion details[open] summary::after {
     content: "−";
-  }
-
-  .join-accordion summary:hover {
-    opacity: 0.8;
   }
 
   .join-accordion details p {
