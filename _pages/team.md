@@ -70,7 +70,7 @@ permalink: /people/
     <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Reader in Functional Polymers and Composites &middot; School of Engineering &amp; Materials Science</p>
   </div>
   <div style="padding: 1.15rem 0; border-bottom: 1px solid rgba(20, 86, 241, 0.12);">
-    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Firat Güder</h3>
+    <h3 class="team-name" style="margin-bottom: 0.2rem;">Prof. Dr. Firat Güder</h3>
     <p style="margin-bottom: 0.2rem; font-weight: 600; color: var(--text-primary, #1e293b); font-size: 0.94rem;">Imperial College London, UK</p>
     <p style="margin-bottom: 0; font-size: 0.88rem; color: var(--text-secondary, #4b5563);">Professor of Intelligent Interfaces &middot; Department of Bioengineering</p>
   </div>
