@@ -51,7 +51,7 @@ nav_pages:
   - name: research
   #- name: sponsors
   - name: people
-  - name: teaching
+  #- name: teaching
   - name: publications 
   #- name: talks
   - name: contact
