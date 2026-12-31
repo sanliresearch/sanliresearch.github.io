@@ -141,11 +141,11 @@ permalink: /about/
 <h1>{{ site.name }}</h1>
 
 <div class="research-detail-card about-blue-card">
-<div class="pi-card">
+<div class="pi-card" style="align-items: flex-start;">
 <img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160" style="border-radius: 14px; border: 2px solid rgba(20, 86, 241, 0.18);">
 <div>
-<h2 class="pi-name" style="margin-bottom: 0.25rem;">{{ site.name }}</h2>
-<p style="font-style: italic; color: var(--text-secondary); margin-top: 0;">{{ site.title }}, {{ site.institution }}</p>
+<p style="font-size: 1.05rem; font-weight: 600; color: var(--text-primary); margin-top: 0; margin-bottom: 0.65rem;">{{ site.title }}, <span style="color: #1456f1;">{{ site.institution }}</span></p>
+
 <div class="pi-links">
 {% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
 {% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
