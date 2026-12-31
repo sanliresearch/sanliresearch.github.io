@@ -12,7 +12,7 @@ permalink: /news/group-logo/
 
 <div class="section-card" markdown="0" style="background: linear-gradient(120deg, #edf2fc 45%, #e1ebff 100%); border: 1px solid rgba(20, 86, 241, 0.16); border-radius: 16px; padding: 2rem; text-align: center; margin: 1.5rem 0;">
 <div style="background: #ffffff; border: 1px solid rgba(20, 86, 241, 0.12); border-radius: 14px; padding: 2rem 2.5rem; display: inline-flex; align-items: center; justify-content: center; max-width: 100%;">
-<img src="{{ '/images/srg.svg' | relative_url }}" alt="Sanli Research Group Logo" style="height: 180px; max-width: 100%; width: auto; display: block;">
+<img src="{{ '/images/srg2-02.svg' | relative_url }}" alt="Sanli Research Group Logo" style="height: 180px; max-width: 100%; width: auto; display: block;">
 </div>
 </div>
 
